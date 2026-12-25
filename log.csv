@@ -69,3 +69,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-25T21:54:11+00:00,H8KoSCBcKf4agKgrdfXinCSJceNcoFvMMME2doGvpump,dropped,4,3916,
 2026-12-25T21:54:40+00:00,AAwUjLsGeHbiv6d9nBzaagGkWCJExh6itDprvJxGpump,call,0,7841,,FINN
 2026-12-25T21:58:10+00:00,AAwUjLsGeHbiv6d9nBzaagGkWCJExh6itDprvJxGpump,dropped,4,2657,
+2026-12-25T22:04:13+00:00,EvGAoVifR3k1ThiHBCmKdjABjk8PVDR4TSfUdwTNwU8U,review,60,3071,38.4,"{""name"": ""CHIITAN"", ""mc0"": 3170.844259, ""high"": 4387.09, ""low"": 3070.77, ""status"": ""no_entry"", ""result"": null, ""best"": [0.40647020729541383, 3119.22, 2.200664476553599, 4387.09, 6.3301820437113445], ""vol24"": 2355.09, ""age"": 3.42, ""buyers"": 23, ""sellers"": 20, ""chg5"": -8.44, ""top10"": 0.84, ""dev"": 0.0, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
