@@ -26,3 +26,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-25T20:34:26+00:00,4vCjXTWi73o1dyqy9X1pwtpb2vp3PYzGNLdxeNACpump,check_15m,16,1715,-0.9
 2026-12-25T20:34:26+00:00,3rL6o7jiQZVj9gzWuxezETvVQBxc3b2UWrbzywUipump,check_15m,16,1707,-0.3
 2026-12-25T20:34:56+00:00,5EGwUYnidqmYuRJm6oFqrCeY3Fb9ybTy5bczXyZBfXUg,alert,0,8606,
+2026-12-25T20:36:27+00:00,5CT9Kd4KsQuyed6qK2W5bSkAPD9DyW4XjBg6zA9qpump,check_15m,16,1736,-0.1
+2026-12-25T20:36:27+00:00,Fd1tf6zGUsKJo6JkhPenoGpg3PjXd9U5hoTtMUfwpump,check_15m,16,2,-55.4
+2026-12-25T20:36:57+00:00,9BN9hbqrtMZxSFjyyFkVLwsHtwCWbKerR27ytuAUpump,alert,0,9734,
