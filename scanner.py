@@ -1,0 +1,274 @@
+"""Pump.fun alert scanner. ALERTS ONLY: no wallet, no keys, no trading.
+Runs once per trigger. Standard library only."""
+import csv, html, json, os, time, urllib.error, urllib.request
+from datetime import datetime, timezone
+
+# ---- filters (edit these) ----
+MAX_MC = 10_000          # USD
+MIN_VOL_24H = 1_000      # USD
+MIN_AGE, MAX_AGE = 3, 30 # minutes
+MIN_BUYERS_5M = 10
+MAX_TOP10 = 30.0         # % excluding pool / bonding curve
+MAX_DEV = 5.0            # %
+TOP_N = 10
+MAX_CHECKS = 25          # safety checks per run
+FOLLOW = (5, 15, 60)     # minutes after alert
+
+STATE, LOG = "state.json", "log.csv"
+GT = "https://api.geckoterminal.com/api/v2/networks/solana"
+DS = "https://api.dexscreener.com/tokens/v1/solana/"
+RC = "https://api.rugcheck.xyz/v1/tokens/{}/report"
+
+
+def get(url, tries=2):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "alert-scanner/1.0"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.load(r)
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            print("fetch failed:", url.split("?")[0], e)
+            time.sleep(3 * (i + 1))
+    return None
+
+
+def num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def parse_pool(p, now):
+    try:
+        a, rel = p["attributes"], p["relationships"]
+        mint = rel["base_token"]["data"]["id"].split("_", 1)[1]
+        dex = rel["dex"]["data"]["id"]
+        born = datetime.fromisoformat(a["pool_created_at"].replace("Z", "+00:00")).timestamp()
+        tx = a["transactions"]["m5"]
+        return {
+            "mint": mint, "dex": dex, "pool": a["address"],
+            "name": a["name"].split(" / ")[0],
+            "mc": num(a.get("market_cap_usd")) or num(a.get("fdv_usd")),
+            "vol24": num(a["volume_usd"].get("h24")),
+            "age": (now - born) / 60,
+            "buyers": int(num(tx.get("buyers"))), "sellers": int(num(tx.get("sellers"))),
+            "chg5": num(a["price_change_percentage"].get("m5")),
+        }
+    except (KeyError, TypeError, ValueError, IndexError):
+        return None
+
+
+def passes_market(c):
+    return (
+        (c["dex"] in ("pump-fun", "pumpswap") or c["mint"].endswith("pump"))
+        and 0 < c["mc"] <= MAX_MC
+        and c["vol24"] >= MIN_VOL_24H
+        and MIN_AGE <= c["age"] <= MAX_AGE
+        and c["buyers"] >= MIN_BUYERS_5M
+        and c["buyers"] > c["sellers"]
+    )
+
+
+def safety(report, pool):
+    """Return dict of top10/dev %, or None if it cannot be verified."""
+    try:
+        supply = num(report["token"]["supply"])
+        holders = report["topHolders"]
+        if supply <= 0 or not holders:
+            return None
+        skip = {pool}
+        for addr, info in (report.get("knownAccounts") or {}).items():
+            if (info or {}).get("type") == "AMM":
+                skip.add(addr)
+        for m in report.get("markets") or []:
+            skip.add(m.get("pubkey"))
+        pcts = sorted((num(h.get("pct")) for h in holders
+                       if h.get("owner") not in skip and h.get("address") not in skip), reverse=True)
+        if report.get("creatorBalance") is None:
+            return None
+        return {
+            "top10": sum(pcts[:10]),
+            "dev": num(report["creatorBalance"]) / supply * 100,
+            "mintable": bool(report["token"].get("mintAuthority")),
+            "freezable": bool(report["token"].get("freezeAuthority")),
+        }
+    except (KeyError, TypeError):
+        return None
+
+
+def passes_safety(s):
+    return bool(s) and s["top10"] <= MAX_TOP10 and s["dev"] <= MAX_DEV and not s["mintable"] and not s["freezable"]
+
+
+def dex_info(mints):
+    """mint -> {mc, x}. DexScreener takes up to 30 addresses per call."""
+    out = {}
+    for i in range(0, len(mints), 30):
+        for pair in get(DS + ",".join(mints[i:i + 30])) or []:
+            mint = (pair.get("baseToken") or {}).get("address")
+            if not mint:
+                continue
+            row = out.setdefault(mint, {"mc": 0, "x": None, "liq": -1})
+            liq = num((pair.get("liquidity") or {}).get("usd"))
+            if liq > row["liq"]:
+                row["liq"] = liq
+                row["mc"] = num(pair.get("marketCap")) or num(pair.get("fdv"))
+            for s in (pair.get("info") or {}).get("socials") or []:
+                url = str(s.get("url", ""))
+                if s.get("type") == "twitter" and url.startswith("https://"):
+                    row["x"] = url
+    return out
+
+
+def cautions(c):
+    w = []
+    if c["chg5"] >= 80:
+        w.append("🚀 Vertical move. Don't chase, wait for a pullback")
+    if c["chg5"] <= -20:
+        w.append("🩸 Falling hard. Wait for a base")
+    if c["age"] < 6:
+        w.append("🐣 Very fresh, can die in seconds")
+    if c["top10"] > 20:
+        w.append("🐳 Top holders are heavy")
+    if c["dev"] > 0:
+        w.append("👨‍🍳 Dev still holds supply")
+    if not c.get("x"):
+        w.append("🔇 No X found, weak narrative")
+    return w
+
+
+def block(i, c):
+    mint = c["mint"]
+    warn = cautions(c)
+    links = [f'<a href="https://pump.fun/coin/{mint}">Pump</a>',
+             f'<a href="https://dexscreener.com/solana/{mint}">Chart</a>',
+             f'<a href="https://x.com/search?q={mint}&amp;f=live">X search</a>']
+    if c.get("x"):
+        links.append(f'<a href="{html.escape(c["x"])}">Their X</a>')
+    lines = [
+        f'{"🔴" if len(warn) >= 2 else "🟡"} <b>{i}. {html.escape(c["name"][:30])}</b>',
+        f'💰 MC ${c["mc"] / 1000:.1f}K  |  📊 Vol ${c["vol24"] / 1000:.1f}K  |  ⏱ {c["age"]:.0f}m',
+        f'🟢 {c["buyers"]} buyers  🔻 {c["sellers"]} sellers  |  5m {c["chg5"]:+.0f}%',
+        f'👥 Top10 {c["top10"]:.0f}%  |  Dev {c["dev"]:.1f}%',
+        *warn,
+        "🔗 " + "  •  ".join(links),
+        f"<code>{mint}</code>",
+    ]
+    return "\n".join(lines)
+
+
+def messages(coins):
+    head = f"🔎 <b>Trench Scan</b>: {len(coins)} coin(s) passed\n"
+    foot = ("\n🧠 <i>Passing filters is not a buy signal. Check bundlers and dev sells in the app. "
+            "Verify the address. Size small.</i>")
+    out, cur = [], head
+    for i, c in enumerate(coins, 1):
+        b = "\n" + block(i, c) + "\n"
+        if len(cur) + len(b) + len(foot) > 3900:
+            out.append(cur)
+            cur = ""
+        cur += b
+    out.append(cur + foot)
+    return out
+
+
+def send(text):
+    token, chat = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    data = json.dumps({"chat_id": chat, "text": text, "parse_mode": "HTML",
+                       "disable_web_page_preview": True}).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data,
+                                 headers={"Content-Type": "application/json"})
+    try:
+        urllib.request.urlopen(req, timeout=15).close()
+        return True
+    except urllib.error.URLError as e:
+        print("telegram failed:", getattr(e, "code", ""), getattr(e, "reason", ""))
+        return False
+
+
+def log(row):
+    new = not os.path.exists(LOG)
+    with open(LOG, "a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["time_utc", "mint", "event", "minutes_after", "mc", "change_pct"])
+        w.writerow(row)
+
+
+def follow_up(state, now):
+    due = {m: t for m, t in state.items()
+           if any((now - t["at"]) / 60 >= f and str(f) not in t["done"] for f in FOLLOW)}
+    if not due:
+        return
+    info = dex_info(list(due))
+    stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for mint, t in due.items():
+        mins = (now - t["at"]) / 60
+        mc = info.get(mint, {}).get("mc", 0)
+        for f in FOLLOW:
+            if mins >= f and str(f) not in t["done"]:
+                if not mc and mins < f + 10:
+                    continue  # retry next run
+                chg = f"{(mc / t['mc'] - 1) * 100:.1f}" if mc else ""
+                log([stamp, mint, f"check_{f}m", f"{mins:.0f}", f"{mc:.0f}" if mc else "no_data", chg])
+                t["done"].append(str(f))
+
+
+def main():
+    now = time.time()
+    try:
+        with open(STATE) as f:
+            state = json.load(f)
+    except (OSError, ValueError):
+        state = {}
+
+    follow_up(state, now)
+
+    urls = [f"{GT}/new_pools?page={p}" for p in (1, 2, 3)]
+    urls += [f"{GT}/dexes/pump-fun/pools?page={p}" for p in (1, 2)]
+    found, got = {}, 0
+    for u in urls:
+        data = get(u)
+        if not data:
+            continue
+        got += 1
+        for p in data.get("data", []):
+            c = parse_pool(p, now)
+            if c and c["mint"] not in state and passes_market(c):
+                found[c["mint"]] = c
+
+    ranked = sorted(found.values(), key=lambda c: (c["buyers"] - c["sellers"], c["vol24"]), reverse=True)
+    good = []
+    for c in ranked[:MAX_CHECKS]:
+        s = safety(get(RC.format(c["mint"]), tries=1) or {}, c["pool"])
+        if not passes_safety(s):
+            print("rejected", c["mint"][:6], s or "unverified")
+        else:
+            good.append({**c, **s})
+        if len(good) == TOP_N:
+            break
+        time.sleep(1)
+
+    print(f"sources ok {got}/{len(urls)} | market pass {len(found)} | safety pass {len(good)}")
+
+    if good:
+        info = dex_info([c["mint"] for c in good])
+        for c in good:
+            c["x"] = info.get(c["mint"], {}).get("x")
+        if all([send(m) for m in messages(good)]):
+            stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            for c in good:
+                state[c["mint"]] = {"at": now, "mc": c["mc"], "done": []}
+                log([stamp, c["mint"], "alert", "0", f"{c['mc']:.0f}", ""])
+
+    state = {m: t for m, t in state.items() if now - t["at"] < 86_400}
+    with open(STATE, "w") as f:
+        json.dump(state, f)
+
+    if got == 0:
+        raise SystemExit("no data source reachable")
+
+
+if __name__ == "__main__":
+    main()
