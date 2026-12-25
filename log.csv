@@ -53,3 +53,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-25T20:52:42+00:00,3jcPnFcKMGA4cP1yx3nb58Vd4DN68C3uzbTca2tepump,alert,0,3438,
 2026-12-25T20:54:11+00:00,Hu95vTopG2TLyNsNe6VKNstr86Hj6j4BYxXNkVnirGhH,check_5m,6,12894,33.6
 2026-12-25T20:54:41+00:00,BbfJuYz5G7zXf7KJmZ78jrdabFhd8secu13j4cMMhXCZ,alert,0,8935,
+2026-12-25T20:56:11+00:00,8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump,check_15m,16,6270,-1.5
