@@ -99,3 +99,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-25T23:32:41+00:00,7ctSE763esaos1BQK8xFs4gcNgNKxKV6NuNXafZdpump,call,0,6845,,TRENCHMATE
 2026-12-25T23:36:10+00:00,7ctSE763esaos1BQK8xFs4gcNgNKxKV6NuNXafZdpump,in,4,6522,
 2026-12-25T23:40:44+00:00,FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump,call,0,5793,,Gany
+2026-12-25T23:42:11+00:00,9a1obW1MsaA3aXjR7jJnpV7ntkDWa3x7xCbrW4wepLZo,review,62,21743,151.3,"{""name"": ""$FREE"", ""mc0"": 8653.4620636535, ""high"": 21743.0, ""low"": 8653.4620636535, ""status"": ""no_entry"", ""result"": null, ""best"": [1.5126359646650007, 8653.4620636535, 0, 21743.0, 61.92886130809784], ""vol24"": 7930.34, ""age"": 3.6, ""buyers"": 563, ""sellers"": 52, ""chg5"": 13.01, ""top10"": 3.4, ""dev"": 0.0, ""holders"": 674, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
