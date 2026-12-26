@@ -147,3 +147,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T02:10:14+00:00,E4W5ewAsanHNMcbL78eg1uFFAgNkRCxndrUdhULpump,review,62,6152,54.8,"{""name"": ""DRYCLEAN"", ""mc0"": 7225.454061, ""high"": 11187.27, ""low"": 4357.85, ""status"": ""closed"", ""result"": 0.27448678927956527, ""best"": [1.567153527542251, 4357.85, 9.985819907983144, 11187.27, 47.9558083931605], ""vol24"": 15992.36, ""age"": 3.14, ""buyers"": 196, ""sellers"": 135, ""chg5"": 30.74, ""top10"": 22.75, ""dev"": 0.0, ""holders"": 169, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-26T02:10:43+00:00,5XcjZtoek3x85zV6KvxJ27Az3Hhaizbnyw7fFXtjaaiR,call,0,4405,,MMMCAT
 2026-12-26T02:16:10+00:00,5XcjZtoek3x85zV6KvxJ27Az3Hhaizbnyw7fFXtjaaiR,dropped,6,2590,
+2026-12-26T02:24:27+00:00,21rEfJPpNvR59Yfo7cPC8xAKM5VdwczjPELKTSd2pump,closed,40,4307,-4.7
+2026-12-26T02:24:57+00:00,G5Ua6PGCYHEqasX8eqLbJip28PAzCvX3nFZpuPMWpump,call,0,8066,,ZcashC
