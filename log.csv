@@ -268,3 +268,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T07:20:15+00:00,AD8zVvV8KqrqBeRF8QT4Ga53TpGNC5MCTHyRH47Mpump,review,60,2065,12.2,"{""name"": ""ATE"", ""lvl"": 1, ""mc0"": 3178.297935, ""high"": 3567.62, ""low"": 1813.47, ""status"": ""dropped"", ""result"": null, ""best"": [0.30072733488836323, 1813.47, 13.95808599392573, 2358.83, 23.97193488677343], ""vol24"": 15404.05, ""age"": 3.85, ""buyers"": 151, ""sellers"": 138, ""chg5"": 18.92, ""top10"": 25.56, ""dev"": 0.0, ""holders"": 112, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-26T07:21:21+00:00,4wP9u4Y8GGK9LW3yxHLBjK6YJy5wmATvTVbyi7K42nGs,call,0,8839,,安娜
 2026-12-26T07:21:21+00:00,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,call,0,9139,,TFLY
+2026-12-26T07:24:11+00:00,F7RYUry5yiSQXztrwycKcWKixwYoerSYWqyak65Mpump,review,62,1695,0.0,"{""name"": ""dih"", ""lvl"": 1, ""mc0"": 2794.302393, ""high"": 2794.302393, ""low"": 1694.55, ""status"": ""no_entry"", ""result"": null, ""best"": [0.0027776381852153698, 2188.91, 3.960656305154165, 2194.99, 6.007395339012146], ""vol24"": 17103.48, ""age"": 3.79, ""buyers"": 85, ""sellers"": 76, ""chg5"": -13.44, ""top10"": 12.16, ""dev"": 0.0, ""holders"": 145, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T07:24:11+00:00,FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump,dropped,30,38761,
+2026-12-26T07:24:11+00:00,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,in,4,8365,
+2026-12-26T07:25:15+00:00,5yB92Hq8gaazspdRZUWxTojBbzVEDbxKpDDtT4BApump,call,0,2907,,RAM4
