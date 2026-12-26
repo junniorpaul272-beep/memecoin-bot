@@ -435,3 +435,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T13:34:28+00:00,8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump,closed,54,188479,11.8
 2026-12-26T13:37:20+00:00,22ANuJcuRETdkRM2s9nzTov1nJwn3uX1QSFnANQkpump,call,0,4099,,Qubo
 2026-12-26T13:37:20+00:00,CetFTK3vXj64YHCS9xny5J698tUVYJ1bmbMuTtKsBVYx,call,0,5533,,Rom
+2026-12-26T13:40:15+00:00,Cxhum3NMKD8Pk1RidXfFLzHP9npto6hf1ZfcuoXapump,review,60,1754,0.0,"{""name"": ""BRAWL"", ""lvl"": 1, ""mc0"": 3321.120573, ""high"": 3321.120573, ""low"": 1751.28, ""status"": ""dropped"", ""result"": null, ""best"": [0.002501027819652002, 1751.28, 13.993592635790508, 1755.66, 24.0232848683993], ""vol24"": 10072.8, ""liq"": 2338.66, ""age"": 3.01, ""buyers"": 120, ""sellers"": 87, ""chg5"": -16.22, ""top10"": 16.66, ""dev"": 0.0, ""holders"": 96, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
