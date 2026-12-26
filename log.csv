@@ -399,3 +399,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T12:30:17+00:00,3rFoa6JHfp3oNZHE18RPyHpXKVFqaYMK9khcn44jpump,in,12,6854,
 2026-12-26T12:34:12+00:00,3rFoa6JHfp3oNZHE18RPyHpXKVFqaYMK9khcn44jpump,closed,16,5159,-35.0
 2026-12-26T12:34:12+00:00,dTN2zozhrwXuhRmM2H77PwvpfBgeUmmCA6pTsLCpump,dropped,8,2265,
+2026-12-26T12:38:13+00:00,C2cYchd17e4nVsarHRFJSBQVTUpGqasGhHHh81cLpump,review,60,6967,146.5,"{""name"": ""Inkfold"", ""lvl"": 1, ""mc0"": 4274.736894, ""high"": 10538.46, ""low"": 4099.56, ""status"": ""no_entry"", ""result"": null, ""best"": [1.5706319702602225, 4099.56, 24.012549487749734, 10538.46, 32.046542620658876], ""vol24"": 3322.75, ""liq"": 2621.24, ""age"": 5.4, ""buyers"": 37, ""sellers"": 19, ""chg5"": 102.01, ""top10"": 28.86, ""dev"": 0.0, ""holders"": 40, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
