@@ -658,3 +658,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T21:48:11+00:00,6FftJzfZCWZuKQADT3iaW9ng6a1z9T16NXCqL8Fopump,dropped,4,2576,
 2026-12-26T21:50:26+00:00,FvdPX3XaSA3QHMocets2ZnyyrnUwWiWMW2JoCb6CYe1a,review,60,2257,25.9,"{""name"": ""\u98de\u82b1\u4ee4"", ""lvl"": 1, ""mc0"": 2041.719272, ""high"": 2570.68, ""low"": 1775.82, ""status"": ""no_entry"", ""result"": null, ""best"": [0.4476016713405637, 1775.82, 1.9656671682993572, 2570.68, 11.809419977664948], ""vol24"": 16441.43, ""liq"": 1559.02, ""age"": 4.45, ""buyers"": 218, ""sellers"": 189, ""chg5"": -16.38, ""top10"": 3.12, ""dev"": 0.0, ""holders"": 164, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T21:51:32+00:00,2xiRTWe5K7YqvFR68nUqiqkWAN1BqggXzBYE19ZCpump,call,0,9712,,NeMo
+2026-12-26T21:56:13+00:00,568yd1cR2WS6xtzMYs1KyYBQwPUMh4EPC9zAruQhpump,closed,14,4250,-39.7
+2026-12-26T21:56:13+00:00,9QxRVtwwpDe8nsyvx3ks6NiiBixNjZjmmTrWRm8Rpump,dropped,14,1784,
