@@ -264,3 +264,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T07:13:15+00:00,CFGuMfQhKYCUSARFsetxy2ZkaqCvZEh3oSh1M9YJpump,call,0,2778,,TTNR
 2026-12-26T07:17:14+00:00,3kkWEs3uVif5ywVqx74jQi5urseCN1qNbFUmNhjdpump,call,0,7081,,CONVICTION
 2026-12-26T07:18:11+00:00,3kkWEs3uVif5ywVqx74jQi5urseCN1qNbFUmNhjdpump,dropped,2,4045,
+2026-12-26T07:20:15+00:00,A9zXSfmLtoKc52CaAe3STm1v9LE9SozmByfex3DLpump,review,62,1745,0.0,"{""name"": ""LIBRE"", ""lvl"": 1, ""mc0"": 2091.867718, ""high"": 2091.867718, ""low"": 1727.42, ""status"": ""no_entry"", ""result"": null, ""best"": [0.010049669449236465, 1727.42, 59.99295146465302, 1744.78, 62.05989162127177], ""vol24"": 16456.11, ""age"": 4.67, ""buyers"": 29, ""sellers"": 28, ""chg5"": -12.76, ""top10"": 11.24, ""dev"": 0.0, ""holders"": 127, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T07:20:15+00:00,AD8zVvV8KqrqBeRF8QT4Ga53TpGNC5MCTHyRH47Mpump,review,60,2065,12.2,"{""name"": ""ATE"", ""lvl"": 1, ""mc0"": 3178.297935, ""high"": 3567.62, ""low"": 1813.47, ""status"": ""dropped"", ""result"": null, ""best"": [0.30072733488836323, 1813.47, 13.95808599392573, 2358.83, 23.97193488677343], ""vol24"": 15404.05, ""age"": 3.85, ""buyers"": 151, ""sellers"": 138, ""chg5"": 18.92, ""top10"": 25.56, ""dev"": 0.0, ""holders"": 112, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-26T07:21:21+00:00,4wP9u4Y8GGK9LW3yxHLBjK6YJy5wmATvTVbyi7K42nGs,call,0,8839,,安娜
+2026-12-26T07:21:21+00:00,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,call,0,9139,,TFLY
