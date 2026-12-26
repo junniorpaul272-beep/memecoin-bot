@@ -411,3 +411,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T12:55:16+00:00,3ZXQRcH8xDTgGxj1TTCmnLpdQscDCskwYj8vaiF6pump,call,0,4014,,AEC
 2026-12-26T12:58:10+00:00,8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump,in,16,11631,
 2026-12-26T13:03:15+00:00,BB74HNP5FaxABkTaknRanSFLvxyqW65YM25rDywPpump,call,0,3922,,Silver
+2026-12-26T13:04:13+00:00,CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump,review,252,40479,85.4,"{""name"": ""FMM"", ""lvl"": 2, ""mc0"": 41765.7482048075, ""high"": 77427.0, ""low"": 38385.0, ""status"": ""closed"", ""result"": 0.19495218088481928, ""best"": [0.8538396491862119, 41765.7482048075, 0, 77427.0, 104.17396684885026], ""vol24"": 1817009.54, ""liq"": 14460.55, ""age"": 247.81, ""buyers"": 27, ""sellers"": 13, ""chg5"": 3.88, ""top10"": 16.98, ""dev"": 0.0, ""holders"": 5331, ""copy"": null, ""risk"": ""\u26a0\ufe0f High"", ""x"": false}"
