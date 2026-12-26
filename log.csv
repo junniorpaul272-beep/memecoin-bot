@@ -635,3 +635,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T21:05:17+00:00,FWadDfuJ61XnPas4bNd7XeTELAkDnfpptECRo7f6pump,call,0,9505,,NALA
 2026-12-26T21:06:12+00:00,DArXDqkLXfQtAUdaQRCVYa7JWnQFAFwQjcJMPhQfpump,closed,26,1936,-68.7
 2026-12-26T21:12:10+00:00,FWadDfuJ61XnPas4bNd7XeTELAkDnfpptECRo7f6pump,dropped,8,4704,
+2026-12-26T21:14:12+00:00,71aGvdjwM5zxLcLEjmDWDBvPdwASfpVwmJMP5Wb16D2g,review,62,2044,62.1,"{""name"": ""NongKagi"", ""lvl"": 1, ""mc0"": 5413.054524, ""high"": 8774.26, ""low"": 2044.17, ""status"": ""dropped"", ""result"": null, ""best"": [0.6209443228582561, 5413.054524, 0, 8774.26, 3.6987828493118284], ""vol24"": 10299.94, ""liq"": 3116.48, ""age"": 3.18, ""buyers"": 118, ""sellers"": 78, ""chg5"": 91.18, ""top10"": 24.37, ""dev"": 0.0, ""holders"": 161, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
