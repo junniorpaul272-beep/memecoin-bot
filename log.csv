@@ -653,3 +653,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T21:43:17+00:00,9QxRVtwwpDe8nsyvx3ks6NiiBixNjZjmmTrWRm8Rpump,call,0,4317,,VOTE
 2026-12-26T21:44:13+00:00,ApVvHtNS3vCJzKH87a1uGuKPaQ5nyqtvK3SysTZepump,in,26,7520,
 2026-12-26T21:45:17+00:00,6FftJzfZCWZuKQADT3iaW9ng6a1z9T16NXCqL8Fopump,call,0,5561,,BILLBOARD
+2026-12-26T21:46:25+00:00,5H1AWKvknRkPQ8TcQHzwtKiRrbGT8z1EBJF1t5C6pump,review,60,5382,0.0,"{""name"": ""NVR"", ""lvl"": 1, ""mc0"": 9941.956017, ""high"": 9941.956017, ""low"": 5382.35, ""status"": ""dropped"", ""result"": null, ""best"": [0.2727026389979268, 5388.03, 31.956235313415526, 6857.36, 33.99141067663829], ""vol24"": 16216.8, ""liq"": 4299.72, ""age"": 3.44, ""buyers"": 40, ""sellers"": 33, ""chg5"": 8.87, ""top10"": 21.95, ""dev"": 0.0, ""holders"": 144, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T21:46:25+00:00,568yd1cR2WS6xtzMYs1KyYBQwPUMh4EPC9zAruQhpump,in,4,6065,
