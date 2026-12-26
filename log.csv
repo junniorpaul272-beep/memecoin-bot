@@ -470,3 +470,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T14:52:26+00:00,H2mAhgwv6CYgqnjoXwzn8gkuJqYJsriQbJYe9svjpump,dropped,18,2881,
 2026-12-26T14:56:29+00:00,DRwj77seNhuk6oE1pcgb7PBJBUtd7YHu9CaWm17Hpump,review,62,6749,0.0,"{""name"": ""Solcpad"", ""lvl"": 1, ""mc0"": 6748.509781, ""high"": 6748.509781, ""low"": 6748.509781, ""status"": ""watch"", ""result"": null, ""best"": [0, 6748.509781, 0, 6748.509781, 0], ""vol24"": 11432.61, ""liq"": 3452.23, ""age"": 4.03, ""buyers"": 109, ""sellers"": 54, ""chg5"": 138.6, ""top10"": 27.41, ""dev"": 0.0, ""holders"": 102, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T14:57:36+00:00,DpF35Zd44pACMLDgAdQLvMeDWNNjcku7abnzDz1xpump,call,0,3638,,ORN
+2026-12-26T15:02:30+00:00,FkbiagJX1zctqvzVbi39bwScEp3zAy8ZLs27XBP8pump,closed,38,3518,10.0
+2026-12-26T15:02:30+00:00,DpF35Zd44pACMLDgAdQLvMeDWNNjcku7abnzDz1xpump,dropped,6,1853,
