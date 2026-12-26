@@ -272,3 +272,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T07:24:11+00:00,FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump,dropped,30,38761,
 2026-12-26T07:24:11+00:00,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,in,4,8365,
 2026-12-26T07:25:15+00:00,5yB92Hq8gaazspdRZUWxTojBbzVEDbxKpDDtT4BApump,call,0,2907,,RAM4
+2026-12-26T07:26:12+00:00,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,closed,6,3884,-61.2
+2026-12-26T07:27:15+00:00,8pAToyhtfTAwwiknMurd2t8UgCdTFijuWebGzQ9xpump,call,0,4902,,NUKE
