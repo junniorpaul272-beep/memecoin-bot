@@ -517,3 +517,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T16:27:25+00:00,E9JZveGxrda4c1NK6yEStCtY3fQv2c6kgPC9SPVXpump,call,0,56004,,XPAY
 2026-12-26T16:28:09+00:00,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,in,62,1845370,
 2026-12-26T16:30:15+00:00,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,in,64,2264128,
+2026-12-26T16:32:13+00:00,GmkNK11Q9n234FsL46ghAPBJFySBDuYYEjxUwr1ppump,review,60,1890,30.7,"{""name"": ""LEVY"", ""lvl"": 1, ""mc0"": 6954.869059, ""high"": 9087.04, ""low"": 1885.68, ""status"": ""closed"", ""result"": -0.4277447159558807, ""best"": [0.6673284330814706, 5450.06, 4.298293483257294, 9087.04, 22.148128493626913], ""vol24"": 10985.09, ""liq"": 3565.83, ""age"": 4.85, ""buyers"": 24, ""sellers"": 14, ""chg5"": 11.55, ""top10"": 27.33, ""dev"": 0.19, ""holders"": 110, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": true}"
