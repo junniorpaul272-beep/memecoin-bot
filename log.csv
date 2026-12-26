@@ -116,3 +116,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T00:22:13+00:00,HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump,dropped,2,2204,
 2026-12-26T00:22:42+00:00,4hnXSukumUkptFTuA3XJ6Yr4Dz2mG4rzAnQ7CfRfpump,call,0,3448,,MARKETING
 2026-12-26T00:26:40+00:00,HVGC8G9rXyxjMC6xYv5hBNNzfEUjRKpTA254Nvorpump,call,0,3365,,XCOOKIE
+2026-12-26T00:30:16+00:00,FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump,review,60,3611,62.1,"{""name"": ""Clara"", ""mc0"": 4879.178881, ""high"": 7906.72, ""low"": 3095.03, ""status"": ""closed"", ""result"": -0.35693814730264783, ""best"": [0.8028698271400003, 4385.63, 1.9441445112228393, 7906.72, 7.953438858191173], ""vol24"": 10400.71, ""age"": 7.77, ""buyers"": 52, ""sellers"": 43, ""chg5"": 17.89, ""top10"": 22.58, ""dev"": 0.0, ""holders"": 88, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
