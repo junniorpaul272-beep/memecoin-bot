@@ -307,3 +307,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T08:41:25+00:00,9cEfM3EU5aZXnKY9YefgMX5H8KNVoqVkqHc4frvTpump,call,0,8791,,OPSIM
 2026-12-26T08:41:25+00:00,DS4XtL6kA3rRQFdT6ayjcR4h3mFiBJ9u7hMvH4uxpump,call,0,3391,,MIKETODD
 2026-12-26T08:41:25+00:00,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,call,0,100100,,ZECT
+2026-12-26T08:44:31+00:00,DTZmPnNah3EPvJdrNVqTXymnwAALWGi3mzhj346Epump,review,60,3348,0.0,"{""name"": ""xQc"", ""lvl"": 1, ""mc0"": 3348.081734, ""high"": 3348.081734, ""low"": 3348.081734, ""status"": ""watch"", ""result"": null, ""best"": [0, 3348.081734, 0, 3348.081734, 0], ""vol24"": 3048.66, ""liq"": 2646.91, ""age"": 3.08, ""buyers"": 32, ""sellers"": 31, ""chg5"": -17.69, ""top10"": 5.9, ""dev"": 0.0, ""holders"": 35, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T08:44:31+00:00,9cEfM3EU5aZXnKY9YefgMX5H8KNVoqVkqHc4frvTpump,dropped,4,3624,
+2026-12-26T08:45:15+00:00,6qM7sHJt11qmfRXZnoCyDSTvc743WABRr3PyDHm6pump,call,0,3032,,DL
