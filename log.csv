@@ -142,3 +142,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T01:52:11+00:00,E4W5ewAsanHNMcbL78eg1uFFAgNkRCxndrUdhULpump,closed,44,7583,27.4
 2026-12-26T01:54:13+00:00,21rEfJPpNvR59Yfo7cPC8xAKM5VdwczjPELKTSd2pump,in,10,3968,
 2026-12-26T02:02:41+00:00,3fWyqBgEe5MYXxq448EM81bJLDcAHhEtXPo5zTyhpump,call,0,2160,,BIBLIA
+2026-12-26T02:04:21+00:00,ANnw78oLo3hzXfB4271dDpcssLiwEqqBo9kVfcUGpump,review,62,8410,157.1,"{""name"": ""sink"", ""mc0"": 7160.930115, ""high"": 18411.63, ""low"": 6188.67, ""status"": ""closed"", ""result"": -0.34247749832755925, ""best"": [1.6532899467803785, 6939.17, 1.968341851234436, 18411.63, 7.999810286362966], ""vol24"": 18218.11, ""age"": 4.59, ""buyers"": 93, ""sellers"": 68, ""chg5"": 6.41, ""top10"": 19.64, ""dev"": 0.0, ""holders"": 171, ""copy"": null, ""risk"": ""\u26a0\ufe0f High"", ""x"": false}"
