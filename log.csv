@@ -256,3 +256,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T06:59:45+00:00,21r2CEbZLQM5g93PH6ZjgJdFF9F5Rh65SqYXy8Nopump,call,0,3861,,Spikeloop
 2026-12-26T07:02:26+00:00,21r2CEbZLQM5g93PH6ZjgJdFF9F5Rh65SqYXy8Nopump,dropped,4,1998,
 2026-12-26T07:05:40+00:00,A6oWKch3nnbx9zqDNpSBbfaorQrpgDShbWQXCLq9pump,call,0,6911,,CASTRO
+2026-12-26T07:10:21+00:00,Hcx8hGnKtEgje3x2dZUQ5nMgeypXhrDBTVuUNTXipump,review,60,1690,0.0,"{""name"": ""pigun"", ""lvl"": 1, ""mc0"": 5841.790628, ""high"": 5841.790628, ""low"": 1690.12, ""status"": ""closed"", ""result"": -0.5139012785855982, ""best"": [0.2216945930593046, 2693.39, 5.980649836858114, 3290.5, 7.953780019283295], ""vol24"": 17267.85, ""age"": 4.26, ""buyers"": 209, ""sellers"": 147, ""chg5"": 180.17, ""top10"": 18.56, ""dev"": 0.0, ""holders"": 182, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T07:10:21+00:00,A6oWKch3nnbx9zqDNpSBbfaorQrpgDShbWQXCLq9pump,dropped,6,2744,
+2026-12-26T07:11:30+00:00,7Do5S44nd926gqbiq4sPh2TZneJ3iHcdYbAM2DQApump,call,0,5438,,QESCROW
+2026-12-26T07:11:30+00:00,6WCzzTAKc5tSv5UgvtE9Tw6BaUndTprAAp6dygegAYnQ,call,0,2450,,SUBLET
