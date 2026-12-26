@@ -482,3 +482,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T15:27:50+00:00,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,call,0,1569382,,ARRAKEEN
 2026-12-26T15:30:16+00:00,G3Dbs4Me65hqvDST7NswbMzoC5Snmy6yBFHZuZCgpump,dropped,4,1716,
 2026-12-26T15:33:17+00:00,GmkNK11Q9n234FsL46ghAPBJFySBDuYYEjxUwr1ppump,call,0,6955,,LEVY
+2026-12-26T15:34:13+00:00,3z1fEjDN7Qr9rQe8riiPiZ6QDHPFw3zAVqZ1z5aRpump,review,62,1727,0.0,"{""name"": ""Smigger"", ""lvl"": 1, ""mc0"": 6377.9979, ""high"": 6377.9979, ""low"": 1727.05, ""status"": ""dropped"", ""result"": null, ""best"": [0.0015924735858328098, 1770.83, 11.961070541540781, 1773.65, 13.999687139193217], ""vol24"": 38706.55, ""liq"": 3330.24, ""age"": 3.05, ""buyers"": 299, ""sellers"": 287, ""chg5"": -7.94, ""top10"": 15.2, ""dev"": 0.0, ""holders"": 467, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T15:34:13+00:00,5oUpDDaN42NriA9z7gpCZTEqY4Pu9fyC6hVCu6H8pump,dropped,8,2439,
+2026-12-26T15:35:19+00:00,AAuTJVpU4rVpa8QWrRp9HNHMqA6kSpmdgoR2SJErpump,call,0,9472,,PUCK
