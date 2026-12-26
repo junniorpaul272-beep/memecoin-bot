@@ -129,3 +129,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T01:08:43+00:00,E4W5ewAsanHNMcbL78eg1uFFAgNkRCxndrUdhULpump,call,0,7225,,DRYCLEAN
 2026-12-26T01:12:28+00:00,59PhMXGgpwdj7PY8cVovuSmC6RVeQERGFYfNaoFhpump,review,62,1773,34.0,"{""name"": ""ONBOARD"", ""mc0"": 7408.034506, ""high"": 9926.86, ""low"": 1772.14, ""status"": ""dropped"", ""result"": null, ""best"": [0.34001265679309745, 7408.034506, 0, 9926.86, 1.9326528787612915], ""vol24"": 36776.97, ""age"": 3.72, ""buyers"": 430, ""sellers"": 309, ""chg5"": 48.5, ""top10"": 21.16, ""dev"": 0.0, ""holders"": 389, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T01:14:12+00:00,ANnw78oLo3hzXfB4271dDpcssLiwEqqBo9kVfcUGpump,in,12,11793,
+2026-12-26T01:18:12+00:00,ANnw78oLo3hzXfB4271dDpcssLiwEqqBo9kVfcUGpump,closed,16,8970,-34.2
