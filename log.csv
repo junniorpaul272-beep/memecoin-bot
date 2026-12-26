@@ -176,3 +176,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T03:36:26+00:00,4tkAXsWaLXdQ2FAemEaw8ofn5AZJicRYzBBLP3gEpump,closed,8,6400,21.8
 2026-12-26T03:42:26+00:00,8GhbM2tURTupgjCNefAe9uU9AH5ZxHsc5BHUCpEqpump,review,62,1877,0.0,"{""name"": ""CHIKEN"", ""mc0"": 2701.804605, ""high"": 2701.804605, ""low"": 1876.95, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2701.804605, 0, 2701.804605, 0], ""vol24"": 3193.16, ""age"": 5.03, ""buyers"": 45, ""sellers"": 31, ""chg5"": 5.59, ""top10"": 18.34, ""dev"": 0.0, ""holders"": 35, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-26T03:42:56+00:00,CqNvhFcNxfYa4Pe2zxphh3koHW2FCiLeEgtnct6rpump,call,0,6138,,Margin
+2026-12-26T03:44:42+00:00,3n5aTFKN3DMzZD3inwGBDndKGgNx8QSuHRoXU5rdpump,call,0,5338,,WeHold2027
