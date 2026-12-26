@@ -324,3 +324,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T09:12:13+00:00,9uJvqLefhWcQBhhuPtT4g1iarGaXwEQ7abj2Mtwzpump,dropped,6,1827,
 2026-12-26T09:15:19+00:00,3o6ZHn5BwqEnWuw3UpwSEApoBuKkWosaL9XRXUE4B7jd,call,0,9158,,FRONKE
 2026-12-26T09:19:31+00:00,CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump,call,0,5187,,TAPPBALL
+2026-12-26T09:20:24+00:00,26UWYaWNkH6H2HRLu6ps18CKZYwdwyh4QXdMfEszpump,review,60,1906,36.9,"{""name"": ""mort"", ""lvl"": 1, ""mc0"": 4500.318011, ""high"": 6161.35, ""low"": 1905.81, ""status"": ""dropped"", ""result"": null, ""best"": [0.3690921363645827, 4500.318011, 0, 6161.35, 1.9760235985120138], ""vol24"": 5657.81, ""liq"": 2836.53, ""age"": 4.41, ""buyers"": 60, ""sellers"": 42, ""chg5"": 140.32, ""top10"": 26.54, ""dev"": 0.0, ""holders"": 67, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T09:20:24+00:00,CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump,in,28,54304,
