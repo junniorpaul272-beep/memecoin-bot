@@ -590,3 +590,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T19:06:12+00:00,GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump,in,12,1744347,
 2026-12-26T19:10:14+00:00,3tsTZ15xqKtAUjCaXCjbJELLUMRZweAYKtSNdx87pump,closed,14,2012,-64.8
 2026-12-26T19:11:19+00:00,9vEn7iGqgRVTp2zaX727MGHpGZ4WRt7Q8zgLV8smpump,call,0,5409,,DEGENT
+2026-12-26T19:12:13+00:00,9D7Vhomrwx94L7q3E71aE5cjkWuVoDzPE8gt4KH7pump,review,62,1704,11.8,"{""name"": ""SOLPQ"", ""lvl"": 1, ""mc0"": 4441.415, ""high"": 4965.6, ""low"": 1703.6, ""status"": ""dropped"", ""result"": null, ""best"": [0.11802207179468716, 4441.415, 0, 4965.6, 1.9674639105796814], ""vol24"": 3851.05, ""liq"": 2820.39, ""age"": 6.3, ""buyers"": 42, ""sellers"": 16, ""chg5"": 158.93, ""top10"": 29.2, ""dev"": 0.0, ""holders"": 70, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
