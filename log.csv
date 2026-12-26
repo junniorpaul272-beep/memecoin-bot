@@ -490,3 +490,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T15:40:33+00:00,4tusBqwso3Ck5cgPUFAx2dKA839TjJnW2Uqszoy5pump,review,60,1869,26.9,"{""name"": ""Tresk"", ""lvl"": 1, ""mc0"": 6843.24917, ""high"": 8687.47, ""low"": 1856.98, ""status"": ""dropped"", ""result"": null, ""best"": [0.2694949115815988, 6843.24917, 0, 8687.47, 1.9629041790962218], ""vol24"": 8806.95, ""liq"": 3528.57, ""age"": 4.69, ""buyers"": 127, ""sellers"": 77, ""chg5"": 296.0, ""top10"": 24.71, ""dev"": 0.0, ""holders"": 165, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T15:40:33+00:00,GmkNK11Q9n234FsL46ghAPBJFySBDuYYEjxUwr1ppump,in,8,7456,
 2026-12-26T15:40:33+00:00,AAuTJVpU4rVpa8QWrRp9HNHMqA6kSpmdgoR2SJErpump,in,6,9433,
+2026-12-26T15:42:11+00:00,AAuTJVpU4rVpa8QWrRp9HNHMqA6kSpmdgoR2SJErpump,closed,8,2274,-81.5
+2026-12-26T15:43:17+00:00,3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump,call,0,9177,,HCOPY
+2026-12-26T15:43:17+00:00,3uQfZUx2Q8yq6G6jr7QppEvCCjms64fY1W3tEh3Tpump,call,0,6803,,GiveFive
