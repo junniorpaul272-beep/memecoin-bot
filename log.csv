@@ -212,3 +212,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T05:20:43+00:00,Dvpfo96fQScp6Ay51KYEYF9oKnZ63PUbxM227P87pump,call,0,8426,,GANTRA
 2026-12-26T05:22:31+00:00,FSncrTfcRZhafSNw1KijkqHGNzixEL3tA1x82XrVpump,dropped,10,2611,
 2026-12-26T05:28:11+00:00,Dvpfo96fQScp6Ay51KYEYF9oKnZ63PUbxM227P87pump,dropped,8,3136,
+2026-12-26T05:30:15+00:00,5zUWLDhhWU4JvFRALt74XujcpqZztXxA3UN9YL78pQ3s,review,62,42092,453.8,"{""name"": ""Christmas"", ""mc0"": 7600.348234, ""high"": 42092.0, ""low"": 7600.348234, ""status"": ""no_entry"", ""result"": null, ""best"": [4.538167292348831, 7600.348234, 0, 42092.0, 62.04748839934667], ""vol24"": 3025.59, ""age"": 7.04, ""buyers"": 26, ""sellers"": 17, ""chg5"": 8.85, ""top10"": 7.9, ""dev"": 0.0, ""holders"": 73, ""copy"": ""name used before"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
