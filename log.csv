@@ -554,3 +554,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T18:03:18+00:00,29E4fJNAFPmEkcFfDnjgwJWowYowyKSDD3sHXt5Tpump,call,0,6240,,Electrician
 2026-12-26T18:05:19+00:00,D9MLr2kNUAHom3aogE22QJMTccS5vTa8hihBnroA42JM,call,0,3628,,Bob
 2026-12-26T18:06:12+00:00,8czcByQSu4V1vkCKwFS5J3qThYLHyPVTRQ1A9DeDpump,dropped,8,3533,
+2026-12-26T18:10:15+00:00,DB6amwuHXDEPuND5ULr5HtHgkfzh8gPFGq6qx99Vpump,review,62,6058,61.6,"{""name"": ""LINE"", ""lvl"": 1, ""mc0"": 6053.412357, ""high"": 9784.22, ""low"": 1756.5, ""status"": ""dropped"", ""result"": null, ""best"": [3.0318701964133217, 1756.5, 28.009204785029095, 7081.98, 59.991034575303395], ""vol24"": 13309.62, ""liq"": 3175.16, ""age"": 3.45, ""buyers"": 109, ""sellers"": 98, ""chg5"": 13.97, ""top10"": 26.96, ""dev"": 0.0, ""holders"": 139, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T18:11:20+00:00,9D7Vhomrwx94L7q3E71aE5cjkWuVoDzPE8gt4KH7pump,call,0,4441,,SOLPQ
