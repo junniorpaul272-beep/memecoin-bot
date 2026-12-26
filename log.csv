@@ -426,3 +426,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T13:22:11+00:00,EtcXG4pvfv5dcXKvebtJ9iA4ViBskkr5TaZeRCHepump,closed,12,4963,-36.3
 2026-12-26T13:22:11+00:00,YNPHxJB1cHfvpWzRgAy8CY6FMEFgszCc7PjwMwopump,dropped,4,2178,
 2026-12-26T13:25:15+00:00,HD4KGsDUywudAb1dbvLtR8y52uPTFY8LStrex9x5pump,call,0,6823,,FRET
+2026-12-26T13:26:12+00:00,dTN2zozhrwXuhRmM2H77PwvpfBgeUmmCA6pTsLCpump,review,60,2028,382.8,"{""name"": ""gloss"", ""lvl"": 1, ""mc0"": 7986.214369, ""high"": 38561.0, ""low"": 2021.0, ""status"": ""dropped"", ""result"": null, ""best"": [3.8284453958162965, 7986.214369, 0, 38561.0, 4.098563134670258], ""vol24"": 16697.74, ""liq"": 3791.4, ""age"": 3.58, ""buyers"": 188, ""sellers"": 113, ""chg5"": 160.03, ""top10"": 12.77, ""dev"": 0.0, ""holders"": 180, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T13:26:12+00:00,Go3Yu8ukjikfYmgyNh91LAoByqkQ1UZLLBa6WvTzpump,in,14,3381,
+2026-12-26T13:26:12+00:00,HD4KGsDUywudAb1dbvLtR8y52uPTFY8LStrex9x5pump,dropped,2,3693,
+2026-12-26T13:27:16+00:00,DPHxf1xLgbw4ZfwyvGrpCkL7ojazQSNAwC8fT4Nhpump,call,0,7092,,BURNI
