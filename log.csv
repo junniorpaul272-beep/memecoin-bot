@@ -366,3 +366,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T10:51:29+00:00,EvmW1Cggzn6fuwtqQogvwziaQCwMMuMwj5322kznnbRk,call,0,9136,,SOFT
 2026-12-26T10:51:29+00:00,EsB1H2sE2EnLpMZ6UHVMrUrPfJWYa5WMBAURHv29pump,call,0,4621,,COMPED
 2026-12-26T10:53:15+00:00,89dHtMGR5ecivPsAucsNoxc8BDKFTuEwMFD9nw5fpump,call,0,2548,,CHEST
+2026-12-26T10:54:11+00:00,CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump,closed,122,61386,19.5
+2026-12-26T10:54:11+00:00,3qxzy1qBMGSXuCihrFbD7EAU4YLa2ECXMGdixriGpump,review,62,1912,113.2,"{""name"": ""AI/ACC"", ""lvl"": 1, ""mc0"": 6245.758122, ""high"": 13317.42, ""low"": 1911.57, ""status"": ""dropped"", ""result"": null, ""best"": [1.1322343484757829, 6245.758122, 0, 13317.42, 5.965666393438975], ""vol24"": 13331.73, ""liq"": 3400.2, ""age"": 4.15, ""buyers"": 68, ""sellers"": 52, ""chg5"": 22.74, ""top10"": 24.23, ""dev"": 0.0, ""holders"": 140, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
