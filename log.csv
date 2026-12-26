@@ -239,3 +239,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T06:22:42+00:00,F7RYUry5yiSQXztrwycKcWKixwYoerSYWqyak65Mpump,call,0,2794,,dih
 2026-12-26T06:30:16+00:00,AD8zVvV8KqrqBeRF8QT4Ga53TpGNC5MCTHyRH47Mpump,dropped,10,1820,
 2026-12-26T06:33:02+00:00,Gz78kZHQq3gcBJHp5QKm6uQNVwg9d7gRBWaxQQkpump,call,0,4579,,JellyPixel
+2026-12-26T06:36:10+00:00,BhXrjo8QWKcwabtbhNNzYbh7gL4rhRDGu675KZ64pump,review,62,1770,0.0,"{""name"": ""CIRCLEDATA"", ""mc0"": 3305.04923, ""high"": 3305.04923, ""low"": 1770.37, ""status"": ""dropped"", ""result"": null, ""best"": [0.046120302535628266, 1770.37, 6.039438426494598, 1852.02, 11.982969244321188], ""vol24"": 5805.71, ""age"": 3.17, ""buyers"": 59, ""sellers"": 39, ""chg5"": -14.07, ""top10"": 19.25, ""dev"": 3.76, ""holders"": 53, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
