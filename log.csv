@@ -390,3 +390,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T12:02:11+00:00,9k629RyNtd3Rcj6ygZ6MZhDP96TxJaZ2vZLYNhPtpump,dropped,20,1685,
 2026-12-26T12:04:26+00:00,HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump,review,62,2885,0.0,"{""name"": ""DUCKY"", ""lvl"": 1, ""mc0"": 5526.274504, ""high"": 5526.274504, ""low"": 2443.05, ""status"": ""no_entry"", ""result"": null, ""best"": [0.3326684427756996, 2897.72, 52.01710959275564, 3861.7, 54.02470597426097], ""vol24"": 15007.57, ""liq"": 3240.99, ""age"": 4.55, ""buyers"": 78, ""sellers"": 75, ""chg5"": -9.98, ""top10"": 19.98, ""dev"": 0.0, ""holders"": 190, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T12:04:26+00:00,9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump,in,62,296048,
+2026-12-26T12:08:13+00:00,HfA3ifH2gPH5PAPx3AdNHqBfJAYyN6mEUFSehpu4pump,dropped,20,1972,
+2026-12-26T12:09:16+00:00,8BzuDQojij9ny2EHd9fub5dSUZwZsxvGpVmVNUAfpump,call,0,8819,,a/acc
