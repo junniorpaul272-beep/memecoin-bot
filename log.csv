@@ -466,3 +466,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T14:41:18+00:00,4tusBqwso3Ck5cgPUFAx2dKA839TjJnW2Uqszoy5pump,call,0,6843,,Tresk
 2026-12-26T14:44:12+00:00,5tpw55e8DPfvingqDEveVw6VFbHKdHxiJSqBqQkUpump,dropped,20,1952,
 2026-12-26T14:48:13+00:00,4tusBqwso3Ck5cgPUFAx2dKA839TjJnW2Uqszoy5pump,dropped,8,2394,
+2026-12-26T14:50:24+00:00,9MJ1sa9wnKed3aKzreTGUKBdF1qG1fJQHudXN47pump,review,60,1798,0.0,"{""name"": ""J.K."", ""lvl"": 1, ""mc0"": 2642.104144, ""high"": 2642.104144, ""low"": 1797.81, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2642.104144, 0, 2642.104144, 0], ""vol24"": 4900.74, ""liq"": 1991.33, ""age"": 3.86, ""buyers"": 64, ""sellers"": 49, ""chg5"": 44.76, ""top10"": 15.02, ""dev"": 0.0, ""holders"": 47, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
