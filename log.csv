@@ -719,3 +719,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T23:51:20+00:00,Fchn39fDUtfNdTEbY716hCD5GpnywbbeSJBxgXq4pump,call,0,5470,,Limoncello
 2026-12-26T23:52:12+00:00,J8ZmBcSSe3wgSAgYSbqcBzjCCHjUwxKBomqFUvzqpump,dropped,14,2829,
 2026-12-26T23:52:12+00:00,Fchn39fDUtfNdTEbY716hCD5GpnywbbeSJBxgXq4pump,dropped,2,2207,
+2026-12-26T23:54:13+00:00,3Ut23Fp8bz6N6VYMxWJGdKWm8fj3SJbYhxBr89Jgpump,review,62,1686,0.0,"{""name"": ""qtest"", ""lvl"": 1, ""mc0"": 4886.138927, ""high"": 4886.138927, ""low"": 1686.47, ""status"": ""dropped"", ""result"": null, ""best"": [0, 4886.138927, 0, 4886.138927, 0], ""vol24"": 23449.94, ""liq"": 2338.7, ""age"": 4.66, ""buyers"": 58, ""sellers"": 52, ""chg5"": -18.41, ""top10"": 20.55, ""dev"": 0.0, ""holders"": 162, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
