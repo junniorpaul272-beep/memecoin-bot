@@ -690,3 +690,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T22:53:28+00:00,3Ut23Fp8bz6N6VYMxWJGdKWm8fj3SJbYhxBr89Jgpump,call,0,4886,,qtest
 2026-12-26T22:58:11+00:00,5i4FJuq1ccNAopGGLLbVNaJNwsVkf3VgUwDjP1EFpump,review,60,1679,0.0,"{""name"": ""TEKSCANNER"", ""lvl"": 1, ""mc0"": 3776.12313, ""high"": 3776.12313, ""low"": 1678.59, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3776.12313, 0, 3776.12313, 0], ""vol24"": 7689.01, ""liq"": 2544.27, ""age"": 3.1, ""buyers"": 97, ""sellers"": 62, ""chg5"": -19.18, ""top10"": 14.68, ""dev"": 0.99, ""holders"": 79, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T22:59:16+00:00,4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump,call,0,9332,,DFM
+2026-12-26T23:02:22+00:00,3Ut23Fp8bz6N6VYMxWJGdKWm8fj3SJbYhxBr89Jgpump,dropped,10,1740,
+2026-12-26T23:04:46+00:00,24JUgqDdpXhVM8BaSVBfBycEJVRYNDrrKm32Xaq9pump,call,0,7226,,SI1
