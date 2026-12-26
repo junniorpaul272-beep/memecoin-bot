@@ -206,3 +206,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T04:56:41+00:00,DArBpfvJYDw46e2eobc3omNpfEduCzCzptvmSvMhpump,call,0,3159,,Chairman
 2026-12-26T05:09:07+00:00,t9A4PHzkNcqNzKvurbKFFJjUZznFR4QDK8MFJEHpump,call,0,8985,,IF
 2026-12-26T05:12:48+00:00,FSncrTfcRZhafSNw1KijkqHGNzixEL3tA1x82XrVpump,call,0,6499,,fаblе
+2026-12-26T05:16:10+00:00,8Vsz9SaZfBwSSfZAHTe6t83QoT5iRpaTtJopbpT8pump,review,62,1788,73.2,"{""name"": ""Openpilot"", ""mc0"": 6735.212543, ""high"": 11664.67, ""low"": 1787.96, ""status"": ""dropped"", ""result"": null, ""best"": [0.7318933776074008, 6735.212543, 0, 11664.67, 7.994342092672984], ""vol24"": 14250.31, ""age"": 3.96, ""buyers"": 227, ""sellers"": 131, ""chg5"": 214.97, ""top10"": 20.79, ""dev"": 0.0, ""holders"": 207, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T05:16:10+00:00,t9A4PHzkNcqNzKvurbKFFJjUZznFR4QDK8MFJEHpump,dropped,8,3284,
