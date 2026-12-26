@@ -397,3 +397,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T12:27:18+00:00,dTN2zozhrwXuhRmM2H77PwvpfBgeUmmCA6pTsLCpump,call,0,7986,,gloss
 2026-12-26T12:28:12+00:00,GpYXmK8cVvo4gFSxRLm6NMYQSvD6GmGW3Pxnna8Wv4sZ,review,62,144457,1753.8,"{""name"": ""IFRG"", ""lvl"": 1, ""mc0"": 7792.530913, ""high"": 144457.0, ""low"": 7792.530913, ""status"": ""no_entry"", ""result"": null, ""best"": [17.53787961995859, 7792.530913, 0, 144457.0, 6.003597025076548], ""vol24"": 130549.75, ""liq"": 13016.36, ""age"": 4.62, ""buyers"": 83, ""sellers"": 42, ""chg5"": 7.18, ""top10"": 21.13, ""dev"": 0.0, ""holders"": 537, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-26T12:30:17+00:00,3rFoa6JHfp3oNZHE18RPyHpXKVFqaYMK9khcn44jpump,in,12,6854,
+2026-12-26T12:34:12+00:00,3rFoa6JHfp3oNZHE18RPyHpXKVFqaYMK9khcn44jpump,closed,16,5159,-35.0
+2026-12-26T12:34:12+00:00,dTN2zozhrwXuhRmM2H77PwvpfBgeUmmCA6pTsLCpump,dropped,8,2265,
