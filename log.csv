@@ -345,3 +345,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T10:03:16+00:00,3bzWv4DwF7bV54swqYdw94F92NiPDhcqrT5dPS1Kpump,call,0,4782,,Proxy
 2026-12-26T10:04:12+00:00,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,in,84,110289,
 2026-12-26T10:04:12+00:00,3qxzy1qBMGSXuCihrFbD7EAU4YLa2ECXMGdixriGpump,dropped,12,2058,
+2026-12-26T10:06:10+00:00,9uJvqLefhWcQBhhuPtT4g1iarGaXwEQ7abj2Mtwzpump,review,60,1698,3.2,"{""name"": ""JBALL"", ""lvl"": 1, ""mc0"": 7925.20241, ""high"": 8177.83, ""low"": 1697.87, ""status"": ""dropped"", ""result"": null, ""best"": [0.03187648427518197, 7925.20241, 0, 8177.83, 1.9939385215441385], ""vol24"": 13973.08, ""liq"": 3816.46, ""age"": 3.16, ""buyers"": 53, ""sellers"": 23, ""chg5"": 10.45, ""top10"": 12.74, ""dev"": 1.1, ""holders"": 226, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T10:07:19+00:00,G81gt9icSwe9XNdJKzq23zD6i1JuHQQ4am2qRC8svnRL,call,0,7044,,SNOWFLAKES
