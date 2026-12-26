@@ -172,3 +172,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T03:34:14+00:00,4tkAXsWaLXdQ2FAemEaw8ofn5AZJicRYzBBLP3gEpump,in,6,11227,
 2026-12-26T03:34:14+00:00,GbwAqn6Lc8ZuX4VefeR8mptxRbJv7gHS1ZqC1Rcepump,dropped,4,3794,
 2026-12-26T03:34:45+00:00,BY9LbL7H8bCF3GJku4VHMhGyd8KUvVf1D8oUaR9BjmX3,call,0,6086,,JAMES
+2026-12-26T03:36:26+00:00,2k2wZKVqyrLdxrYwDxX63q5YqwjW2fWBUKKVQFw8ETCH,review,60,3062,0.0,"{""name"": ""SLOPPOR"", ""mc0"": 3184.412083, ""high"": 3184.412083, ""low"": 3062.43, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 3184.412083, 0, 3184.412083, 0], ""vol24"": 4764.52, ""age"": 4.59, ""buyers"": 48, ""sellers"": 43, ""chg5"": -11.45, ""top10"": 1.26, ""dev"": 0.0, ""holders"": 43, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T03:36:26+00:00,4tkAXsWaLXdQ2FAemEaw8ofn5AZJicRYzBBLP3gEpump,closed,8,6400,21.8
