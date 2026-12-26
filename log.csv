@@ -185,3 +185,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T04:06:21+00:00,6bu9yHjZC8ko6iWythnUeJhBoZJYf7aJGdNbRQnJpump,in,14,4251,
 2026-12-26T04:12:11+00:00,7Fw6e2mPmaJyzdFA8njdszvNnWznY9DDrUeQa3ezpump,review,62,2078,32.0,"{""name"": ""Ethy"", ""mc0"": 6600.845194, ""high"": 8715.93, ""low"": 2018.25, ""status"": ""dropped"", ""result"": null, ""best"": [1.4717628041517785, 3526.2, 5.894610913594564, 8715.93, 11.68071094751358], ""vol24"": 25753.89, ""age"": 4.56, ""buyers"": 295, ""sellers"": 210, ""chg5"": 212.89, ""top10"": 20.61, ""dev"": 0.0, ""holders"": 240, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T04:14:43+00:00,8Vsz9SaZfBwSSfZAHTe6t83QoT5iRpaTtJopbpT8pump,call,0,6735,,Openpilot
+2026-12-26T04:18:11+00:00,6bu9yHjZC8ko6iWythnUeJhBoZJYf7aJGdNbRQnJpump,closed,26,3106,-37.0
+2026-12-26T04:18:40+00:00,Hm5wkQjD6CEsJdaPEWF6HdTtn4Vy2jmaAqxPyZEvuZy4,call,0,2079,,sloptimism
