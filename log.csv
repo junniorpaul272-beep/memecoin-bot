@@ -543,3 +543,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T17:27:35+00:00,9gCUpKyGZ265cAEKa3AVFhBg65J7AxnSodXgx8zxpump,call,0,2277,,PMAS
 2026-12-26T17:28:24+00:00,DB6amwuHXDEPuND5ULr5HtHgkfzh8gPFGq6qx99Vpump,dropped,20,1904,
 2026-12-26T17:41:17+00:00,DJbYT7rzk3Rx7JjtAJMwopm66km4aBHhSVQaHsNupump,call,0,2679,,TS
+2026-12-26T17:42:26+00:00,3sSRuYEs4MnWtUaB2ckGSSpP74t4mPZN55vGxtd6pump,review,62,3723,0.0,"{""name"": ""SHO"", ""lvl"": 1, ""mc0"": 3723.1647869767, ""high"": 3723.1647869767, ""low"": 3723.1647869767, ""status"": ""watch"", ""result"": null, ""best"": [0, 3723.1647869767, 0, 3723.1647869767, 0], ""vol24"": 3289.89, ""liq"": 2915.07, ""age"": 4.94, ""buyers"": 32, ""sellers"": 26, ""chg5"": 15.65, ""top10"": 9.91, ""dev"": 0.0, ""holders"": 36, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
