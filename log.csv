@@ -232,3 +232,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T06:10:46+00:00,Hcx8hGnKtEgje3x2dZUQ5nMgeypXhrDBTVuUNTXipump,call,0,5842,,pigun
 2026-12-26T06:12:25+00:00,FSncrTfcRZhafSNw1KijkqHGNzixEL3tA1x82XrVpump,review,60,1815,86.0,"{""name"": ""f\u0430bl\u0435"", ""mc0"": 6498.63753, ""high"": 12084.84, ""low"": 1815.32, ""status"": ""dropped"", ""result"": null, ""best"": [1.035684325781184, 5936.5, 3.8683080871899924, 12084.84, 5.863383030891418], ""vol24"": 24094.86, ""age"": 4.43, ""buyers"": 86, ""sellers"": 84, ""chg5"": -16.2, ""top10"": 19.74, ""dev"": 0.0, ""holders"": 226, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-26T06:14:24+00:00,Hcx8hGnKtEgje3x2dZUQ5nMgeypXhrDBTVuUNTXipump,in,4,4708,
+2026-12-26T06:16:13+00:00,Hcx8hGnKtEgje3x2dZUQ5nMgeypXhrDBTVuUNTXipump,closed,6,2693,-51.4
