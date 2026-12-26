@@ -454,3 +454,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T14:25:23+00:00,5tpw55e8DPfvingqDEveVw6VFbHKdHxiJSqBqQkUpump,call,0,3508,,OVL
 2026-12-26T14:25:23+00:00,FkbiagJX1zctqvzVbi39bwScEp3zAy8ZLs27XBP8pump,call,0,2430,,BLOOD
 2026-12-26T14:26:11+00:00,GradVv3jwuNccuwi2itA3krzyXbbaZTJx8iqxbjRpump,in,4,9070,
+2026-12-26T14:28:11+00:00,DPHxf1xLgbw4ZfwyvGrpCkL7ojazQSNAwC8fT4Nhpump,review,62,1682,0.0,"{""name"": ""BURNI"", ""lvl"": 1, ""mc0"": 7091.997608, ""high"": 7091.997608, ""low"": 1682.29, ""status"": ""dropped"", ""result"": null, ""best"": [0, 7091.997608, 0, 7091.997608, 0], ""vol24"": 3601.51, ""liq"": 3625.01, ""age"": 5.07, ""buyers"": 29, ""sellers"": 17, ""chg5"": -17.14, ""top10"": 0.2, ""dev"": 0.0, ""holders"": 33, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-26T14:28:11+00:00,GradVv3jwuNccuwi2itA3krzyXbbaZTJx8iqxbjRpump,closed,6,3887,-64.4
