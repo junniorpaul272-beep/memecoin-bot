@@ -559,3 +559,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-26T18:13:18+00:00,965F6spZ6ni7areEmHTBQhTXeM4D6338j3VSYgWfpump,call,0,2633,,VESSEL
 2026-12-26T18:14:13+00:00,CmfwzYS2aN9khTWHoG3tBdw1fEeweZ9Z7rf611MHM1zx,review,60,8687,40.7,"{""name"": ""FIRE"", ""lvl"": 1, ""mc0"": 8839.0960448391, ""high"": 12441.0, ""low"": 8687.0, ""status"": ""no_entry"", ""result"": null, ""best"": [0.4074968681060944, 8839.0960448391, 0, 12441.0, 7.989757871627807], ""vol24"": 26758.32, ""liq"": 15807.8, ""age"": 3.21, ""buyers"": 480, ""sellers"": 51, ""chg5"": 18.13, ""top10"": 6.07, ""dev"": 0.96, ""holders"": 691, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-26T18:14:13+00:00,29E4fJNAFPmEkcFfDnjgwJWowYowyKSDD3sHXt5Tpump,dropped,12,2268,
+2026-12-26T18:18:14+00:00,fCLHZtp3W1QMcdFk5YAbYTczK2dzRXFuu24FvKApump,dropped,22,1923,
+2026-12-26T18:18:14+00:00,9D7Vhomrwx94L7q3E71aE5cjkWuVoDzPE8gt4KH7pump,dropped,8,1877,
+2026-12-26T18:19:20+00:00,qKffJ7FxdnhBQhGGTtSNWDeBpWa4HrNRcoTkmgdpump,call,0,4050,,VC
