@@ -1150,3 +1150,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T17:58:12+00:00,8pRVjzKBVtuNupwusx7oi4xSsQ3eLdzUab7xUJCVpump,in,8,3893,
 2026-12-27T17:58:12+00:00,44J3NR5AE1cCyvPBBJpyGPDoExuN6Xqa7eS3VFcEpump,closed,6,4021,-45.0
 2026-12-27T17:59:16+00:00,FaSt6MfM6a6FPXEjes9S3F5VZnfjyHk8CDGgPvbSpump,call,0,2002,,RACCOONI
+2026-12-27T18:02:16+00:00,9eBneTZMdLPmz9znHfWk728bnCikv5tXmtnx1b8apump,review,60,8740,0.0,"{""name"": ""paperclip"", ""lvl"": 1, ""mc0"": 8740.466743, ""high"": 8740.466743, ""low"": 8740.466743, ""status"": ""watch"", ""result"": null, ""best"": [0, 8740.466743, 0, 8740.466743, 0], ""vol24"": 19044.6, ""liq"": 5208.99, ""age"": 5.82, ""buyers"": 48, ""sellers"": 34, ""chg5"": 3.53, ""top10"": 24.95, ""dev"": 0.0, ""holders"": 152, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-27T18:03:20+00:00,85aYFEyy3FxKxMRoc2wbFrP67aKsNtd2wKGjvqGSpump,call,0,4558,,Encrypt
