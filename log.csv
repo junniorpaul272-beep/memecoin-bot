@@ -756,3 +756,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T01:04:14+00:00,QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK,in,14,5936,
 2026-12-27T01:08:27+00:00,EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP,closed,208,56644,-16.0
 2026-12-27T01:08:27+00:00,QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK,in,18,14924,
+2026-12-27T01:12:13+00:00,6Hn8zkc78ofor49bGuoqbG5o3DQEiUKJW5qkg2Crpump,review,62,1709,0.0,"{""name"": ""PLUK"", ""lvl"": 1, ""mc0"": 5571.040257, ""high"": 5571.040257, ""low"": 1709.31, ""status"": ""dropped"", ""result"": null, ""best"": [0, 5571.040257, 0, 5571.040257, 0], ""vol24"": 23715.05, ""liq"": 3122.34, ""age"": 3.1, ""buyers"": 297, ""sellers"": 229, ""chg5"": 26.0, ""top10"": 27.35, ""dev"": 0.0, ""holders"": 239, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
