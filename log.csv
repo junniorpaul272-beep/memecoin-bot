@@ -1187,3 +1187,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T19:24:12+00:00,57Z7EG1CGHJvnydTGxG8qXbKfMoFFtYdYgazkpgepump,review,62,2708,94.8,"{""name"": ""MTRX"", ""lvl"": 1, ""mc0"": 3668.4251, ""high"": 7145.7, ""low"": 2626.74, ""status"": ""closed"", ""result"": 0.7182500642520334, ""best"": [1.7203682130701936, 2626.74, 15.974812650680542, 7145.7, 25.95605231920878], ""vol24"": 3039.34, ""liq"": 2565.01, ""age"": 3.01, ""buyers"": 38, ""sellers"": 23, ""chg5"": 21.16, ""top10"": 23.66, ""dev"": 1.52, ""holders"": 45, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-27T19:31:36+00:00,45A4VfYciT3wzobLBGfLNGcPyxD6T72kJFqZiXXZpump,call,0,9582,,dINU
 2026-12-27T19:31:36+00:00,2KDMvFjQGnE6FQujpKbQYQJeRX2wHzjSwDxTjojApump,call,0,4652,,SEMYON
+2026-12-27T19:32:12+00:00,2KDMvFjQGnE6FQujpKbQYQJeRX2wHzjSwDxTjojApump,dropped,2,1960,
