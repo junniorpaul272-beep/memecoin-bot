@@ -1055,3 +1055,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T13:56:12+00:00,4JdZZF2CVwqgi87ZD8XnR9cexoF8cgEhip2dwCgj9WdH,dropped,4,2128,
 2026-12-27T13:57:17+00:00,41d9hpRerimuuSWVdfu6eB2HHrqAiVpGsvvMah2fpump,call,0,3520,,IShowSnape
 2026-12-27T13:58:10+00:00,35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm,closed,24,6309,-35.0
+2026-12-27T14:02:20+00:00,DPRgq7giFthPpdxXVfEaDHFffU7f7UA5Qa8x7dPYpump,review,60,4091,0.0,"{""name"": ""Jenga"", ""lvl"": 1, ""mc0"": 4091.107079, ""high"": 4091.107079, ""low"": 4091.107079, ""status"": ""watch"", ""result"": null, ""best"": [0, 4091.107079, 0, 4091.107079, 0], ""vol24"": 5112.49, ""liq"": 3545.65, ""age"": 4.65, ""buyers"": 13, ""sellers"": 9, ""chg5"": 18.5, ""top10"": 0.75, ""dev"": 0.0, ""holders"": 49, ""copy"": null, ""devhist"": null, ""lp"": 100.0, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-27T14:03:23+00:00,41eRkUzfsUMVY8ScHZEke22MXEEYjBXT98fs1mJUpump,call,0,6938,,Jrc02
