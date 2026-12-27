@@ -1266,3 +1266,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T23:30:17+00:00,76HnkwGHaQHvwTndBYQkL1zH3bnh6aTp4AdLzjiPpump,dropped,20,1707,
 2026-12-27T23:31:21+00:00,6qe3CvzLTciyMsJWuGB68c7WnCQkgFCmyyB4dfyapump,call,0,3063,,Highwall
 2026-12-27T23:32:27+00:00,6qe3CvzLTciyMsJWuGB68c7WnCQkgFCmyyB4dfyapump,dropped,2,1718,
+2026-12-27T23:36:14+00:00,91y9Bao2NY9U9Kbpiwwanr8PQNpjouu8gMi5589Lpump,review,62,1679,0.0,"{""name"": ""TWITCHPAD"", ""lvl"": 1, ""mc0"": 4574.1425953352, ""high"": 4574.1425953352, ""low"": 1679.08, ""status"": ""dropped"", ""result"": null, ""best"": [0, 4574.1425953352, 0, 4574.1425953352, 0], ""vol24"": 6846.93, ""liq"": 2820.34, ""age"": 3.18, ""buyers"": 54, ""sellers"": 21, ""chg5"": 169.44, ""top10"": 5.15, ""dev"": 0.0, ""holders"": 27, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-27T23:37:19+00:00,4CxZziW8w8QgM5eLQ8AXEm7cXfbXLrJoXtQY7bqspump,call,0,8328,,ROOTED
