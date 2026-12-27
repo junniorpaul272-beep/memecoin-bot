@@ -1070,3 +1070,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T14:28:29+00:00,3vkwuSBfm7we4uKPPpaWtLazsZdKNfggufZh5j1kETCH,dropped,2,4681,
 2026-12-27T14:31:24+00:00,F6mUwsEZTqr9wwU6Y4EUu1KSY2t7iEUxonCvx2o8m7kr,call,0,9952,,Mutana
 2026-12-27T14:32:13+00:00,F6mUwsEZTqr9wwU6Y4EUu1KSY2t7iEUxonCvx2o8m7kr,dropped,2,1797,
+2026-12-27T14:34:12+00:00,35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm,review,60,3728,82.8,"{""name"": ""GenZ"", ""lvl"": 1, ""mc0"": 6700.638255, ""high"": 12249.78, ""low"": 3072.01, ""status"": ""closed"", ""result"": -0.34956444996644354, ""best"": [1.9579266614187678, 4141.34, 4.020698773860931, 12249.78, 8.039595727125803], ""vol24"": 23839.72, ""liq"": 3033.88, ""age"": 3.72, ""buyers"": 258, ""sellers"": 189, ""chg5"": 141.44, ""top10"": 25.61, ""dev"": 0.0, ""holders"": 242, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
