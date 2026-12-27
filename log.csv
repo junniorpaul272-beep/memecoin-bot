@@ -1120,3 +1120,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T16:11:16+00:00,7qfin9rCRMhWAff2SzfJe2PoakUfbW2ECX68FYFMpump,call,0,6825,,AAA
 2026-12-27T16:14:12+00:00,7qfin9rCRMhWAff2SzfJe2PoakUfbW2ECX68FYFMpump,dropped,4,2836,
 2026-12-27T16:21:17+00:00,2cs6wV3rpFYgHJTJgjakP1x9SwYCLTgGWNcApntii8D6,call,0,9047,,A
+2026-12-27T16:22:10+00:00,42LY14HuBnAkfgHYbACDv5kf1QQJ9G3qvpvF2T3Qpump,review,62,1739,0.0,"{""name"": ""HARRY"", ""lvl"": 1, ""mc0"": 4031.723939, ""high"": 4031.723939, ""low"": 1738.58, ""status"": ""dropped"", ""result"": null, ""best"": [0.10552641540042185, 2219.16, 5.919279233614604, 2453.34, 7.902163680394491], ""vol24"": 21450.29, ""liq"": 2511.31, ""age"": 4.67, ""buyers"": 271, ""sellers"": 218, ""chg5"": 75.62, ""top10"": 20.24, ""dev"": 0.0, ""holders"": 249, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
