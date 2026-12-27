@@ -1063,3 +1063,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T14:09:17+00:00,Gz7tBRDczGXW4RsMaGgd1urSRR5uG6LTrUn9ZTQzpump,call,0,4221,,FREE18
 2026-12-27T14:10:14+00:00,41d9hpRerimuuSWVdfu6eB2HHrqAiVpGsvvMah2fpump,dropped,14,1911,
 2026-12-27T14:15:19+00:00,8QvGkqSJdD1meJVBnYkWmusScotjCAzrZfB2w9Topump,call,0,3241,,KOUQUAD
+2026-12-27T14:16:21+00:00,Ert8NNXDBstdcfYniENaxg2uecET8917n5rwXVXBpump,review,62,1908,0.0,"{""name"": ""408"", ""lvl"": 1, ""mc0"": 9873.662209, ""high"": 9873.662209, ""low"": 1848.86, ""status"": ""closed"", ""result"": -0.7026875973272695, ""best"": [0.37501362832006824, 7154.22, 5.965941075483958, 9837.15, 8.024737159411112], ""vol24"": 35818.23, ""liq"": 4178.83, ""age"": 4.43, ""buyers"": 298, ""sellers"": 228, ""chg5"": 90.43, ""top10"": 22.24, ""dev"": 0.0, ""holders"": 316, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
