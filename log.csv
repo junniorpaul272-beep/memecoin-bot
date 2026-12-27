@@ -839,3 +839,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T05:02:23+00:00,6QnsAvaKBGjrt4SgDiUUBGAvKrv5ogfEX93Z1Sdi8xaD,review,60,527,240.0,"{""name"": ""\u4ed9\u6c14"", ""lvl"": 1, ""mc0"": 9108.968313, ""high"": 30968.0, ""low"": 527.0, ""status"": ""no_entry"", ""result"": null, ""best"": [2.3997263944593548, 9108.968313, 0, 30968.0, 21.997382680575054], ""vol24"": 194211.12, ""liq"": 15186.04, ""age"": 4.14, ""buyers"": 133, ""sellers"": 50, ""chg5"": -0.36, ""top10"": 15.05, ""dev"": 0.0, ""holders"": 443, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-27T05:05:33+00:00,9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump,call,0,380254,,486
 2026-12-27T05:11:17+00:00,DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump,call,0,12844,,Cryptokoin
+2026-12-27T05:12:26+00:00,Dzv9HZu99BFLqyKgan2Ggy4f8pCm84K6BFBTetHJoEmj,closed,40,1683,-26.1
+2026-12-27T05:12:26+00:00,9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump,in,8,362618,
