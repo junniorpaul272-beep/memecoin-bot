@@ -736,3 +736,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T00:28:30+00:00,43UK4Trpd1kkNTfg8fpWnmijnmtbSAHsSgsSwcJKM5Ca,dropped,10,2064,
 2026-12-27T00:29:35+00:00,68n6DrsFjroXWb4bRtwwaxKJdW2Puw2WyT14iobWsbVn,call,0,3401,,everything
 2026-12-27T00:29:35+00:00,3ceW4Ph1DoEQ4wLRMcq2y3Q1uYpQryNXRYfH4bbmpump,call,0,2247,,MATCHED
+2026-12-27T00:34:13+00:00,4Uap4BbNsM4LaZEYtAQEerYhek2qxqUAe8oeeZnvBaAb,review,60,1706,0.0,"{""name"": ""Nigga"", ""lvl"": 1, ""mc0"": 2421.328089, ""high"": 2421.328089, ""low"": 1706.02, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2421.328089, 0, 2421.328089, 0], ""vol24"": 23192.44, ""liq"": 1843.9, ""age"": 3.24, ""buyers"": 274, ""sellers"": 248, ""chg5"": 23.81, ""top10"": 13.41, ""dev"": 0.0, ""holders"": 225, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-27T00:35:17+00:00,HEjidDCvvbESE35Q4571mvoCPC3VgApVakoXYXK8xSmz,call,0,3652,,FLYSCAN
