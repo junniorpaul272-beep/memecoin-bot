@@ -847,3 +847,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T05:31:20+00:00,Bw8UPQxqGJKpCVfhVXV4ktbBchnTSHYpZradmVHRpump,call,0,8314,,BabyGrok
 2026-12-27T05:32:14+00:00,Dzv9HZu99BFLqyKgan2Ggy4f8pCm84K6BFBTetHJoEmj,review,60,1674,0.0,"{""name"": ""pCAT"", ""lvl"": 1, ""mc0"": 2552.078162, ""high"": 2552.078162, ""low"": 1674.39, ""status"": ""closed"", ""result"": -0.2612972971731756, ""best"": [0.13186002630224714, 1748.9, 8.063895344734192, 1979.51, 10.011007869243622], ""vol24"": 3755.74, ""liq"": 1925.26, ""age"": 4.75, ""buyers"": 22, ""sellers"": 14, ""chg5"": 39.48, ""top10"": 17.1, ""dev"": 0.0, ""holders"": 45, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-27T05:36:13+00:00,DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump,closed,26,11985,-26.5
+2026-12-27T05:38:10+00:00,Bw8UPQxqGJKpCVfhVXV4ktbBchnTSHYpZradmVHRpump,dropped,8,3505,
