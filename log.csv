@@ -788,3 +788,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T02:10:15+00:00,AuK669h9jFNXeE9QnWhNWuvoYAYtHuzVNmciAyLRpump,dropped,6,3894,
 2026-12-27T02:14:31+00:00,3wzbPZPfrCbvaPZ9NoB6iCgTke7RTRQwdWDR46qSpump,dropped,8,4401,
 2026-12-27T02:18:11+00:00,139R82pGyJpWDtRYqhTZBWMQ7DejNS5DvwpUSRRG6M6J,review,252,449550000000,1051166822.6,"{""name"": ""X"", ""lvl"": 2, ""mc0"": 42766.75667, ""high"": 449550000000.0, ""low"": 42766.75667, ""status"": ""no_entry"", ""result"": null, ""best"": [10511668.22637718, 42766.75667, 0, 449550000000.0, 65.83701919317245], ""vol24"": 767497.38, ""liq"": 77076.53, ""age"": 10.56, ""buyers"": 57, ""sellers"": 15, ""chg5"": 0.88, ""top10"": 7.63, ""dev"": 0.12, ""holders"": 379, ""copy"": ""copy check unavailable"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-27T02:31:19+00:00,89nAuKv4pMhJce78eZGYDy27Wa4LdVcC6e48gLmkpump,call,0,8801,,ALTS
