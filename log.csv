@@ -1263,3 +1263,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T23:25:15+00:00,Gqg9qY8QxyLJW98SEyLaCwoESP9fijtGLCz5QtYSpump,call,0,7374,,DRAW
 2026-12-27T23:26:12+00:00,45WSN6xphB7CjXHbHRnQEMWmHRchQL7GUGQZLekXpump,review,60,3036,0.0,"{""name"": ""WIGGLES"", ""lvl"": 1, ""mc0"": 3507.035646, ""high"": 3507.035646, ""low"": 3036.09, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 3507.035646, 0, 3507.035646, 0], ""vol24"": 7013.13, ""liq"": 2762.62, ""age"": 4.52, ""buyers"": 66, ""sellers"": 63, ""chg5"": 7.42, ""top10"": 3.9, ""dev"": 0.0, ""holders"": 61, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-27T23:26:12+00:00,Gqg9qY8QxyLJW98SEyLaCwoESP9fijtGLCz5QtYSpump,dropped,2,1989,
+2026-12-27T23:30:17+00:00,76HnkwGHaQHvwTndBYQkL1zH3bnh6aTp4AdLzjiPpump,dropped,20,1707,
+2026-12-27T23:31:21+00:00,6qe3CvzLTciyMsJWuGB68c7WnCQkgFCmyyB4dfyapump,call,0,3063,,Highwall
