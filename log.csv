@@ -949,3 +949,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T08:57:17+00:00,4mcT1FxHHCAmWMsiBpSkjLxZ2yfPFNwyfJuHsCnyxnMJ,call,0,7330,,NOTME
 2026-12-27T08:59:18+00:00,wVH3TDdt1oA7RPu81ydhT4xRo4A9mLH6BchU5Qfpump,call,0,7039,,Percoball
 2026-12-27T08:59:18+00:00,5s2sdmo9aq3w1fkHRuR4vwp6vefm4QukVswALycB1dyL,call,0,9309,,SGE
+2026-12-27T09:02:13+00:00,85iwpMiwSphZZDGixSp6gn13qyxNxX11bqDB91MYpump,review,64,1691,0.0,"{""name"": ""daz"", ""lvl"": 1, ""mc0"": 4498.435193, ""high"": 4498.435193, ""low"": 1684.0, ""status"": ""dropped"", ""result"": null, ""best"": [0.003966745843230424, 1684.0, 3.759953025976817, 1690.68, 57.7449192126592], ""vol24"": 4650.22, ""liq"": 2547.24, ""age"": 4.3, ""buyers"": 39, ""sellers"": 22, ""chg5"": 69.33, ""top10"": 14.37, ""dev"": 0.0, ""holders"": 87, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-27T09:02:13+00:00,wVH3TDdt1oA7RPu81ydhT4xRo4A9mLH6BchU5Qfpump,dropped,4,3208,
