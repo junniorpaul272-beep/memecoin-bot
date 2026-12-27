@@ -867,3 +867,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T06:30:31+00:00,Bw8UPQxqGJKpCVfhVXV4ktbBchnTSHYpZradmVHRpump,review,60,3167,0.0,"{""name"": ""BabyGrok"", ""lvl"": 1, ""mc0"": 8313.930258, ""high"": 8313.930258, ""low"": 3166.88, ""status"": ""dropped"", ""result"": null, ""best"": [0.0740377656667699, 5416.56, 3.9270888884862263, 5817.59, 5.94545574982961], ""vol24"": 10531.92, ""liq"": 5427.37, ""age"": 3.13, ""buyers"": 91, ""sellers"": 57, ""chg5"": 154.64, ""top10"": 17.87, ""dev"": 0.0, ""holders"": 89, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-27T06:33:17+00:00,55QRhwS215g75jzcEPZidTDYz1Nr82eJBxznGqFkpump,call,0,6822,,ACAT
 2026-12-27T06:37:14+00:00,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,call,0,982471,,TWO
+2026-12-27T06:38:14+00:00,CxATrwrTmc5rqd8TJ6BfBw4icjtpkk3BAh6rf94Nb5w4,dropped,22,1738,
+2026-12-27T06:38:14+00:00,55QRhwS215g75jzcEPZidTDYz1Nr82eJBxznGqFkpump,in,6,6692,
+2026-12-27T06:39:18+00:00,5kz26n39yb8AUjt3Xn2VABtiAbqqD3eM4nyAu4PTpump,call,0,6818,,PAWTER
