@@ -1238,3 +1238,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T22:39:16+00:00,2ggPaQJ3GzhmbqtioZHceG3JmLTPqL1aTVnM15xJUAvF,call,0,7275,,ELECT
 2026-12-27T22:40:14+00:00,Dr7kHSTd1FFaw62XH5wyF5eZofgQkzCLENJMR61Tpump,in,18,2257,
 2026-12-27T22:40:14+00:00,2ggPaQJ3GzhmbqtioZHceG3JmLTPqL1aTVnM15xJUAvF,dropped,2,83,
+2026-12-27T22:42:27+00:00,CtuzbDXMZ2ZZQMwntGeVZZiP8276Ky9VumPJPgwRpump,review,62,1757,0.0,"{""name"": ""LEZ"", ""lvl"": 1, ""mc0"": 5878.4686464564, ""high"": 5878.4686464564, ""low"": 1757.09, ""status"": ""dropped"", ""result"": null, ""best"": [0.000642523046430421, 1836.51, 25.935073550542196, 1837.69, 41.95814840793609], ""vol24"": 41391.97, ""liq"": 3334.41, ""age"": 4.39, ""buyers"": 500, ""sellers"": 388, ""chg5"": 283.74, ""top10"": 24.34, ""dev"": 0.0, ""holders"": 431, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
