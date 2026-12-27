@@ -776,3 +776,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T01:55:18+00:00,GdbBssXAgTJUk45roiKBew2anLRsHtjStRmwCKdwiVzD,call,0,4389,,QRT
 2026-12-27T01:55:18+00:00,5vVr8yKaibiCbVneuV6i6muTAz1y2ojBtVUX9R3zpump,call,0,6499,,ZPRINT
 2026-12-27T01:57:15+00:00,AD32X2w6srEf1qmGTNaB4x8F8soRyNVLJNLprDE8pump,call,0,5283,,VideoShards
+2026-12-27T01:58:23+00:00,BHgUCvfSWYMp3L298wzfncvFThyRQybnwU9oUzU7pump,review,62,1669,0.0,"{""name"": ""HarryPotter"", ""lvl"": 1, ""mc0"": 2491.185391, ""high"": 2491.185391, ""low"": 1668.59, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2491.185391, 0, 2491.185391, 0], ""vol24"": 3376.22, ""liq"": 1888.86, ""age"": 3.04, ""buyers"": 12, ""sellers"": 5, ""chg5"": 3.84, ""top10"": 2.42, ""dev"": 0.0, ""holders"": 38, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
