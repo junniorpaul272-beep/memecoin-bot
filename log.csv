@@ -773,3 +773,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T01:52:12+00:00,QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK,review,62,24505,329.1,"{""name"": ""QPUMP"", ""lvl"": 1, ""mc0"": 5711.32625, ""high"": 24504.89, ""low"": 5472.71, ""status"": ""closed"", ""result"": 1.9853715050707723, ""best"": [3.4776518397649427, 5472.71, 11.941881561279297, 24504.89, 21.944801676273347], ""vol24"": 8446.94, ""liq"": 3105.34, ""age"": 3.53, ""buyers"": 128, ""sellers"": 84, ""chg5"": 50.58, ""top10"": 28.26, ""dev"": 1.74, ""holders"": 132, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-27T01:52:12+00:00,USK1aPc7XLH5fPu5cmLgjNwhBJUvU9afj6aLVAmpump,closed,18,5092,-33.8
 2026-12-27T01:53:16+00:00,Aoych1uALZt8WP7P1q34fBf37roYJvzBtiAXQqNkpump,call,0,69108,,BLACKGUY
+2026-12-27T01:55:18+00:00,GdbBssXAgTJUk45roiKBew2anLRsHtjStRmwCKdwiVzD,call,0,4389,,QRT
+2026-12-27T01:55:18+00:00,5vVr8yKaibiCbVneuV6i6muTAz1y2ojBtVUX9R3zpump,call,0,6499,,ZPRINT
