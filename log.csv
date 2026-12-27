@@ -850,3 +850,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T05:38:10+00:00,Bw8UPQxqGJKpCVfhVXV4ktbBchnTSHYpZradmVHRpump,dropped,8,3505,
 2026-12-27T05:41:22+00:00,6DaKQdepJqANhPCJ7Qji8og4vfYjcdi6J6AfPXCQpump,call,0,2794,,GJSD
 2026-12-27T05:41:22+00:00,3yUVSd5FBDwCwSWLBT28Ft6vtmghz2GQ3bhrD37qpump,call,0,2966,,DISPERSE
+2026-12-27T05:42:11+00:00,FZjntgXJzytVJNNuXL488BTFcw6FsNdESp1rgQJ2pump,review,62,1678,0.0,"{""name"": ""BeeTrader"", ""lvl"": 1, ""mc0"": 8815.307056, ""high"": 8815.307056, ""low"": 1677.9, ""status"": ""dropped"", ""result"": null, ""best"": [0.03551293878654027, 6438.78, 3.926388609409332, 6667.44, 6.0399218678474424], ""vol24"": 17647.74, ""liq"": 4006.53, ""age"": 4.42, ""buyers"": 183, ""sellers"": 130, ""chg5"": 373.05, ""top10"": 24.9, ""dev"": 0.0, ""holders"": 167, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
