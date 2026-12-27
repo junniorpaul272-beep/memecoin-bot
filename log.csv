@@ -1196,3 +1196,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T19:57:17+00:00,5dKGbZCpvvWRexN4WSd14De1uEkvEAyycJqkbK1Xpump,call,0,9081,,UP
 2026-12-27T19:57:17+00:00,6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump,call,0,1607382,,PINO
 2026-12-27T20:02:20+00:00,5dKGbZCpvvWRexN4WSd14De1uEkvEAyycJqkbK1Xpump,dropped,6,2011,
+2026-12-27T20:10:17+00:00,63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump,review,1440,149514,16.9,"{""name"": ""DEXDATA"", ""lvl"": 3, ""mc0"": 170828.021032252, ""high"": 199713.0, ""low"": 110649.0, ""status"": ""closed"", ""result"": -0.1540323728874917, ""best"": [0.7750092635270089, 110649.0, 1226.2885756691296, 196403.0, 1241.9936870257059], ""vol24"": 386550.51, ""liq"": 34585.87, ""age"": 43125.1, ""buyers"": 26, ""sellers"": 22, ""chg5"": -3.0, ""top10"": 23.18, ""dev"": 3.93, ""holders"": 4407, ""copy"": null, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
