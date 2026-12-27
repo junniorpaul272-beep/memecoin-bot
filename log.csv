@@ -1247,3 +1247,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T22:51:19+00:00,HnNhDDAZR3HiCUwNChdwGvy5gYghNcXHH5WfqUk7pump,call,0,2085,,NBS
 2026-12-27T22:52:10+00:00,87akrZ2xFNH8XkAA4HdLhEBKVdWn7o8s9xUHPnZWpump,in,6,5320,
 2026-12-27T22:57:15+00:00,C6E4CWSSKXwZKuqQp2tpqskvD1TvisHj4stsM6e7pump,call,0,4222,,Inspector
+2026-12-27T23:02:13+00:00,DcR78fqzqdaAbqAeDQPoCQM3qxHHxg6aSevDYqQopump,review,60,3102,0.0,"{""name"": ""MISO"", ""lvl"": 1, ""mc0"": 8512.106787, ""high"": 8512.106787, ""low"": 3102.4, ""status"": ""dropped"", ""result"": null, ""best"": [0.00435359482544162, 3376.52, 12.030598624547322, 3391.22, 24.02033024628957], ""vol24"": 34135.42, ""liq"": 5250.2, ""age"": 7.49, ""buyers"": 38, ""sellers"": 28, ""chg5"": 21.95, ""top10"": 19.14, ""dev"": 0.0, ""holders"": 326, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-27T23:02:13+00:00,87akrZ2xFNH8XkAA4HdLhEBKVdWn7o8s9xUHPnZWpump,closed,16,3720,-39.8
+2026-12-27T23:02:13+00:00,C6E4CWSSKXwZKuqQp2tpqskvD1TvisHj4stsM6e7pump,dropped,6,1733,
+2026-12-27T23:03:18+00:00,CLaimsymaoceYVrGNXBUGKsSpnK11pHrSxz4J6PzoZxq,call,0,9375,,claimsy
