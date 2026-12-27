@@ -881,3 +881,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T06:54:11+00:00,55QRhwS215g75jzcEPZidTDYz1Nr82eJBxznGqFkpump,closed,22,5077,-34.4
 2026-12-27T06:54:11+00:00,5kz26n39yb8AUjt3Xn2VABtiAbqqD3eM4nyAu4PTpump,closed,16,2972,-53.2
 2026-12-27T06:59:33+00:00,BoNDdfARJk221GykiBsmtTAr36PhagihiMch7p1woBnj,call,0,6476,,BONDY
+2026-12-27T07:02:13+00:00,EP7NGEFHqu6JexmGMQQ8W2XUHRvNN1HiKRAXz9ibpump,review,60,1692,0.0,"{""name"": ""Kinkuma"", ""lvl"": 1, ""mc0"": 3755.292646, ""high"": 3755.292646, ""low"": 1691.89, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3755.292646, 0, 3755.292646, 0], ""vol24"": 7983.69, ""liq"": 2535.11, ""age"": 6.31, ""buyers"": 27, ""sellers"": 20, ""chg5"": 43.3, ""top10"": 22.11, ""dev"": 0.0, ""holders"": 77, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-27T07:02:13+00:00,BoNDdfARJk221GykiBsmtTAr36PhagihiMch7p1woBnj,dropped,4,2122,
+2026-12-27T07:03:19+00:00,9sXEq5jNYj1Ezg2Ukbx5zcEVfzGd43qsQUwjofsRpump,call,0,5833,,SolTrail
