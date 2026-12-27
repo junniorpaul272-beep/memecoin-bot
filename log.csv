@@ -915,3 +915,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T07:55:16+00:00,F7o4ugZ7v52qE429hnreDu7DVMDrs42N3VVa8M66ZBUE,call,0,9066,,GORKS
 2026-12-27T07:58:27+00:00,BoNDdfARJk221GykiBsmtTAr36PhagihiMch7p1woBnj,review,60,1709,0.0,"{""name"": ""BONDY"", ""lvl"": 1, ""mc0"": 6476.077789, ""high"": 6476.077789, ""low"": 1708.28, ""status"": ""dropped"", ""result"": null, ""best"": [0.00014634603226637566, 1708.28, 26.04318958123525, 1708.53, 30.18350556294123], ""vol24"": 18061.64, ""liq"": 3382.28, ""age"": 4.79, ""buyers"": 151, ""sellers"": 114, ""chg5"": 12.76, ""top10"": 22.6, ""dev"": 0.0, ""holders"": 238, ""copy"": null, ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
 2026-12-27T07:59:31+00:00,85iwpMiwSphZZDGixSp6gn13qyxNxX11bqDB91MYpump,call,0,4498,,daz
+2026-12-27T08:02:13+00:00,85iwpMiwSphZZDGixSp6gn13qyxNxX11bqDB91MYpump,dropped,4,1684,
