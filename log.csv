@@ -822,3 +822,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T04:25:16+00:00,AM9vE9P29UxMSojFSYDh8bNjM7yvjXyVR3yYoKJ1pump,call,0,7179,,Moonscope
 2026-12-27T04:25:16+00:00,77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump,call,0,71114,,1SOL
 2026-12-27T04:28:55+00:00,rU7SfPncjmspNigtUSRKNBp4SZJxfQW5zK1YgJMcART,call,0,6703,,Artcoin
+2026-12-27T04:30:17+00:00,6iDAjPz1hk55KexsWJuGt3hzFdxA8w1xvgTtkpThpump,review,62,2101,107.9,"{""name"": ""me(me)"", ""lvl"": 1, ""mc0"": 5677.201528, ""high"": 11802.56, ""low"": 2043.0, ""status"": ""closed"", ""result"": -0.3449588213809107, ""best"": [1.0789397631543793, 5677.201528, 0, 11802.56, 12.020955324172974], ""vol24"": 8980.14, ""liq"": 3504.05, ""age"": 3.12, ""buyers"": 158, ""sellers"": 101, ""chg5"": 110.73, ""top10"": 23.87, ""dev"": 0.0, ""holders"": 147, ""copy"": ""name used before"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
