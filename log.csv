@@ -1215,3 +1215,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-27T21:32:13+00:00,2KDMvFjQGnE6FQujpKbQYQJeRX2wHzjSwDxTjojApump,shadow,122,1711,,"{""lvl"": 1, ""buys_per_buyer"": 1.43, ""holders_call"": 161, ""holders_10_30"": {""10"": 120, ""30"": 106}, ""change_at"": {""10"": [-62.1, 12], ""30"": [-63.1, 32], ""120"": [-63.2, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-27T21:34:13+00:00,45E8paTx3yx3BFGN7VrfHZk61LejHfAHtSUFX5BUpump,in,12,6607,
 2026-12-27T21:41:21+00:00,CtuzbDXMZ2ZZQMwntGeVZZiP8276Ky9VumPJPgwRpump,call,0,5878,,LEZ
+2026-12-27T21:46:13+00:00,PKz3G9idf7NYzs2VC76BfAU8rGXdxd7d44rjMiepump,review,60,1693,0.0,"{""name"": ""EPSILON"", ""lvl"": 1, ""mc0"": 3292.261793, ""high"": 3292.261793, ""low"": 1693.2, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3292.261793, 0, 3292.261793, 0], ""vol24"": 3990.37, ""liq"": 2331.2, ""age"": 4.36, ""buyers"": 44, ""sellers"": 14, ""chg5"": 37.12, ""top10"": 0.18, ""dev"": 0.0, ""holders"": 12, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-27T21:46:13+00:00,45E8paTx3yx3BFGN7VrfHZk61LejHfAHtSUFX5BUpump,closed,24,4397,-42.9
+2026-12-27T21:47:19+00:00,Fyr5LeM47NmBEDdh2TjoSFcoyhEZ9uxiD94MvTvJpump,call,0,2285,,COOPLOMAT
