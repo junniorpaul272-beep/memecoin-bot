@@ -1810,3 +1810,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T15:51:31+00:00,AAMS3cg9cZBSUCUyyeoLd7yY4epb7drpzVaNsLzuybG3,call,0,2907,,Autismo
 2026-12-28T15:51:31+00:00,751UhRNnY5aPkRSv5dYyBjCqs5QTognvExYwknYnpump,call,0,2712,,Cartel inu
 2026-12-28T15:53:17+00:00,CxCCG3JS8KjJkE59WxtPNPDjtPTSM6b1LrggTWKdpump,call,0,4866,,horsepower
+2026-12-28T15:54:11+00:00,825vaSvuLhpXeVNxBzq23CKEZ9AWL28FXLH841ocpump,dropped,10,3104,
+2026-12-28T15:54:11+00:00,FSXgenzYk2EzodNGjpAMPz8FYp5t2BPsGf5r2KpApump,shadow,122,2413,,"{""lvl"": 1, ""buys_per_buyer"": 1.17, ""holders_call"": 293, ""holders_10_30"": {""10"": 281, ""30"": 276}, ""change_at"": {""10"": [-24.2, 10], ""30"": [-10.9, 32], ""120"": [-42.0, 122]}, ""deep_status"": ""closed"", ""deep_result"": -0.34306560276354925, ""deep_dip"": 0.43, ""open_at_end"": false}"
+2026-12-28T15:54:11+00:00,C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump,shadow,120,146088,,"{""lvl"": 1, ""buys_per_buyer"": 1.94, ""holders_call"": 265, ""holders_10_30"": {""10"": 1327, ""30"": 2738}, ""change_at"": {""10"": [904.5, 10], ""30"": [2365.7, 30], ""120"": [2958.1, 120]}, ""deep_status"": ""closed"", ""deep_result"": 0.7380528973469083, ""deep_dip"": 0.72, ""open_at_end"": false}"
