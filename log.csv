@@ -1576,3 +1576,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T09:43:17+00:00,FY27ciiC5wGKiJdSSrJSDcyLsziKszWfzfuTSkXTpump,call,0,3565,,GOGE
 2026-12-28T09:43:17+00:00,7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump,call,0,1729635,,MEOWZILLA
 2026-12-28T09:44:14+00:00,8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump,closed,20,14447,-38.9
+2026-12-28T09:46:17+00:00,3bzjw9YXEyUvGxwMBRRRUhApmHMSr8uxrpvRdP9Kpump,review,60,1653,0.0,"{""name"": ""ARTIFICIAL"", ""lvl"": 1, ""mc0"": 3921.148277, ""high"": 3921.148277, ""low"": 1653.02, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3921.148277, 0, 3921.148277, 0], ""vol24"": 5330.65, ""liq"": 2564.21, ""age"": 3.26, ""buyers"": 70, ""sellers"": 49, ""chg5"": 76.3, ""top10"": 1.47, ""dev"": 0.0, ""holders"": 56, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
