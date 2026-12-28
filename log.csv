@@ -1598,3 +1598,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T10:28:14+00:00,752fZXxCr9uV9hxqMcjEZuL4hGnsahXuqv6wXTorpump,review,62,1650,0.0,"{""name"": ""ZenoPad"", ""lvl"": 1, ""mc0"": 2075.415228, ""high"": 2075.415228, ""low"": 1650.5, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2075.415228, 0, 2075.415228, 0], ""vol24"": 3301.89, ""liq"": 1620.35, ""age"": 4.72, ""buyers"": 44, ""sellers"": 39, ""chg5"": -7.38, ""top10"": 0.43, ""dev"": 0.0, ""holders"": 30, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-28T10:31:23+00:00,7tnaiZJSM1UtmTKy7BoTuEWSdkiPGMkTA2YEMs7Spump,call,0,3822,,Kabochan
 2026-12-28T10:31:23+00:00,8rC8LmpTBFa5iGdifoLdh5teqqKP1npwZkRrLwrcpump,call,0,2568,,Minu
+2026-12-28T10:34:11+00:00,7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump,in,52,1893838,
+2026-12-28T10:34:11+00:00,7tnaiZJSM1UtmTKy7BoTuEWSdkiPGMkTA2YEMs7Spump,dropped,4,2072,
