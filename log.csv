@@ -1333,3 +1333,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T01:48:14+00:00,ASRQBoxpsAaCgSkNJYCunSVXXGVhPymmdY8oShQnDBD6,review,60,13399,64.7,"{""name"": ""CE"", ""lvl"": 1, ""mc0"": 8303.868615, ""high"": 13677.0, ""low"": 8303.868615, ""status"": ""no_entry"", ""result"": null, ""best"": [0.6470636319189884, 8303.868615, 0, 13677.0, 10.249466228485108], ""vol24"": 71992.7, ""liq"": 13009.24, ""age"": 3.04, ""buyers"": 140, ""sellers"": 79, ""chg5"": 26.16, ""top10"": 18.66, ""dev"": 0.0, ""holders"": 167, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 0.0, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-28T01:54:14+00:00,Fe2FDNKc8dFGkzc6cRQkqoYnipokUvqothwNR1xwpump,dropped,8,2421,
 2026-12-28T01:57:34+00:00,44dDVK4R7f58QM5YTavezoBXVu3vtY15P3bHgWZVpump,call,0,6169,,Kamo
+2026-12-28T02:02:11+00:00,44dDVK4R7f58QM5YTavezoBXVu3vtY15P3bHgWZVpump,dropped,6,3051,
+2026-12-28T02:03:17+00:00,E1jpZnJT1Sc3Mgxq1592TghbaHEdz1wK282kDV8Rpump,call,0,2042,,Minnis
