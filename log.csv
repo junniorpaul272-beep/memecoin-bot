@@ -1360,3 +1360,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T02:42:14+00:00,3R7APrbWoJJV3y83cu6rnVeLp2UMgUURCUx88DXMpump,review,62,3123,0.0,"{""name"": ""KIM"", ""lvl"": 1, ""mc0"": 3122.787243, ""high"": 3122.787243, ""low"": 3122.787243, ""status"": ""watch"", ""result"": null, ""best"": [0, 3122.787243, 0, 3122.787243, 0], ""vol24"": 4430.84, ""liq"": 1800.26, ""age"": 4.9, ""buyers"": 63, ""sellers"": 42, ""chg5"": 60.15, ""top10"": 10.24, ""dev"": 0.0, ""holders"": 67, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-28T02:43:22+00:00,7E5ByGR5PT19zsyHSsPBByAfUyQphzmi2shcw47VETCH,call,0,4479,,ECASH
 2026-12-28T02:43:22+00:00,DzCniJPPS7Fova3oY8gviZAjXYBsxdaBG79dtU2Hpump,call,0,3804,,OPT
+2026-12-28T02:45:14+00:00,5aocAAqEN3mvuXS5xCMwQXSerzp92WrQTgC4FBb4pump,call,0,2815,,STACK
