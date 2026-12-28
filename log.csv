@@ -1791,3 +1791,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T15:25:18+00:00,EbDi1wcehcyZ6tXiUjjUt2hiuG9urSmFzBrBtwr9pump,call,0,3379,,tachi
 2026-12-28T15:25:18+00:00,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,call,0,825143,,Punch
 2026-12-28T15:27:18+00:00,EyvjDtVPXwQUFMV4xLXE3SVsyHybLrYKPk1xfhaZpump,call,0,7931,,GROKZ
+2026-12-28T15:28:12+00:00,BRHtUJF1863mZXDzSzPV54woTd6CJY93HQ7epMPZV65Y,review,62,1758,0.0,"{""name"": ""ATO"", ""lvl"": 1, ""mc0"": 2116.379404, ""high"": 2116.379404, ""low"": 1757.61, ""status"": ""no_entry"", ""result"": null, ""best"": [0.01738331318016928, 2067.5, 1.990578579902649, 2103.44, 4.017500988642374], ""vol24"": 10594.53, ""liq"": 1647.0, ""age"": 4.04, ""buyers"": 152, ""sellers"": 140, ""chg5"": -10.62, ""top10"": 11.6, ""dev"": 0.0, ""holders"": 97, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-28T15:28:12+00:00,EyvjDtVPXwQUFMV4xLXE3SVsyHybLrYKPk1xfhaZpump,dropped,2,1990,
