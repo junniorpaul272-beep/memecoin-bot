@@ -1948,3 +1948,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T20:22:12+00:00,67aupykxX4EQcMRnZcsqqpo1qcEwhate52CrBJXPpump,shadow,122,1780,,"{""lvl"": 1, ""buys_per_buyer"": 1.72, ""holders_call"": 103, ""holders_10_30"": {""10"": 151, ""30"": 132}, ""change_at"": {""10"": [42.3, 12], ""30"": [-69.7, 32], ""120"": [-71.0, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-28T20:24:18+00:00,EMKPKmY6opU7roCP7BD7eDGY5bFo3Qi368K36KnJpump,review,60,1654,14.2,"{""name"": ""Bean"", ""lvl"": 1, ""mc0"": 2064.133866, ""high"": 2358.11, ""low"": 1654.33, ""status"": ""no_entry"", ""result"": null, ""best"": [0.24277191614052485, 1897.46, 6.067250764369964, 2358.11, 8.011378971735637], ""vol24"": 11939.4, ""liq"": 1613.44, ""age"": 4.42, ""buyers"": 146, ""sellers"": 142, ""chg5"": 3.11, ""top10"": 12.17, ""dev"": 0.0, ""holders"": 117, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-28T20:25:22+00:00,8HJkDBmLdDZbYqXkDUkxAtdqbdeedC8GpVmddfNnpump,call,0,4558,,SUN
+2026-12-28T20:26:22+00:00,5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump,in,14,19861,
+2026-12-28T20:26:22+00:00,HC3STdAf56oioK7xnyeiHKSvCFrJvHuEBAMH3yu6Kmht,in,14,5361,
+2026-12-28T20:26:22+00:00,8HJkDBmLdDZbYqXkDUkxAtdqbdeedC8GpVmddfNnpump,dropped,2,2157,
