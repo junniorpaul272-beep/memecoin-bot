@@ -2027,3 +2027,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T22:28:15+00:00,GJpUjtPpAfpeLoiHA585sXqFfL16uuKebUc83hRFcQkr,dropped,2,99,
 2026-12-28T22:28:15+00:00,44uHPYcnxCcuZPX9yB5ZC34wybzg3jiWHhGgRHPCpump,dropped,2,1714,
 2026-12-28T22:31:19+00:00,3iY4u6SYXKBG3EPuo3pbSNKi4Np4Y5aweiVKXKbrpump,call,0,2946,,TRENCHION
+2026-12-28T22:34:12+00:00,GaQrvtduvYUqSL4XRA9g57eUnUtDEwjNkHYkbvBzpump,review,62,2571,75.4,"{""name"": ""GENESIS"", ""lvl"": 1, ""mc0"": 9273.719992, ""high"": 16267.96, ""low"": 2571.36, ""status"": ""closed"", ""result"": -0.5427906567122172, ""best"": [0.7542000420579442, 9273.719992, 0, 16267.96, 8.014038626352946], ""vol24"": 30018.8, ""liq"": 4163.52, ""age"": 4.79, ""buyers"": 209, ""sellers"": 143, ""chg5"": -3.4, ""top10"": 23.73, ""dev"": 0.0, ""holders"": 440, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
