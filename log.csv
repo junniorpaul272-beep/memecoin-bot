@@ -1505,3 +1505,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T07:17:18+00:00,5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump,call,0,96152,,PCT
 2026-12-28T07:20:16+00:00,44tjaRVGtUWtwXhg8gxVDM5j8wkND7U26jczg5DWpump,shadow,120,1879,,"{""lvl"": 1, ""buys_per_buyer"": 1.83, ""holders_call"": 175, ""holders_10_30"": {""10"": 188, ""30"": 174}, ""change_at"": {""10"": [1.5, 10], ""30"": [-36.7, 30], ""120"": [-67.2, 120]}, ""deep_status"": ""closed"", ""deep_result"": -0.5420284629213225, ""deep_dip"": 0.61, ""open_at_end"": false}"
 2026-12-28T07:21:20+00:00,7J6hxzyst47uqeY9ZfB98Kbp4KcErSVVpkd22y2Npump,call,0,5605,,ROUNDUSK
+2026-12-28T07:22:13+00:00,Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump,in,20,1457241,
+2026-12-28T07:22:13+00:00,FYnbDViBBs6ku2rSy5K1ZVYjAmiuu9hK2TtuzzuRsoup,closed,10,2614,-52.3
+2026-12-28T07:23:17+00:00,CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump,call,0,562467,,RUSHMINE
