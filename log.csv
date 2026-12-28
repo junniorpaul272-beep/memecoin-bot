@@ -1661,3 +1661,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T12:09:18+00:00,FPbz8qBywQxwF3kC4arYpenuYgjpyagZJft5KqU6pump,call,0,2858,,cord
 2026-12-28T12:12:12+00:00,22zFStBV3reaVSRpi6Xspr5MF45sFYR5V7TvWrqYpump,in,14,6160,
 2026-12-28T12:12:12+00:00,3zYFnHcj7qP2D3DtBwpqTxbDjYE3VAYyJYjm4gdqpump,in,6,6787,
+2026-12-28T12:14:13+00:00,3zYFnHcj7qP2D3DtBwpqTxbDjYE3VAYyJYjm4gdqpump,closed,8,5207,-33.7
+2026-12-28T12:14:13+00:00,Ey1GKZqxcPXUXMEAsvjRpoednNJvyc6iqZ5M1mriawiE,shadow,120,1663,,"{""lvl"": 1, ""buys_per_buyer"": 1.5, ""holders_call"": 208, ""holders_10_30"": {""10"": 232, ""30"": 201}, ""change_at"": {""10"": [-68.8, 10], ""30"": [-77.8, 32], ""120"": [-78.6, 120]}, ""deep_status"": ""closed"", ""deep_result"": -0.4847730369225416, ""deep_dip"": 0.33, ""open_at_end"": false}"
+2026-12-28T12:15:18+00:00,6X58TcY4YAerybcx6zdp1x7Z9LRdj3LYihk5rov1pump,call,0,3313,,DICTATOR
