@@ -2032,3 +2032,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T22:46:13+00:00,ExajUPxQ2o34mmYRTzpcgdnvqXiKfgLvcEMw5TN6pump,shadow,122,1748,,"{""lvl"": 1, ""buys_per_buyer"": 1.12, ""holders_call"": 63, ""holders_10_30"": {""10"": 60, ""30"": 53}, ""change_at"": {""10"": [-21.2, 12], ""30"": [-27.2, 32], ""120"": [-50.8, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-28T22:48:11+00:00,CcFv6b4Hy8JbEpXDFfdVPydRV4g9PXr3U2NgGeitpump,shadow,122,1662,,"{""lvl"": 1, ""buys_per_buyer"": 2.37, ""holders_call"": 30, ""holders_10_30"": {""10"": 27, ""30"": 26}, ""change_at"": {""10"": [-47.1, 12], ""30"": [-47.1, 32], ""120"": [-47.1, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-28T22:49:15+00:00,GhVrLduKtE7LzPR3Q4CVtt98SMAQStAfzDeA1xfXpump,call,0,6819,,AURANTHE
+2026-12-28T22:52:32+00:00,3iY4u6SYXKBG3EPuo3pbSNKi4Np4Y5aweiVKXKbrpump,dropped,22,1723,
+2026-12-28T22:52:32+00:00,GhVrLduKtE7LzPR3Q4CVtt98SMAQStAfzDeA1xfXpump,dropped,4,3777,
