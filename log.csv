@@ -1508,3 +1508,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T07:22:13+00:00,Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump,in,20,1457241,
 2026-12-28T07:22:13+00:00,FYnbDViBBs6ku2rSy5K1ZVYjAmiuu9hK2TtuzzuRsoup,closed,10,2614,-52.3
 2026-12-28T07:23:17+00:00,CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump,call,0,562467,,RUSHMINE
+2026-12-28T07:26:20+00:00,Fppk9fdJWKYENpC1JMivafMasFMxirKkSAB88UgApump,review,62,5414,39.9,"{""name"": ""Snowflake"", ""lvl"": 1, ""mc0"": 4556.428712, ""high"": 6375.63, ""low"": 3750.04, ""status"": ""closed"", ""result"": 0.26693371169411195, ""best"": [0.700149865068106, 3750.04, 2.0112386186917623, 6375.63, 9.95497860511144], ""vol24"": 5738.25, ""liq"": 2836.28, ""age"": 3.37, ""buyers"": 83, ""sellers"": 51, ""chg5"": -1.94, ""top10"": 23.15, ""dev"": 0.0, ""holders"": 68, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-28T07:26:20+00:00,CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump,in,32,1440194,
+2026-12-28T07:26:20+00:00,FiCfeSbjbmthLL8pyZ7qe42zokWNPFztjpfKnMRxpump,dropped,10,1689,
