@@ -1759,3 +1759,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T14:35:36+00:00,BZPhvBWt17mPxX3D8Th62J3GRig94N3c7MaXizrzpump,call,0,3960,,AUTOPILOT
 2026-12-28T14:35:36+00:00,GWiGFuMDfkx5B9K4DL1Y6STie7JVorN1paccnjwDpump,call,0,3194,,KFL
 2026-12-28T14:36:11+00:00,6nsCfDFpVv9t9RaVePUXcskDJST6LGZLjnJZ1DvXy7xs,review,62,208571935,2463079.0,"{""name"": ""METADEX"", ""lvl"": 1, ""mc0"": 8467.591451, ""high"": 208571935.0, ""low"": 8467.591451, ""status"": ""no_entry"", ""result"": null, ""best"": [24630.79006769017, 8467.591451, 0, 208571935.0, 35.947913769880934], ""vol24"": 68760.17, ""liq"": 14245.01, ""age"": 3.24, ""buyers"": 130, ""sellers"": 82, ""chg5"": 31.24, ""top10"": 18.73, ""dev"": 0.0, ""holders"": 162, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 0.0, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-28T14:38:14+00:00,C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump,closed,44,85039,32.8
+2026-12-28T14:38:14+00:00,BZPhvBWt17mPxX3D8Th62J3GRig94N3c7MaXizrzpump,dropped,4,1713,
