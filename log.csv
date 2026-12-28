@@ -1670,3 +1670,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T12:20:14+00:00,22zFStBV3reaVSRpi6Xspr5MF45sFYR5V7TvWrqYpump,in,22,10310,
 2026-12-28T12:21:19+00:00,HCYzCWGig5ATdw2bXLT7sgQuCYufubxXufrocRqUpump,call,0,9393,,NARUTO
 2026-12-28T12:21:19+00:00,B4swofVfHgKuZjTyy7jrMJfESGsTn1TVY8gaWZuMpump,call,0,2887,,FACTORY
+2026-12-28T12:22:13+00:00,B4swofVfHgKuZjTyy7jrMJfESGsTn1TVY8gaWZuMpump,dropped,2,1665,
+2026-12-28T12:22:13+00:00,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,shadow,122,352809,,"{""lvl"": 3, ""buys_per_buyer"": 1.54, ""holders_call"": 8719, ""holders_10_30"": {""10"": 8779, ""30"": 8940}, ""change_at"": {""10"": [-2.4, 10], ""30"": [28.1, 32], ""120"": [-15.2, 122]}, ""deep_status"": ""closed"", ""deep_result"": -0.07796603499580365, ""deep_dip"": 0.4, ""open_at_end"": true}"
