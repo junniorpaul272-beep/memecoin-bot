@@ -1361,3 +1361,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T02:43:22+00:00,7E5ByGR5PT19zsyHSsPBByAfUyQphzmi2shcw47VETCH,call,0,4479,,ECASH
 2026-12-28T02:43:22+00:00,DzCniJPPS7Fova3oY8gviZAjXYBsxdaBG79dtU2Hpump,call,0,3804,,OPT
 2026-12-28T02:45:14+00:00,5aocAAqEN3mvuXS5xCMwQXSerzp92WrQTgC4FBb4pump,call,0,2815,,STACK
+2026-12-28T02:46:12+00:00,8MV9XhAPW8f3HvgqrewxoEZLZtmhtuvCBu5tTgxbpump,review,62,2922,1.9,"{""name"": ""SUSSY"", ""lvl"": 1, ""mc0"": 4162.015499, ""high"": 4242.2, ""low"": 2921.56, ""status"": ""no_entry"", ""result"": null, ""best"": [0.3896778209097014, 3052.65, 48.320060125986735, 4242.2, 52.5539377450943], ""vol24"": 4548.56, ""liq"": 2700.4, ""age"": 3.88, ""buyers"": 50, ""sellers"": 27, ""chg5"": 98.42, ""top10"": 26.41, ""dev"": 0.0, ""holders"": 43, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
