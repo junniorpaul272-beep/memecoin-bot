@@ -1802,3 +1802,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T15:38:13+00:00,7c6ihGVuYf63mkNAdchCMnCx2bDZwLQGNqMkWZVppump,dropped,4,1655,
 2026-12-28T15:38:13+00:00,2sBmiZ5QhTTkXn5PpCXLVYkF9groHRxVWJ9sgw1bpump,dropped,2,1665,
 2026-12-28T15:42:12+00:00,AEdS4QkCnSgjHcRdi7Sa9p5metVtLLVxMpaLBvJLpump,shadow,122,1842,,"{""lvl"": 1, ""buys_per_buyer"": 1.6, ""holders_call"": 138, ""holders_10_30"": {""10"": 264, ""30"": 230}, ""change_at"": {""10"": [-16.8, 12], ""30"": [-63.2, 32], ""120"": [-66.5, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-28T15:45:18+00:00,825vaSvuLhpXeVNxBzq23CKEZ9AWL28FXLH841ocpump,call,0,5986,,TOCORORO
