@@ -1711,3 +1711,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T13:23:18+00:00,71ckx2deQXGrnwCJ9gP2UmU8dW2HYtyoZg4Xwawipump,call,0,7683,,Cartridge
 2026-12-28T13:24:13+00:00,2TLmZs5tUEVSX7CzCfzZ61afokff6yDs1hn9DDc3pump,closed,44,3493,-35.8
 2026-12-28T13:24:13+00:00,BDh5Z97uMJudTMXVoySNR4HvcxdCAcvVyYei6vDMpump,shadow,122,3568,,"{""lvl"": 1, ""buys_per_buyer"": 1.2, ""holders_call"": 50, ""holders_10_30"": {""10"": 62, ""30"": 65}, ""change_at"": {""10"": [-16.7, 12], ""30"": [-14.0, 32], ""120"": [11.4, 122]}, ""deep_status"": ""closed"", ""deep_result"": -0.20240126504663256, ""deep_dip"": 0.42, ""open_at_end"": false}"
+2026-12-28T13:28:10+00:00,5Yb1HmFvWiJCUpHxhYZQ7VV3WG36zucW5VPUU2KGpump,dropped,16,2021,
