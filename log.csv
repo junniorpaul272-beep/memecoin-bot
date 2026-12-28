@@ -1549,3 +1549,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T08:47:34+00:00,3bzjw9YXEyUvGxwMBRRRUhApmHMSr8uxrpvRdP9Kpump,call,0,3921,,ARTIFICIAL
 2026-12-28T08:48:14+00:00,3bzjw9YXEyUvGxwMBRRRUhApmHMSr8uxrpvRdP9Kpump,dropped,2,1686,
 2026-12-28T08:51:18+00:00,9Fdm6GS1XcY8TXBhXNysoYGo6qa5h2DWxZ5TSAdtpump,call,0,6943,,Denzell
+2026-12-28T08:52:11+00:00,E1i9sQoNQcopJghTB3MsfarP9XkKAWa4u8TtQMawzr7q,review,62,1867,74.9,"{""name"": ""SOSCuba"", ""lvl"": 1, ""mc0"": 8691.103849, ""high"": 15196.77, ""low"": 1865.28, ""status"": ""dropped"", ""result"": null, ""best"": [1.177596368372861, 6978.69, 1.752408214410146, 15196.77, 3.744173737366994], ""vol24"": 30074.9, ""liq"": 3686.38, ""age"": 3.49, ""buyers"": 319, ""sellers"": 256, ""chg5"": 301.96, ""top10"": 22.33, ""dev"": 0.0, ""holders"": 290, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-28T08:53:15+00:00,DRABgs9SUC7Yy1zJiXtn3ExVfyR1HH33155gCsGYWng5,call,0,2074,,Miguel
