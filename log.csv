@@ -1903,3 +1903,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T19:08:13+00:00,7K1aHgTxhB6vZNqesPBvJXM2A7yYb9m62K7yhnaZpump,shadow,122,2019,,"{""lvl"": 1, ""buys_per_buyer"": 1.73, ""holders_call"": 92, ""holders_10_30"": {""10"": 78, ""30"": 67}, ""change_at"": {""10"": [-7.8, 12], ""30"": [-7.9, 32], ""120"": [-13.2, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-28T19:10:16+00:00,9N46TU7AbNTikteXpzJQeLsxkYDx7KU9aLmQe2vZpump,dropped,8,1749,
 2026-12-28T19:13:21+00:00,6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh,call,0,272231,,Max
+2026-12-28T19:18:12+00:00,6e16vJXPitSy3PY6bJX8Qr7JrvpTyoTZTTau7ENCpump,shadow,132,3443,,"{""lvl"": 1, ""buys_per_buyer"": 1.2, ""holders_call"": 44, ""holders_10_30"": {""10"": 38, ""30"": 36}, ""change_at"": {""10"": [null, 22], ""30"": [null, 42], ""120"": [null, 132]}, ""deep_status"": ""watch"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
