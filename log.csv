@@ -1656,3 +1656,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T12:02:13+00:00,9vtJCgqzVeMbK4JsTioBLvLCExXJ8sXQHYT7MDaSFLAP,review,60,28944,858.0,"{""name"": ""FFUN"", ""lvl"": 1, ""mc0"": 7957.726592, ""high"": 76235.0, ""low"": 7957.726592, ""status"": ""no_entry"", ""result"": null, ""best"": [8.579997392300458, 7957.726592, 0, 76235.0, 28.113208043575288], ""vol24"": 11612.63, ""liq"": 3390.67, ""age"": 5.12, ""buyers"": 49, ""sellers"": 36, ""chg5"": 62.48, ""top10"": 25.07, ""dev"": 1.05, ""holders"": 149, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-28T12:04:12+00:00,H6SnRX8e6ay36dhhdkt6csugXT7gWvHa6z1oXndPpump,closed,30,3674,-56.2
 2026-12-28T12:07:16+00:00,3zYFnHcj7qP2D3DtBwpqTxbDjYE3VAYyJYjm4gdqpump,call,0,6416,,Beez
+2026-12-28T12:08:14+00:00,BDh5Z97uMJudTMXVoySNR4HvcxdCAcvVyYei6vDMpump,closed,46,2680,-20.2
+2026-12-28T12:08:14+00:00,3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai,shadow,120,14857,,"{""lvl"": 1, ""buys_per_buyer"": 1.17, ""holders_call"": 80, ""holders_10_30"": {""10"": 117, ""30"": 142}, ""change_at"": {""10"": [72.3, 12], ""30"": [36.8, 32], ""120"": [285.2, 120]}, ""deep_status"": ""closed"", ""deep_result"": 1.2104547261447822, ""deep_dip"": 0.5, ""open_at_end"": false}"
+2026-12-28T12:09:18+00:00,FPbz8qBywQxwF3kC4arYpenuYgjpyagZJft5KqU6pump,call,0,2858,,cord
