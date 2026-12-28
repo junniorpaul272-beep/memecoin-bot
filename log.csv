@@ -1525,3 +1525,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T07:51:32+00:00,E1i9sQoNQcopJghTB3MsfarP9XkKAWa4u8TtQMawzr7q,call,0,8691,,SOSCuba
 2026-12-28T07:52:13+00:00,CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump,in,30,736977,
 2026-12-28T07:53:18+00:00,Ghmz6AFxkcHYUtzQS7wSHitXJELuQoVgufDFup78pump,call,0,2671,,UNFAZED
+2026-12-28T07:54:13+00:00,E4kCbwYrQXDaQEKFsvbCg33GQdsj31AsqXBFkGRzFDpd,review,62,67536,781.5,"{""name"": ""Ligma"", ""lvl"": 1, ""mc0"": 7661.32409, ""high"": 67536.0, ""low"": 7661.32409, ""status"": ""no_entry"", ""result"": null, ""best"": [7.815186409899024, 7661.32409, 0, 67536.0, 37.70868333975474], ""vol24"": 3043.0, ""liq"": 12310.37, ""age"": 3.07, ""buyers"": 126, ""sellers"": 11, ""chg5"": 24.14, ""top10"": 15.81, ""dev"": 0.0, ""holders"": 210, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 0.0, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-28T07:54:13+00:00,CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump,closed,32,645976,15.6
