@@ -1548,3 +1548,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T08:46:10+00:00,48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump,shadow,122,5569,,"{""lvl"": 2, ""buys_per_buyer"": 1.39, ""holders_call"": 726, ""holders_10_30"": {""10"": 734, ""30"": 722}, ""change_at"": {""10"": [-15.1, 12], ""30"": [-21.4, 30], ""120"": [-60.9, 122]}, ""deep_status"": ""closed"", ""deep_result"": -0.2577664195373397, ""deep_dip"": 0.42, ""open_at_end"": false}"
 2026-12-28T08:47:34+00:00,3bzjw9YXEyUvGxwMBRRRUhApmHMSr8uxrpvRdP9Kpump,call,0,3921,,ARTIFICIAL
 2026-12-28T08:48:14+00:00,3bzjw9YXEyUvGxwMBRRRUhApmHMSr8uxrpvRdP9Kpump,dropped,2,1686,
+2026-12-28T08:51:18+00:00,9Fdm6GS1XcY8TXBhXNysoYGo6qa5h2DWxZ5TSAdtpump,call,0,6943,,Denzell
