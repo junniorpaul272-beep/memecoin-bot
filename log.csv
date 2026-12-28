@@ -1479,3 +1479,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T06:35:15+00:00,EhPi8YNWLzT2oNp7F5Zm96DZuCdVLbnWVHF9jao7pump,call,0,3098,,RESOLUTION
 2026-12-28T06:36:22+00:00,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,review,1440,595654,8.2,"{""name"": ""TWO"", ""lvl"": 3, ""mc0"": 982471.063823359, ""high"": 1063205.0, ""low"": 576062.0, ""status"": ""closed"", ""result"": -0.1862260816487312, ""best"": [0.19985189092202016, 849374.0, 432.0299972176552, 1019123.0, 812.02505458196], ""vol24"": 113836.44, ""liq"": 101467.27, ""age"": 25585.96, ""buyers"": 15, ""sellers"": 10, ""chg5"": -4.17, ""top10"": 18.6, ""dev"": 0.0, ""holders"": 38667, ""copy"": null, ""risk"": ""\u26a0\ufe0f High"", ""x"": true}"
 2026-12-28T06:39:16+00:00,CccTAYK3JPvAMpXLFGoCGfLpfNst4kB8SWLuHHcYpump,call,0,3016,,si/ball
+2026-12-28T06:40:14+00:00,CccTAYK3JPvAMpXLFGoCGfLpfNst4kB8SWLuHHcYpump,dropped,2,1790,
+2026-12-28T06:41:19+00:00,48JR1PNJNL97mtvtt2WQBdQFvNWoHCduhpJoUf1Ypump,call,0,6815,,NewYears
