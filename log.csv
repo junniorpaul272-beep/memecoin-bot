@@ -2035,3 +2035,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T22:52:32+00:00,3iY4u6SYXKBG3EPuo3pbSNKi4Np4Y5aweiVKXKbrpump,dropped,22,1723,
 2026-12-28T22:52:32+00:00,GhVrLduKtE7LzPR3Q4CVtt98SMAQStAfzDeA1xfXpump,dropped,4,3777,
 2026-12-28T23:06:13+00:00,Gc3BMc1X5bPbhGKuoWe7g9Rk3cMxa7qWRso6tcCMwL5,shadow,120,1677,,"{""lvl"": 1, ""buys_per_buyer"": 1.37, ""holders_call"": 89, ""holders_10_30"": {""10"": 68, ""30"": 60}, ""change_at"": {""10"": [-50.4, 12], ""30"": [-53.1, 32], ""120"": [-53.4, 120]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-28T23:10:06+00:00,5Tt48xJZtPTq9xRKgZHDfAhRT59nPFY4zpdyvaMupump,call,0,8101,,BipWatch
