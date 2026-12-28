@@ -1650,3 +1650,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T11:50:14+00:00,H6SnRX8e6ay36dhhdkt6csugXT7gWvHa6z1oXndPpump,in,16,7069,
 2026-12-28T11:51:18+00:00,86EKqQSVGjK2qPjNNzJJj1kcyQY3FPgqq4dbsAHrpump,call,0,8330,,c/MARKET
 2026-12-28T11:52:12+00:00,Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump,in,8,8188,
+2026-12-28T11:54:13+00:00,6mpf8qHtCZE8FDgRAug7qFwwx5MZswxV9ewooGjqpump,review,60,1449,159.7,"{""name"": ""Warhol"", ""lvl"": 1, ""mc0"": 6703.895508, ""high"": 17409.0, ""low"": 1447.0, ""status"": ""closed"", ""result"": -0.922507177637201, ""best"": [1.5968483517121075, 6703.895508, 0, 17409.0, 13.983361943562825], ""vol24"": 15011.64, ""liq"": 3651.68, ""age"": 3.96, ""buyers"": 255, ""sellers"": 144, ""chg5"": 133.9, ""top10"": 21.11, ""dev"": 0.0, ""holders"": 292, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
