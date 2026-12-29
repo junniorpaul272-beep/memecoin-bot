@@ -2511,3 +2511,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T13:57:32+00:00,FqFuMM8VVVJWV99KiGd899HSc4KR1dGzuXRosTRSpump,call,0,5621,,RECOIL
 2026-12-29T13:57:32+00:00,CRhBb9KKS72qvZA6rmeARCrcUfZgHTapQBV4UxeHpump,call,0,4409,,ベル
 2026-12-29T14:02:12+00:00,CRhBb9KKS72qvZA6rmeARCrcUfZgHTapQBV4UxeHpump,dropped,6,2127,
+2026-12-29T14:04:12+00:00,58UoznfPZ4oEgVD12xHJMA694riqZJdCSJpSL63Ppump,review,60,2111,0.0,"{""name"": ""Gerfalk"", ""lvl"": 1, ""mc0"": 3665.754154, ""high"": 3665.754154, ""low"": 2111.16, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3665.754154, 0, 3665.754154, 0], ""vol24"": 7565.03, ""liq"": 2488.72, ""age"": 8.77, ""buyers"": 26, ""sellers"": 15, ""chg5"": 42.42, ""top10"": 22.56, ""dev"": 0.0, ""holders"": 68, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-29T14:05:17+00:00,882tZkqE3Sg4nWc2ndqQxpNuBJM9j4Qi6ZN6QeSVpump,call,0,3081,,LEVRZ
