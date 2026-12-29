@@ -2490,3 +2490,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T13:15:15+00:00,CB79srPVe94JuKAfDsaVW4tNyy4zf9cHsv8CzqBucW2r,call,0,7277,,LeRobot
 2026-12-29T13:16:17+00:00,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,closed,400,276127,-16.4
 2026-12-29T13:16:17+00:00,BquWNEbP12gVQGXh79G54FDKsJmCgT63aUvt172Gpump,dropped,6,2068,
+2026-12-29T13:18:13+00:00,CB79srPVe94JuKAfDsaVW4tNyy4zf9cHsv8CzqBucW2r,dropped,4,3894,
+2026-12-29T13:18:13+00:00,CDza5aXrQDL1bAEBwQs9gtje2fZ5vkCVqsdzcaEmpump,shadow,122,1660,,"{""lvl"": 1, ""buys_per_buyer"": 1.52, ""holders_call"": 52, ""holders_10_30"": {""10"": 47, ""30"": 41}, ""change_at"": {""10"": [-49.5, 12], ""30"": [-49.7, 32], ""120"": [-51.4, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-29T13:18:13+00:00,FsWfHDY3V3J8RNrZJNzqfgkoUsryek19kCatcQHMpump,shadow,120,1668,,"{""lvl"": 1, ""buys_per_buyer"": 1.25, ""holders_call"": 78, ""holders_10_30"": {""10"": 87, ""30"": 43}, ""change_at"": {""10"": [-19.9, 10], ""30"": [-63.5, 32], ""120"": [-63.5, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
