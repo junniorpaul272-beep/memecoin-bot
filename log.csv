@@ -2389,3 +2389,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T10:03:18+00:00,EBkrVdi4Bpvhz7wSCQLrpSaxqQv4krSrkxwo8FZfpump,call,0,8461,,DNET/t
 2026-12-29T10:04:13+00:00,H24ohQouNWfJPZmPfsQ959M47x7P4o1pdXTcRxaLLTqR,dropped,12,3978,
 2026-12-29T10:05:17+00:00,4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump,call,0,223780,,FIDEL
+2026-12-29T10:06:12+00:00,EBkrVdi4Bpvhz7wSCQLrpSaxqQv4krSrkxwo8FZfpump,dropped,4,1803,
+2026-12-29T10:06:12+00:00,4DkGw5ciNqisQ2Vyve3g2up7LyU1MyWLBQpe357Zpump,shadow,122,1996,,"{""lvl"": 1, ""buys_per_buyer"": 1.74, ""holders_call"": 267, ""holders_10_30"": {""10"": 331, ""30"": 291}, ""change_at"": {""10"": [-66.9, 10], ""30"": [-73.1, 30], ""120"": [-73.4, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
