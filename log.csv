@@ -2227,3 +2227,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T04:22:19+00:00,93NeHnJgSUB8MGpm8sQqVSPYq6drCH4xTaNcN1FUpump,in,16,16594,
 2026-12-29T04:24:15+00:00,F2oSW5LFWKFWafkhUAzT3T5gKXaiWZz7sEBaghFnpump,dropped,10,3523,
 2026-12-29T04:25:20+00:00,CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump,call,0,203896,,GPRO
+2026-12-29T04:26:11+00:00,2Q6Do1F7SDdLXW3FrBgzhY14apUYoXDsZzfcDqctpump,review,60,1738,0.0,"{""name"": ""NYANDERLAND"", ""lvl"": 1, ""mc0"": 3204.466103, ""high"": 3204.466103, ""low"": 1704.23, ""status"": ""dropped"", ""result"": null, ""best"": [0.02009705262787298, 1704.23, 32.31686173677444, 1738.48, 36.02939519484838], ""vol24"": 19410.33, ""liq"": 2088.19, ""age"": 3.78, ""buyers"": 206, ""sellers"": 195, ""chg5"": 12.34, ""top10"": 12.9, ""dev"": 0.0, ""holders"": 157, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
