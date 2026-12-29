@@ -2061,3 +2061,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-28T23:57:16+00:00,AY9h98d3uudnRd5isyfrxT7ZgSHV83g4XyUH1DrPpump,call,0,5955,,Takes
 2026-12-29T00:02:11+00:00,6XPeoUN9URv91W9ozUh1UZZ6UZFU8kD8K3L6FU9dpump,dropped,22,2732,
 2026-12-29T00:07:25+00:00,3YQsxqfwFnMqreWL6LcsLVBmV9B13cXoJVK69nxwpump,call,0,7182,,NEARPAD
+2026-12-29T00:10:15+00:00,5Tt48xJZtPTq9xRKgZHDfAhRT59nPFY4zpdyvaMupump,review,62,1911,97.2,"{""name"": ""BipWatch"", ""lvl"": 1, ""mc0"": 8101.110455, ""high"": 15971.81, ""low"": 1910.91, ""status"": ""closed"", ""result"": -0.8189977465628829, ""best"": [0.9715581078322675, 8101.110455, 0, 15971.81, 11.86688468058904], ""vol24"": 19689.41, ""liq"": 3864.44, ""age"": 3.3, ""buyers"": 363, ""sellers"": 251, ""chg5"": 342.09, ""top10"": 20.5, ""dev"": 0.0, ""holders"": 434, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-29T00:10:15+00:00,AY9h98d3uudnRd5isyfrxT7ZgSHV83g4XyUH1DrPpump,dropped,14,3392,
+2026-12-29T00:11:19+00:00,3hJH8gEaRnJ8upMUW9x9BdCbDp7FYYoDAMEhdmsopump,call,0,2304,,PURPSCAT
