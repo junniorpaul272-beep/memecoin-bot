@@ -2093,3 +2093,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T01:05:27+00:00,4CuJLK8KhobyCm91jmBz9k9LXPvTZeA7SkYxAFEMpump,call,0,5986,,HORSE
 2026-12-29T01:06:37+00:00,3YQsxqfwFnMqreWL6LcsLVBmV9B13cXoJVK69nxwpump,review,60,7182,0.0,"{""name"": ""NEARPAD"", ""lvl"": 1, ""mc0"": 7182.465671, ""high"": 7182.465671, ""low"": 7182.465671, ""status"": ""watch"", ""result"": null, ""best"": [0, 7182.465671, 0, 7182.465671, 0], ""vol24"": 5867.15, ""liq"": 4364.74, ""age"": 8.47, ""buyers"": 24, ""sellers"": 18, ""chg5"": 2.2, ""top10"": 24.04, ""dev"": 1.85, ""holders"": 67, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T01:07:22+00:00,DMJoic5jAcBQVUWnDMhKmXu5NN2tcU4hxU2exDXvpump,call,0,5780,,Zaar
+2026-12-29T01:10:13+00:00,4CuJLK8KhobyCm91jmBz9k9LXPvTZeA7SkYxAFEMpump,dropped,6,3561,
+2026-12-29T01:10:13+00:00,DMJoic5jAcBQVUWnDMhKmXu5NN2tcU4hxU2exDXvpump,in,4,4849,
+2026-12-29T01:10:13+00:00,5Tt48xJZtPTq9xRKgZHDfAhRT59nPFY4zpdyvaMupump,shadow,122,1889,,"{""lvl"": 1, ""buys_per_buyer"": 1.45, ""holders_call"": 434, ""holders_10_30"": {""10"": 765, ""30"": 726}, ""change_at"": {""10"": [97.2, 12], ""30"": [-70.6, 30], ""120"": [-76.7, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
