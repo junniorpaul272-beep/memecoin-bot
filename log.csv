@@ -2147,3 +2147,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T02:26:12+00:00,DVEtALbQ1aw89qmxL1hYdWQdaoUhAvHUTM8Xz1Hqpump,dropped,8,1951,
 2026-12-29T02:27:18+00:00,9tFJ99q68uP1o8dBFrxDAgYq1cJxCbVYniu4aPzUpump,call,0,5376,,CMM
 2026-12-29T02:27:18+00:00,3wUv7NbZxaJFubLmp5ckYZAnvDm4PVEqVSeVi6kJpump,call,0,5531,,BABAR
+2026-12-29T02:28:10+00:00,CpUQn91j6ZVkZBfHj1NCs8yEyhEvwBhk1ZZM2LuPpump,review,62,2083,0.0,"{""name"": ""CALLCHAIN"", ""lvl"": 1, ""mc0"": 2121.891772, ""high"": 2121.891772, ""low"": 2083.48, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2121.891772, 0, 2121.891772, 0], ""vol24"": 16044.52, ""liq"": 1658.58, ""age"": 5.2, ""buyers"": 185, ""sellers"": 136, ""chg5"": 0.73, ""top10"": 11.18, ""dev"": 0.0, ""holders"": 167, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
