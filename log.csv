@@ -2385,3 +2385,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T09:56:12+00:00,Ed14RiGKiJHNXJb2GREMw6TQqeGhRiXLZKJsicnvpump,shadow,122,3067,,"{""lvl"": 1, ""buys_per_buyer"": 1.41, ""holders_call"": 39, ""holders_10_30"": {""10"": 29, ""30"": 28}, ""change_at"": {""10"": [-9.9, 10], ""30"": [-9.9, 32], ""120"": [-9.9, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-29T09:57:17+00:00,ErK1cbMR2YtFbUpDXrtTqQWGJGCYyGHRAMZqxtBxpump,call,0,5103,,개미
 2026-12-29T09:57:17+00:00,AFxmat4LqtUb4CMHJ6jCpsAJASEUyzEERm4AKEMjpump,call,0,3441,,펌프.재미
+2026-12-29T10:02:13+00:00,ErK1cbMR2YtFbUpDXrtTqQWGJGCYyGHRAMZqxtBxpump,dropped,6,2015,
+2026-12-29T10:03:18+00:00,EBkrVdi4Bpvhz7wSCQLrpSaxqQv4krSrkxwo8FZfpump,call,0,8461,,DNET/t
