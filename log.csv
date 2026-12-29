@@ -2099,3 +2099,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T01:12:11+00:00,3hJH8gEaRnJ8upMUW9x9BdCbDp7FYYoDAMEhdmsopump,review,62,2304,0.0,"{""name"": ""PURPSCAT"", ""lvl"": 1, ""mc0"": 2303.625637, ""high"": 2303.625637, ""low"": 2303.625637, ""status"": ""watch"", ""result"": null, ""best"": [0, 2303.625637, 0, 2303.625637, 0], ""vol24"": 3306.41, ""liq"": 1680.01, ""age"": 4.68, ""buyers"": 48, ""sellers"": 39, ""chg5"": 67.52, ""top10"": 3.69, ""dev"": 0.0, ""holders"": 45, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T01:12:11+00:00,DMJoic5jAcBQVUWnDMhKmXu5NN2tcU4hxU2exDXvpump,closed,6,1686,-71.8
 2026-12-29T01:15:14+00:00,H3r3fPRodQMRwF9uMLVeLTwgqzEV6zaGc8ZjDekxpump,call,0,8056,,WSMM
+2026-12-29T01:16:13+00:00,H3r3fPRodQMRwF9uMLVeLTwgqzEV6zaGc8ZjDekxpump,dropped,2,3390,
