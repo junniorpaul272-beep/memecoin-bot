@@ -2729,3 +2729,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T22:51:20+00:00,5bd1fBa5fyzzZYbBtvdK2EAZfyGgvJ4UJfXCL1HPpump,call,0,6375,,Hera
 2026-12-29T22:54:30+00:00,HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga,review,62,1676,1549.0,"{""name"": ""PERSONA"", ""lvl"": 1, ""mc0"": 3073.775153, ""high"": 50687.0, ""low"": 1676.0, ""status"": ""no_entry"", ""result"": null, ""best"": [20.28775661055673, 2381.04, 3.785415756702423, 50687.0, 19.77951400677363], ""vol24"": 6775.6, ""liq"": 2280.43, ""age"": 3.87, ""buyers"": 32, ""sellers"": 26, ""chg5"": -14.84, ""top10"": 14.76, ""dev"": 1.76, ""holders"": 58, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T22:55:15+00:00,8ehrn5ymcVz57qgP2a9KUd8KcL4KvvQAmG5YbGyspump,call,0,2622,,Bogd
+2026-12-29T22:56:15+00:00,5bd1fBa5fyzzZYbBtvdK2EAZfyGgvJ4UJfXCL1HPpump,dropped,6,2502,
