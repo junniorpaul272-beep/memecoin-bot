@@ -2698,3 +2698,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T21:34:14+00:00,3jKZpmoHDf3zh4inXoTjMdmzdqPL4hyuqbKYP7d9pump,dropped,14,2256,
 2026-12-29T21:35:21+00:00,BYUQgyN7mD6qpWFvEuqcgezzzKMx3Xd5Skqqv6ZQpump,call,0,3935,,QUANTERM
 2026-12-29T21:36:11+00:00,BYUQgyN7mD6qpWFvEuqcgezzzKMx3Xd5Skqqv6ZQpump,dropped,2,1762,
+2026-12-29T21:40:15+00:00,Ai3Kp5PsoeerHYXs8yHGyEnXwYVVSA5Z6BwN9aippump,review,60,3263,57.2,"{""name"": ""Dooog"", ""lvl"": 1, ""mc0"": 2864.290337, ""high"": 4502.38, ""low"": 2864.290337, ""status"": ""no_entry"", ""result"": null, ""best"": [0.5719007049808025, 2864.290337, 0, 4502.38, 23.953037015597026], ""vol24"": 12610.99, ""liq"": 2122.81, ""age"": 3.2, ""buyers"": 120, ""sellers"": 104, ""chg5"": -1.31, ""top10"": 22.56, ""dev"": 0.0, ""holders"": 105, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-29T21:41:19+00:00,5FNVJo45aC8WhY1pJSsuHsdAtzHRZ4CNkqRNWEmGpump,call,0,4024,,prozacat
