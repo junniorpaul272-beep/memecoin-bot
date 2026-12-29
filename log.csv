@@ -2721,3 +2721,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T22:31:24+00:00,4DQg3hCLv1NuT7Tb25DPvkEGuTAaJEFNDtAxxM9ppump,call,0,3139,,WATERCOIN
 2026-12-29T22:32:31+00:00,Cq36CaT6GYR9CmNW2dvYqxDSB5ADk2PN7n7oNiKspump,dropped,6,2343,
 2026-12-29T22:33:15+00:00,HtnCJY7UT8txdvAaSpmSENeuzFnpJnFQnnYagPZGUCvT,call,0,8625,,SHRINCS
+2026-12-29T22:36:12+00:00,BYUQgyN7mD6qpWFvEuqcgezzzKMx3Xd5Skqqv6ZQpump,review,62,1668,0.0,"{""name"": ""QUANTERM"", ""lvl"": 1, ""mc0"": 3935.014006, ""high"": 3935.014006, ""low"": 1667.75, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3935.014006, 0, 3935.014006, 0], ""vol24"": 3131.79, ""liq"": 2597.95, ""age"": 3.28, ""buyers"": 62, ""sellers"": 41, ""chg5"": -19.76, ""top10"": 3.44, ""dev"": 0.0, ""holders"": 46, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-29T22:36:12+00:00,4DQg3hCLv1NuT7Tb25DPvkEGuTAaJEFNDtAxxM9ppump,dropped,6,1762,
