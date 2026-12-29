@@ -2375,3 +2375,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T09:34:27+00:00,D2v3fdbwAPj58HVrsZMxTS5ctCSBTHQLcBLk1AUqpump,dropped,4,1706,
 2026-12-29T09:35:31+00:00,D6ErvU4yioGMQRTqGYR5FVBMYLUD53Q7iJ7ibQRMHHT1,call,0,3601,,TOKENS
 2026-12-29T09:41:20+00:00,GegW5oWZnme9tZg8bZUUAm87SJV24Fs7koDW3hF8pump,call,0,5765,,Antisocial
+2026-12-29T09:42:12+00:00,7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump,review,1440,1192128,192.7,"{""name"": ""MEOWZILLA"", ""lvl"": 3, ""mc0"": 1729634.82972649, ""high"": 5063464.0, ""low"": 1051022.0, ""status"": ""closed"", ""result"": 0.18246634827183286, ""best"": [2.4585794006953408, 1464030.0, 396.04120477835335, 5063464.0, 1270.283399995168], ""vol24"": 2086319.69, ""liq"": 90404.77, ""age"": 847.03, ""buyers"": 80, ""sellers"": 25, ""chg5"": -1.97, ""top10"": 21.16, ""dev"": 0.0, ""holders"": 5318, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 100.0, ""risk"": ""\ud83d\udd25 Very high"", ""x"": true}"
+2026-12-29T09:42:12+00:00,GegW5oWZnme9tZg8bZUUAm87SJV24Fs7koDW3hF8pump,dropped,2,2061,
