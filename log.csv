@@ -2675,3 +2675,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T20:52:12+00:00,AXpeZnzNqdzDXQsi3G14ZCX9Kf8hsP8dYf96dtqGpump,review,60,16653,394.5,"{""name"": ""VOLATILE"", ""lvl"": 1, ""mc0"": 4015.97689, ""high"": 19859.24, ""low"": 3108.77, ""status"": ""no_entry"", ""result"": null, ""best"": [5.388134213853068, 3108.77, 42.02148870229721, 19859.24, 54.00962386131287], ""vol24"": 23558.79, ""liq"": 2765.31, ""age"": 4.85, ""buyers"": 67, ""sellers"": 56, ""chg5"": 27.88, ""top10"": 25.57, ""dev"": 0.0, ""holders"": 119, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T20:59:32+00:00,7wejhC4XJcx8dTv31xoCYyzu117u5htAnjfQnaXScNMJ,call,0,9074,,CLASSIC
 2026-12-29T21:03:17+00:00,3hiaVTWuKo9V7ykzHvdr5gKBmRwfsSgDdLnwVBvepump,call,0,3189,,PINEAPPLE
+2026-12-29T21:05:19+00:00,3hhf8RFqvyb76byjiR74YG2jzcM5ufyAEfRgvPbEpump,call,0,3795,,STRIQ
+2026-12-29T21:05:19+00:00,DeaBYGSREBMHwYAMZ7WWFF3Davi95BPFEc9pTWeqpump,call,0,5559,,Hinoki
