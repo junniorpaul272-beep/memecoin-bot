@@ -2267,3 +2267,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T05:50:14+00:00,98PuKaNEYwVtNoRHQihVBCmrBKGjd7pMmkzYgaowpump,dropped,16,1809,
 2026-12-29T05:51:19+00:00,65zSJawmP2Dnq9vbQUcmaV1ANsb6y946X9QjikNgpump,call,0,2076,,Gopher
 2026-12-29T05:52:12+00:00,CYuJ257TaYz4MtKTWPXtxmqih5LEDuPwfUYHnfThpump,dropped,8,2904,
+2026-12-29T05:54:13+00:00,HthuQFYyiCxHCmJNEsJReR7Luq4t1cxYrAsPi7Kkpump,shadow,120,1920,,"{""lvl"": 1, ""buys_per_buyer"": 1.48, ""holders_call"": 123, ""holders_10_30"": {""10"": 159, ""30"": 143}, ""change_at"": {""10"": [-8.1, 10], ""30"": [-66.4, 30], ""120"": [-69.1, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-29T05:55:22+00:00,7C3asnfnLnVRrurKSiEMtLyA2SF6WXydTCKpzwtUpump,call,0,6185,,BEASTBUCKS
+2026-12-29T05:55:22+00:00,73YavpggwawVpvVLMvxrKUy5Ft7Z4ejNgKxWgZprpump,call,0,4339,,BUSD
