@@ -2686,3 +2686,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T21:15:18+00:00,7izjcRQUuedccaD15AZtHQWPb9mAhNZUarjLrUUCpump,call,0,5644,,Flip
 2026-12-29T21:15:18+00:00,C2yoJQucby6vMYdeTPxq85qQNdLZXZzvGSNt2sg3pump,call,0,4606,,MOUSEX
 2026-12-29T21:18:11+00:00,BTBhm4pzguB1roAqXiCfmv116WNAxDkUCNVFTkdQpump,review,62,2765,575.6,"{""name"": ""mimbo"", ""lvl"": 1, ""mc0"": 7863.280295, ""high"": 53125.0, ""low"": 2765.0, ""status"": ""no_entry"", ""result"": null, ""best"": [5.7560862651405715, 7863.280295, 0, 53125.0, 15.984429613749187], ""vol24"": 36985.19, ""liq"": 3758.76, ""age"": 8.72, ""buyers"": 26, ""sellers"": 21, ""chg5"": 56.05, ""top10"": 25.66, ""dev"": 0.0, ""holders"": 254, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-29T21:20:15+00:00,7izjcRQUuedccaD15AZtHQWPb9mAhNZUarjLrUUCpump,dropped,6,1978,
+2026-12-29T21:21:19+00:00,3jKZpmoHDf3zh4inXoTjMdmzdqPL4hyuqbKYP7d9pump,call,0,4568,,moat
