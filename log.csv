@@ -2753,3 +2753,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T23:32:12+00:00,9oGV6pacwDkWdvtJWJsBgAukbVf9TSrAWdk815yxpump,dropped,2,1849,
 2026-12-29T23:34:12+00:00,HtnCJY7UT8txdvAaSpmSENeuzFnpJnFQnnYagPZGUCvT,review,62,21838,153.2,"{""name"": ""SHRINCS"", ""lvl"": 1, ""mc0"": 8624.978967, ""high"": 21838.0, ""low"": 8624.978967, ""status"": ""watch"", ""result"": null, ""best"": [1.5319482034164134, 8624.978967, 0, 21838.0, 13.731445638338725], ""vol24"": 3272.61, ""liq"": 13156.73, ""age"": 3.17, ""buyers"": 137, ""sellers"": 11, ""chg5"": 23.61, ""top10"": 17.43, ""dev"": 0.0, ""holders"": 223, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 0.0, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T23:35:16+00:00,4HubUzeLh7bKaxYx7iEvEwXZ4ivqJpQjtWmt6TZsFRxo,call,0,4137,,Spotty
+2026-12-29T23:36:14+00:00,DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump,in,30,171063,
+2026-12-29T23:36:14+00:00,BYUQgyN7mD6qpWFvEuqcgezzzKMx3Xd5Skqqv6ZQpump,shadow,122,1668,,"{""lvl"": 1, ""buys_per_buyer"": 1.03, ""holders_call"": 46, ""holders_10_30"": {""10"": 43, ""30"": 39}, ""change_at"": {""10"": [-55.3, 10], ""30"": [-55.3, 32], ""120"": [-57.6, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-29T23:37:18+00:00,GbY8SuNeXd89bRPVrhAqJFfx7mxAAJLbU8SP6LK6pump,call,0,3091,,AI2027
