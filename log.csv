@@ -2474,3 +2474,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T12:43:18+00:00,9dcacFLJTVPzniyUDEbMM9qgoB79opMu9B24QWcvpump,call,0,9182,,CABLEBOX
 2026-12-29T12:46:13+00:00,GGdSwKch4nxmTm4q51PjTjuto97oRRHjG191ENr2pump,review,62,1934,0.0,"{""name"": ""END"", ""lvl"": 1, ""mc0"": 2889.218366, ""high"": 2889.218366, ""low"": 1933.63, ""status"": ""no_entry"", ""result"": null, ""best"": [0.0036598471177435865, 1972.76, 1.7359727422396343, 1979.98, 3.7180697480837503], ""vol24"": 3383.95, ""liq"": 2111.44, ""age"": 3.53, ""buyers"": 28, ""sellers"": 11, ""chg5"": -9.25, ""top10"": 8.76, ""dev"": 0.0, ""holders"": 11, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T12:46:13+00:00,BfWTGUJ3rS1Eet7tp8s8zQeTFSq3AQTKy4NM7AeDpump,dropped,8,2093,
+2026-12-29T12:48:12+00:00,cwi9q3yepntLVjtHN6NyL4DeHhcCYCKDtTYKDNEZh5G,dropped,14,3420,
+2026-12-29T12:48:12+00:00,9dcacFLJTVPzniyUDEbMM9qgoB79opMu9B24QWcvpump,dropped,6,1813,
