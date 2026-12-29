@@ -2719,3 +2719,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T22:27:18+00:00,Cq36CaT6GYR9CmNW2dvYqxDSB5ADk2PN7n7oNiKspump,call,0,4649,,Repo-Man
 2026-12-29T22:28:12+00:00,3jothLi12s5ZVDrPCT6UnPF3jNqH3v26XezxkBrxETCH,shadow,122,3072,,"{""lvl"": 1, ""buys_per_buyer"": 1.52, ""holders_call"": 41, ""holders_10_30"": {""10"": 31, ""30"": 29}, ""change_at"": {""10"": [null, 22], ""30"": [-44.8, 32], ""120"": [-47.5, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-29T22:31:24+00:00,4DQg3hCLv1NuT7Tb25DPvkEGuTAaJEFNDtAxxM9ppump,call,0,3139,,WATERCOIN
+2026-12-29T22:32:31+00:00,Cq36CaT6GYR9CmNW2dvYqxDSB5ADk2PN7n7oNiKspump,dropped,6,2343,
+2026-12-29T22:33:15+00:00,HtnCJY7UT8txdvAaSpmSENeuzFnpJnFQnnYagPZGUCvT,call,0,8625,,SHRINCS
