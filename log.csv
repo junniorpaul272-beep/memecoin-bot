@@ -2144,3 +2144,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-29T02:22:17+00:00,3hJH8gEaRnJ8upMUW9x9BdCbDp7FYYoDAMEhdmsopump,shadow,132,2304,,"{""lvl"": 1, ""buys_per_buyer"": 1.79, ""holders_call"": 45, ""holders_10_30"": {""10"": 42, ""30"": 35}, ""change_at"": {""10"": [null, 20], ""30"": [null, 42], ""120"": [null, 132]}, ""deep_status"": ""watch"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-29T02:24:13+00:00,8VtY4B86YdBH8e6YByH8ZTn48KttNcMmSPB4FZ2Dpump,review,60,2516,43.6,"{""name"": ""PLAIT"", ""lvl"": 1, ""mc0"": 3326.337284, ""high"": 4776.79, ""low"": 2515.64, ""status"": ""no_entry"", ""result"": null, ""best"": [0.43605100510306505, 3326.337284, 0, 4776.79, 2.2881743709246316], ""vol24"": 7809.3, ""liq"": 2385.87, ""age"": 6.84, ""buyers"": 43, ""sellers"": 24, ""chg5"": 47.13, ""top10"": 22.33, ""dev"": 0.0, ""holders"": 80, ""copy"": ""looks like an earlier call"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-29T02:24:13+00:00,CMzcB9Un7QCEaxgWqixy5DnwScXEsgwCDqQZ9vnxpump,in,8,3233,
+2026-12-29T02:26:12+00:00,DVEtALbQ1aw89qmxL1hYdWQdaoUhAvHUTM8Xz1Hqpump,dropped,8,1951,
+2026-12-29T02:27:18+00:00,9tFJ99q68uP1o8dBFrxDAgYq1cJxCbVYniu4aPzUpump,call,0,5376,,CMM
+2026-12-29T02:27:18+00:00,3wUv7NbZxaJFubLmp5ckYZAnvDm4PVEqVSeVi6kJpump,call,0,5531,,BABAR
