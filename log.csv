@@ -3335,3 +3335,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T18:45:17+00:00,8oqeYJtuKPg2WjcHmZ6GL3Jf8bJ32R48M4UBthgNpump,call,0,5384,,EngiMCP
 2026-12-30T18:46:13+00:00,FGtuTsicCBtA4mvqLLa3iZ69m5PVVZsVNMgJ17w3pump,review,62,1730,0.0,"{""name"": ""ZETCHD"", ""lvl"": 1, ""mc0"": 9210.339377, ""high"": 9210.339377, ""low"": 1729.21, ""status"": ""closed"", ""result"": -0.5606694417072406, ""best"": [0.3582503753566779, 5621.32, 1.9996664881706239, 7635.16, 4.241336925824483], ""vol24"": 16772.21, ""liq"": 4178.68, ""age"": 4.12, ""buyers"": 206, ""sellers"": 110, ""chg5"": 80.88, ""top10"": 17.87, ""dev"": 0.0, ""holders"": 221, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-30T18:47:20+00:00,PM9JME1q7zdKWv8j8et9ARCncvJwY8QKkBjetofpump,call,0,7743,,BEACON
+2026-12-30T18:48:13+00:00,8oqeYJtuKPg2WjcHmZ6GL3Jf8bJ32R48M4UBthgNpump,dropped,4,2626,
