@@ -3324,3 +3324,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T18:31:29+00:00,4aMSruVxTRfJDt11xVv9NbDcGgJ68t8TRJYUneoVpump,call,0,6461,,AllBurn
 2026-12-30T18:33:18+00:00,DXrU9fftkMazeYxYs627LLc4XSM6RrUMuiAn4JDipump,call,0,4226,,Greg
 2026-12-30T18:33:18+00:00,8UntDogWGrDJLRHgnUgTurCoKAPb1jyQYqpoU8U6pump,call,0,2288,,סוחר
+2026-12-30T18:36:15+00:00,DXrU9fftkMazeYxYs627LLc4XSM6RrUMuiAn4JDipump,dropped,4,2181,
+2026-12-30T18:36:15+00:00,3qNR6KzsyqNXJruDGKbm471sctVYNbwDor1tguhupump,shadow,122,1715,,"{""lvl"": 1, ""buys_per_buyer"": 1.38, ""holders_call"": 85, ""holders_10_30"": {""10"": 58, ""30"": 49}, ""change_at"": {""10"": [-58.4, 12], ""30"": [-63.4, 30], ""120"": [-64.2, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
