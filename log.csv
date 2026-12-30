@@ -3462,3 +3462,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T22:30:17+00:00,HYkPPTWYnrUmMz9BNS5zgg9gHBVP3ap5x5vU9ebKpump,review,60,1706,0.0,"{""name"": ""Vistopia"", ""lvl"": 1, ""mc0"": 2034.577647, ""high"": 2034.577647, ""low"": 1705.82, ""status"": ""no_entry"", ""result"": null, ""best"": [0, 2034.577647, 0, 2034.577647, 0], ""vol24"": 6623.84, ""liq"": 1663.29, ""age"": 3.05, ""buyers"": 66, ""sellers"": 60, ""chg5"": -11.57, ""top10"": 7.01, ""dev"": 0.0, ""holders"": 39, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-30T22:33:17+00:00,Ht6YUSsVQdd3vfMXBPXETAPJB57JhhgYStXhg4YTpump,call,0,5808,,POOTIN
 2026-12-30T22:34:13+00:00,7onq14xM1VXPeUQAsS4yfF4GjrP6Lqxx1ZwCVbfppump,dropped,8,3027,
+2026-12-30T22:38:13+00:00,hKVFWo4jU5zX117XW4YD7iDfKB628cUBjFHwYqEpump,dropped,10,3307,
+2026-12-30T22:38:13+00:00,7njeR6wgDJuhUQPSXLfjXBjfX9jTzrN6Rix8DFXNbiDV,shadow,122,13337,,"{""lvl"": 1, ""buys_per_buyer"": 1.26, ""holders_call"": 268, ""holders_10_30"": {""10"": 570, ""30"": 1180}, ""change_at"": {""10"": [37.8, 10], ""30"": [61.5, 32], ""120"": [61.5, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-30T22:39:21+00:00,EQ8ueQ62kjs7q4LMWCdjxPKH5eKyJsPpXBTp8cgPpump,call,0,3763,,Michiberto
