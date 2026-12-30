@@ -3316,3 +3316,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T18:20:14+00:00,DccrJoM8TXruETFzRNnTgKXaMP8BLT4DiaFf8xTUpump,dropped,6,1767,
 2026-12-30T18:23:25+00:00,3B6BuoHnEFBWSKVmFyF82k5iYrYHiPMwLPVVXSeCpump,call,0,4411,,אינו
 2026-12-30T18:24:12+00:00,EoLZx6TkbhiWPGFyjAjLWUiViYokNsEGrULLJmHXpump,closed,18,3476,-39.8
+2026-12-30T18:26:13+00:00,D52BFFrw4PwzXxkpwSJhgdTQyFSseqPoUum4qE48pump,review,60,1667,23.0,"{""name"": ""TMARKET"", ""lvl"": 1, ""mc0"": 7967.567189, ""high"": 9796.64, ""low"": 1667.24, ""status"": ""dropped"", ""result"": null, ""best"": [0.4380642301222186, 6812.38, 4.076862891515096, 9796.64, 12.00198814868927], ""vol24"": 8368.84, ""liq"": 3797.14, ""age"": 3.57, ""buyers"": 144, ""sellers"": 85, ""chg5"": 106.46, ""top10"": 27.6, ""dev"": 0.0, ""holders"": 129, ""copy"": ""looks like an earlier call"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-30T18:27:21+00:00,BuJ1CEUNtNoi3ozyuEAPu5ZrLeiKgGMZm8mD46z3pump,call,0,2942,,BUBBLECOIN
