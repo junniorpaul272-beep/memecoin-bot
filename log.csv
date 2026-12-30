@@ -3065,3 +3065,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T10:44:12+00:00,4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump,in,12,16410,
 2026-12-30T10:44:12+00:00,A8Un6qZTUWvMpWXtNZBPWSEspPvVj1rxCpuiq9awBSbd,dropped,2,2645,
 2026-12-30T10:46:12+00:00,4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump,closed,14,10603,-44.7
+2026-12-30T10:48:13+00:00,BDBF69xerFSnpnYqBmZcdsbpBXFv48JYfBB8BSrspump,review,60,14121,203.0,"{""name"": ""BURGER"", ""lvl"": 1, ""mc0"": 7561.621472, ""high"": 22909.0, ""low"": 7561.621472, ""status"": ""no_entry"", ""result"": null, ""best"": [2.029641206562634, 7561.621472, 0, 22909.0, 14.005793209870657], ""vol24"": 12281.81, ""liq"": 3740.17, ""age"": 4.81, ""buyers"": 107, ""sellers"": 81, ""chg5"": -10.45, ""top10"": 23.75, ""dev"": 0.0, ""holders"": 207, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
