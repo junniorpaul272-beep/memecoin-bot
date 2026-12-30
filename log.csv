@@ -3104,3 +3104,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T12:05:20+00:00,FYAVEAsytRNnTbfYoL2rZo9iNAMrdeVqWZKaFWGwpump,call,0,2156,,Dopagaki
 2026-12-30T12:07:18+00:00,yPMzQr7Mrdbk5berzcudYHJFbMZHxGxfTsWhZLdhH5j,call,0,8463,,2029
 2026-12-30T12:07:18+00:00,FoEZYSAQeQmRoYrWCwQ2vpwy8ykMDxRegVoGFaWApump,call,0,8069,,minds
+2026-12-30T12:10:17+00:00,BhwzipiGym4sHwBQky5KzsRv8gmDq7xHAJVnutR9pump,shadow,122,1684,,"{""lvl"": 1, ""buys_per_buyer"": 1.31, ""holders_call"": 60, ""holders_10_30"": {""10"": 54, ""30"": 50}, ""change_at"": {""10"": [-59.3, 12], ""30"": [-59.3, 32], ""120"": [-59.3, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
