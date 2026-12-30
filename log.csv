@@ -3500,3 +3500,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T23:47:23+00:00,CRmJj7sNjkYcHWJtbCt9Wi1wp13tREeiakGUWrfkzEfr,call,0,3414,,泵的乐趣
 2026-12-30T23:53:18+00:00,4Q8nZe1w9nmch87pvAjxxWsq9UYD7TRzTxcGiEecpump,call,0,6548,,逸品
 2026-12-30T23:55:15+00:00,6NTfAAoXozsnR5KnyFZviRDnev2w3PCPXR3v8ifVnVoQ,call,0,2503,,COGE
+2026-12-30T23:56:28+00:00,4Q8nZe1w9nmch87pvAjxxWsq9UYD7TRzTxcGiEecpump,dropped,4,3803,
+2026-12-30T23:56:28+00:00,8SFNmVNcdvmW44Y3T3fw7ubtyN4T4DCFzdnCa7nppump,shadow,122,1655,,"{""lvl"": 1, ""buys_per_buyer"": 1.22, ""holders_call"": 49, ""holders_10_30"": {""10"": 37, ""30"": 34}, ""change_at"": {""10"": [-25.2, 12], ""30"": [-25.2, 30], ""120"": [-25.2, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
