@@ -3247,3 +3247,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T16:04:13+00:00,BuhXGh8JDnLpQcb5p9mtexY17Ske26E1yL9FmE82pump,dropped,14,2173,
 2026-12-30T16:09:19+00:00,7QquUqzW8XUN6DtpWRiEQLtidAzfocL21suzQQtUpump,call,0,44075,,boxfish
 2026-12-30T16:10:14+00:00,7QquUqzW8XUN6DtpWRiEQLtidAzfocL21suzQQtUpump,dropped,2,1144,
+2026-12-30T16:14:13+00:00,7xbEjhSgKS1gv1CAhYFBsQ91Q7cpqTnj43gB8CmHpump,review,60,12597,121.6,"{""name"": ""FLAPITO"", ""lvl"": 1, ""mc0"": 8693.908675, ""high"": 19268.63, ""low"": 7952.64, ""status"": ""closed"", ""result"": -0.39773609342770255, ""best"": [1.4229224509093834, 7952.64, 2.0170297900835674, 19268.63, 10.007600180308025], ""vol24"": 20323.12, ""liq"": 3929.83, ""age"": 4.56, ""buyers"": 186, ""sellers"": 141, ""chg5"": 66.28, ""top10"": 27.68, ""dev"": 0.36, ""holders"": 212, ""copy"": null, ""devhist"": [2, 2], ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
