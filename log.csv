@@ -3190,3 +3190,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T14:52:11+00:00,CZL1ZQH5mQocz9UNTAuCZmjR9579Gyv6NscdDLU6pump,in,8,4116,
 2026-12-30T14:53:17+00:00,D1MFqvKEgEqEaYqLBG3A5UoRK3r7LMKkS6zBAo5spump,call,0,6380,,Jimbo
 2026-12-30T14:54:13+00:00,Gv5M4yaxnS1LgpLWQa2SV1hnzG4ALuwQU8SHTzh6pump,shadow,120,1732,,"{""lvl"": 1, ""buys_per_buyer"": 1.92, ""holders_call"": 181, ""holders_10_30"": {""10"": 223, ""30"": 203}, ""change_at"": {""10"": [-69.8, 10], ""30"": [-71.3, 30], ""120"": [-72.6, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-30T14:56:11+00:00,2WrwaPx829kDPtUjkyifwLLUsi1cpSNCrGY8Ao5ypump,closed,32,4569,15.1
+2026-12-30T14:56:11+00:00,CZL1ZQH5mQocz9UNTAuCZmjR9579Gyv6NscdDLU6pump,in,12,17797,
