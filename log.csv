@@ -3086,3 +3086,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T11:35:14+00:00,6RaKnPL98hVQ4vxt1a2xvYSG1YWcMsQMoY6m2LJupump,call,0,6895,,HAILEY
 2026-12-30T11:37:36+00:00,fvfBHRjkoxF9EAEbyzGA3qhHv8XRV9s8ZbSUmcNpump,call,0,7267,,Serengueti
 2026-12-30T11:38:11+00:00,3Md2SNasHA81zXjZXDm2WjDBGBe3nynvq9nGkm7Fgq7v,in,18,9303,
+2026-12-30T11:40:12+00:00,8V4jmgjcFTxRbBsjpUMXXksHYkrcXL3SsXvKnz164jKN,shadow,122,1777,,"{""lvl"": 1, ""buys_per_buyer"": 1.63, ""holders_call"": 401, ""holders_10_30"": {""10"": 386, ""30"": 360}, ""change_at"": {""10"": [-78.1, 12], ""30"": [-81.9, 30], ""120"": [-81.9, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
