@@ -3293,3 +3293,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T17:45:16+00:00,FGtuTsicCBtA4mvqLLa3iZ69m5PVVZsVNMgJ17w3pump,call,0,9210,,ZETCHD
 2026-12-30T17:48:27+00:00,FGtuTsicCBtA4mvqLLa3iZ69m5PVVZsVNMgJ17w3pump,in,4,7635,
 2026-12-30T17:48:27+00:00,GyaSyfUbGGuf2cqoihX7gxjehiDSKK4j167ed91wPJwE,shadow,120,1992,,"{""lvl"": 1, ""buys_per_buyer"": 1.85, ""holders_call"": 456, ""holders_10_30"": {""10"": 510, ""30"": 456}, ""change_at"": {""10"": [-52.7, 10], ""30"": [-54.6, 30], ""120"": [-67.5, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-30T17:50:13+00:00,FGtuTsicCBtA4mvqLLa3iZ69m5PVVZsVNMgJ17w3pump,closed,6,3975,-56.1
+2026-12-30T17:51:18+00:00,4aVecyf2scFMCdputDVoDebRwaG23ciuy21zbRurpump,call,0,3412,,Trenchtalk
