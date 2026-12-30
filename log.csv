@@ -3138,3 +3138,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T13:21:25+00:00,4LAf8x7NWoW4miCJwgCS2by6w5M2MEsfMEvbZFospump,call,0,6689,,Neinhorn
 2026-12-30T13:24:13+00:00,4LAf8x7NWoW4miCJwgCS2by6w5M2MEsfMEvbZFospump,dropped,4,2750,
 2026-12-30T13:25:17+00:00,9sRvJLVEN8HeazP4tBR8UCWySkUTEi3iHPCpLg29pump,call,0,2912,,四十八
+2026-12-30T13:26:28+00:00,H5W1VHwHnYeGbuwnJpt8jTLdae69skT8XeVNLQTkpump,review,62,1756,43.5,"{""name"": ""ManhattAIn"", ""lvl"": 1, ""mc0"": 5010.285601, ""high"": 7189.08, ""low"": 1721.09, ""status"": ""dropped"", ""result"": null, ""best"": [0.5190518551074355, 4732.61, 1.9736273368199666, 7189.08, 6.218022016684214], ""vol24"": 6954.87, ""liq"": 2960.0, ""age"": 3.22, ""buyers"": 96, ""sellers"": 56, ""chg5"": 173.53, ""top10"": 20.12, ""dev"": 0.0, ""holders"": 105, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
