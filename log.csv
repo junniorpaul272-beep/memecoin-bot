@@ -3139,3 +3139,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T13:24:13+00:00,4LAf8x7NWoW4miCJwgCS2by6w5M2MEsfMEvbZFospump,dropped,4,2750,
 2026-12-30T13:25:17+00:00,9sRvJLVEN8HeazP4tBR8UCWySkUTEi3iHPCpLg29pump,call,0,2912,,四十八
 2026-12-30T13:26:28+00:00,H5W1VHwHnYeGbuwnJpt8jTLdae69skT8XeVNLQTkpump,review,62,1756,43.5,"{""name"": ""ManhattAIn"", ""lvl"": 1, ""mc0"": 5010.285601, ""high"": 7189.08, ""low"": 1721.09, ""status"": ""dropped"", ""result"": null, ""best"": [0.5190518551074355, 4732.61, 1.9736273368199666, 7189.08, 6.218022016684214], ""vol24"": 6954.87, ""liq"": 2960.0, ""age"": 3.22, ""buyers"": 96, ""sellers"": 56, ""chg5"": 173.53, ""top10"": 20.12, ""dev"": 0.0, ""holders"": 105, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-30T13:31:21+00:00,CRDU5Wx5vzSboZ8qYEmZsmad82VLstYjCte9cs2opump,call,0,5785,,George
+2026-12-30T13:31:22+00:00,,bank,,,,"""\ud83d\udc23 Rookie $30\n\ud83d\udd34 Sold <b>MEME2027</b> (stop hit)\nResult: <b>-$1.12</b>\nBank: $28.88"""
+2026-12-30T13:31:22+00:00,,bank,,,,"""\ud83e\udd8a Hustler $50\n\ud83d\udd34 Sold <b>MEME2027</b> (stop hit)\nResult: <b>-$1.87</b>\nBank: $48.13"""
+2026-12-30T13:31:22+00:00,,bank,,,,"""\ud83d\udc3a Veteran $100\n\ud83d\udd34 Sold <b>MEME2027</b> (stop hit)\nResult: <b>-$3.72</b>\nBank: $96.28"""
