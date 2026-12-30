@@ -3230,3 +3230,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T15:48:10+00:00,CN48mHYNTyYV5XKoWnHh2zfK5oowfyEnzHX8sQSvpump,shadow,122,1690,,"{""lvl"": 1, ""buys_per_buyer"": 1.13, ""holders_call"": 64, ""holders_10_30"": {""10"": 65, ""30"": 51}, ""change_at"": {""10"": [-50.4, 10], ""30"": [-51.8, 30], ""120"": [-51.8, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-30T15:48:10+00:00,AYF75tz4uqMoWYwibzsLVp8CoEVpp9Q8djt1ahzmpump,shadow,122,3102,,"{""lvl"": 1, ""buys_per_buyer"": 1.71, ""holders_call"": 92, ""holders_10_30"": {""10"": 84, ""30"": 71}, ""change_at"": {""10"": [-17.2, 10], ""30"": [-31.5, 30], ""120"": [-31.5, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-30T15:49:34+00:00,GyaSyfUbGGuf2cqoihX7gxjehiDSKK4j167ed91wPJwE,call,0,6130,,Elongate
+2026-12-30T15:50:15+00:00,4LHfzvdxWW6fXdJ5oL2UbatAcH7usPofsnjpMCwzpump,dropped,10,1900,
+2026-12-30T15:51:19+00:00,BuhXGh8JDnLpQcb5p9mtexY17Ske26E1yL9FmE82pump,call,0,4408,,UVRI
