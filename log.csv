@@ -2926,3 +2926,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T06:10:15+00:00,AhKqjz5aCozYe34wUpDNfQuXbm2Nrc2JLcoLJkmcpump,closed,20,2190,-33.7
 2026-12-30T06:14:26+00:00,F7TmbagQxhhwKhKd4rrp1d3ZphNzZowSacXbG8w8pump,closed,44,2413,-17.3
 2026-12-30T06:15:33+00:00,5hNJ1Wt72fWAtkSVewdGoWkLKtkwC15d5JQbxvqcpump,call,0,5442,,Shot
+2026-12-30T06:18:13+00:00,5hNJ1Wt72fWAtkSVewdGoWkLKtkwC15d5JQbxvqcpump,dropped,4,1785,
+2026-12-30T06:19:18+00:00,Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump,call,0,4881,,NOCAP
