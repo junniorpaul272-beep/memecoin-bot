@@ -2958,3 +2958,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T07:10:26+00:00,4ukwFiYf5S25bjNd39qHzMNAsWBjuCPyTfUDhFzJpump,shadow,120,1691,,"{""lvl"": 1, ""buys_per_buyer"": 1.45, ""holders_call"": 40, ""holders_10_30"": {""10"": 36, ""30"": 32}, ""change_at"": {""10"": [-10.3, 12], ""30"": [-17.0, 30], ""120"": [-17.5, 120]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-30T07:11:30+00:00,H6DxQog43ttA1fCwMEzXySuKhLkG9X8jgez3F2D4qo8Z,call,0,9341,,פלסטין
 2026-12-30T07:12:11+00:00,J1T4xgXgCk6zaN8qqrNssG3daf1Gh7doLExtjxFJpump,dropped,8,1701,
+2026-12-30T07:16:12+00:00,5hNJ1Wt72fWAtkSVewdGoWkLKtkwC15d5JQbxvqcpump,review,62,1728,0.0,"{""name"": ""Shot"", ""lvl"": 1, ""mc0"": 5441.637185, ""high"": 5441.637185, ""low"": 1727.5, ""status"": ""dropped"", ""result"": null, ""best"": [0.01071424568796453, 1784.54, 3.770589296023051, 1803.66, 5.7696843385696415], ""vol24"": 9981.07, ""liq"": 3049.25, ""age"": 4.14, ""buyers"": 113, ""sellers"": 65, ""chg5"": 28.39, ""top10"": 9.28, ""dev"": 0.21, ""holders"": 79, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-30T07:16:12+00:00,mcapxoGTxKMgU5ahUtoFSiSewqyJ1YmfhN3SseohFTX,dropped,8,1768,
+2026-12-30T07:16:12+00:00,H6DxQog43ttA1fCwMEzXySuKhLkG9X8jgez3F2D4qo8Z,dropped,6,5502,
