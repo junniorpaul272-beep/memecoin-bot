@@ -2866,3 +2866,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-30T03:40:12+00:00,7hmhu1257adu3GAut21RztgvLrHywqkpsJTvtKazETCH,dropped,16,4416,
 2026-12-30T03:40:12+00:00,7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump,in,14,1175130,
 2026-12-30T03:41:23+00:00,D7WK6rJNifcgfiv8bnfzyweWzH7zhoU2DSSd8hfwpump,call,0,2258,,Pupope
+2026-12-30T03:42:11+00:00,GVh5q7ZyRw7VJwPYEHc4z2c2HiBXTSs1XmhupAuopump,review,62,3045,44.9,"{""name"": ""RECRUITER"", ""lvl"": 1, ""mc0"": 4347.60024, ""high"": 6301.38, ""low"": 3044.65, ""status"": ""no_entry"", ""result"": null, ""best"": [0.44939268841332125, 4347.60024, 0, 6301.38, 7.693573419253031], ""vol24"": 10487.82, ""liq"": 3320.58, ""age"": 4.99, ""buyers"": 103, ""sellers"": 79, ""chg5"": 42.04, ""top10"": 12.48, ""dev"": 0.44, ""holders"": 93, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
