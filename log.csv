@@ -3998,3 +3998,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T19:08:07+00:00,HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump,dropped,22,170409,
 2026-12-31T19:11:34+00:00,4e2dgQwGDxMH3tsDomSWUTegr98GdWB31LvF8y7Fpump,call,0,4666,,5045
 2026-12-31T19:13:39+00:00,7wBei6VLjuEroKYoSLR1XQ73pbQvMsTkwZUKvwuApump,call,0,2132,,PERCY
+2026-12-31T19:14:09+00:00,HxW3te3U4hx8qJG91riqyo2MkQn6xS5DoddjC7aopump,review,60,1656,50.4,"{""name"": ""Ollie"", ""lvl"": 1, ""mc0"": 2375.757026, ""high"": 3572.75, ""low"": 1655.76, ""status"": ""no_entry"", ""result"": null, ""best"": [0.5038364449311323, 2375.757026, 0, 3572.75, 18.03356308142344], ""vol24"": 3365.85, ""liq"": 1815.48, ""age"": 3.8, ""buyers"": 40, ""sellers"": 34, ""chg5"": 26.28, ""top10"": 19.91, ""dev"": 0.0, ""holders"": 37, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
