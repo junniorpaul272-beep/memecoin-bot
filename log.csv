@@ -3701,3 +3701,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T07:02:12+00:00,HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn,dropped,18,4129,
 2026-12-31T07:04:13+00:00,7fg1CGPSLssMDFB1ZJEeNTW88wgajmAA8TsWkrLGpump,shadow,122,1712,,"{""lvl"": 1, ""buys_per_buyer"": 1.69, ""holders_call"": 26, ""holders_10_30"": {""10"": 22, ""30"": 22}, ""change_at"": {""10"": [-26.5, 12], ""30"": [-26.5, 32], ""120"": [-26.5, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T07:09:15+00:00,9qoaVzRgoRUvtJTsuSaRcSGK1rFd4ZPDPdY9HVVxpump,call,0,2083,,EA/DOOM
+2026-12-31T07:13:18+00:00,DyyjcxxAZFAV7nhsZbGcayFZpV8QYiEirhJH4fbNpump,call,0,8009,,COUNT
