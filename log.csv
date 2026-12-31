@@ -3890,3 +3890,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T14:59:30+00:00,HLEJJa5LsRuxFkGLCrZ44URPoTb4HgpHnGsyKRTjpump,call,0,4067,,Forever
 2026-12-31T15:02:12+00:00,B1V1GQKF7K3q6UL5ze1QkY19jSPCR3RJkTiYnJSTpump,dropped,8,1998,
 2026-12-31T15:03:17+00:00,3shj9hTpRN3Z15fxTgNkqV9MSkFUwnSzQWArjo7dpump,call,0,5119,,Uncrackable
+2026-12-31T15:08:26+00:00,2SFuKFSW3TwfnVKDZoo6h2VRZduJdeUVZeXCSa2kpump,shadow,120,1901,,"{""lvl"": 1, ""buys_per_buyer"": 1.74, ""holders_call"": 192, ""holders_10_30"": {""10"": 165, ""30"": 150}, ""change_at"": {""10"": [-45.5, 10], ""30"": [-48.1, 30], ""120"": [-49.4, 120]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
