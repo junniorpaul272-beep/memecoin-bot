@@ -3927,3 +3927,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T16:51:16+00:00,FiqC3St9wwv62CThP7UHKbPtGRNRrXtviLpL3Q4zG3tG,call,0,2459,,dumbass
 2026-12-31T16:53:38+00:00,5Xjk3GTpYrkgVPR8trgoyb7gxNSk4admBTyM9P7npump,call,0,8845,,BNIOG
 2026-12-31T16:53:38+00:00,5HBqMDfdx54YUvJNenn3UtmnH46ZjFAhrqVntu21pump,call,0,3625,,POET1
+2026-12-31T16:54:18+00:00,B1V1GQKF7K3q6UL5ze1QkY19jSPCR3RJkTiYnJSTpump,shadow,120,2001,,"{""lvl"": 1, ""buys_per_buyer"": 1.43, ""holders_call"": 60, ""holders_10_30"": {""10"": 55, ""30"": 46}, ""change_at"": {""10"": [-41.7, 10], ""30"": [-44.2, 30], ""120"": [-40.9, 120]}, ""deep_status"": ""closed"", ""deep_result"": -0.23968990923338315, ""deep_dip"": 0.52, ""open_at_end"": false}"
