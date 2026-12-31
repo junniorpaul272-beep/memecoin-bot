@@ -3689,3 +3689,7 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T06:40:16+00:00,3YgEYMH9exeJK8TLzQnU27tbDxniftmSdWzkHsiZpump,dropped,2,3540,
 2026-12-31T06:42:24+00:00,7zHCePL9rJgGyxRGakbyHgHVvZPxYuereXkEyMHvpump,dropped,12,1888,
 2026-12-31T06:43:28+00:00,9mtrv2QVwM96pbY5gqzHsb6DT6qeaj28k4u4Y9xvpump,call,0,6178,,Metaverse
+2026-12-31T06:44:24+00:00,2aEurSmLNN8cyQcoimhJZCRqNjhRCxEymUHNPVa7pump,review,60,1818,0.0,"{""name"": ""RNN"", ""lvl"": 1, ""mc0"": 6499.970003, ""high"": 6499.970003, ""low"": 1814.35, ""status"": ""dropped"", ""result"": null, ""best"": [0.0459896432289717, 2939.14, 7.998913220564524, 3074.31, 9.995606954892477], ""vol24"": 36781.16, ""liq"": 3646.31, ""age"": 4.01, ""buyers"": 439, ""sellers"": 324, ""chg5"": 172.37, ""top10"": 17.75, ""dev"": 0.03, ""holders"": 402, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-31T06:44:24+00:00,CPUh1v5VESmQoy4YeFvZpDnEpvUorPAbq3hcyaodT93g,dropped,12,64,
+2026-12-31T06:44:24+00:00,9mtrv2QVwM96pbY5gqzHsb6DT6qeaj28k4u4Y9xvpump,dropped,2,3005,
+2026-12-31T06:45:28+00:00,HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn,call,0,8085,,CL
