@@ -3598,3 +3598,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T03:05:27+00:00,Fk4HXPMSJ51Fxf6iQukPjrC68GCQuYbcVbdiVF5zpump,call,0,5756,,Stilt
 2026-12-31T03:08:11+00:00,Fk4HXPMSJ51Fxf6iQukPjrC68GCQuYbcVbdiVF5zpump,dropped,4,2029,
 2026-12-31T03:17:17+00:00,7KfBMLt5HAmQzkWsbSKa489YsQGB56dM2c2CY7JZpump,call,0,3793,,Dreamscape
+2026-12-31T03:20:15+00:00,3qhJTJ4LpyfNbvGSfhBgAkhEjQwzUN66zvkifs8Rpump,shadow,122,1831,,"{""lvl"": 1, ""buys_per_buyer"": 1.46, ""holders_call"": 155, ""holders_10_30"": {""10"": 328, ""30"": 303}, ""change_at"": {""10"": [-45.3, 12], ""30"": [-67.8, 32], ""120"": [-67.8, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
