@@ -3622,3 +3622,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T03:59:18+00:00,4SNfxmFFFPJSdt6eusZMxCL1izskU5agow8HFsMTpump,call,0,4686,,HAWK27
 2026-12-31T04:02:14+00:00,4kX6iXCph3yv6mgvbFoTpC3dKLc7m58jSbG3WtPhpump,shadow,120,1774,,"{""lvl"": 1, ""buys_per_buyer"": 1.27, ""holders_call"": 56, ""holders_10_30"": {""10"": 51, ""30"": 50}, ""change_at"": {""10"": [-20.7, 10], ""30"": [-17.0, 30], ""120"": [-20.9, 120]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T04:05:19+00:00,Hb9iNRCWW3z8TFNnxaSZxww9L5LzFui5qA7vcw3wpump,call,0,3894,,MOONER
+2026-12-31T04:06:13+00:00,Fk4HXPMSJ51Fxf6iQukPjrC68GCQuYbcVbdiVF5zpump,review,62,1713,59.3,"{""name"": ""Stilt"", ""lvl"": 1, ""mc0"": 5755.747876, ""high"": 9167.11, ""low"": 1712.92, ""status"": ""dropped"", ""result"": null, ""best"": [0.5926879004246364, 5755.747876, 0, 9167.11, 1.8184425751368205], ""vol24"": 12826.07, ""liq"": 3121.81, ""age"": 3.78, ""buyers"": 141, ""sellers"": 99, ""chg5"": 15.04, ""top10"": 20.43, ""dev"": 0.0, ""holders"": 153, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\ud83d\udd25 Very high"", ""x"": false}"
+2026-12-31T04:07:20+00:00,4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump,call,0,9941,,DAIZU
+2026-12-31T04:07:20+00:00,CBvE8akuD1kLyiGArH8bnFNUu2yTnwjUfeQUQFQ7pump,call,0,2097,,NYET
