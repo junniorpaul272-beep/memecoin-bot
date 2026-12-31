@@ -3514,3 +3514,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T00:25:18+00:00,H1JZihVvtPoPxjFQ1RmEE1B7Jy76hsGJChXVzo6Tpump,call,0,6186,,IMUGI
 2026-12-31T00:26:11+00:00,28QBdNRSsUxvMjdwMojcVEeSqKA5JbEe2LAE6MxXFuGW,review,60,84,13.3,"{""name"": ""NewYear27"", ""lvl"": 1, ""mc0"": 8534.77995, ""high"": 9670.0, ""low"": 84.0, ""status"": ""dropped"", ""result"": null, ""best"": [0.13301105085902076, 8534.77995, 0, 9670.0, 2.0382742444674173], ""vol24"": 7701.62, ""liq"": 14905.04, ""age"": 4.27, ""buyers"": 114, ""sellers"": 16, ""chg5"": -1.64, ""top10"": 8.05, ""dev"": 0.0, ""holders"": 570, ""copy"": ""name used before"", ""devhist"": null, ""lp"": 0.0, ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-31T00:26:11+00:00,Gv9MK8BTPs54LTqUiBpeUMVzDjF9zLZKE3ViU2sUpump,dropped,2,2255,
+2026-12-31T00:28:10+00:00,4miaT1Ln5RGe6dxdn5LHBCfZynfo5RaWGyBEWNqapump,closed,16,6263,-33.8
+2026-12-31T00:28:10+00:00,H1JZihVvtPoPxjFQ1RmEE1B7Jy76hsGJChXVzo6Tpump,dropped,4,2924,
+2026-12-31T00:28:10+00:00,7onq14xM1VXPeUQAsS4yfF4GjrP6Lqxx1ZwCVbfppump,shadow,122,2426,,"{""lvl"": 1, ""buys_per_buyer"": 2.0, ""holders_call"": 161, ""holders_10_30"": {""10"": 180, ""30"": null}, ""change_at"": {""10"": [-22.5, 12], ""30"": [-6.4, 30], ""120"": [-56.5, 122]}, ""deep_status"": ""closed"", ""deep_result"": 0.3218982963209629, ""deep_dip"": 0.55, ""open_at_end"": false}"
