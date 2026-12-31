@@ -3947,3 +3947,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T17:23:29+00:00,M254aq56zRrpcMXSmSHvecTzrAbdpc34ptUf1ejXNuD,call,0,2108,,EVEN
 2026-12-31T17:24:25+00:00,5XqHPgRfUxaeQA2ZrELfBi23ZGiMuwkF7LEzwguWzoTL,dropped,12,33,
 2026-12-31T17:25:32+00:00,BrQYgraSjqgNhkjqoofQEQENDYXcMvw6Q5aU2EShiwr8,call,0,6869,,desk
+2026-12-31T17:26:26+00:00,2jXr5qwz5CkZ3cRmyWktJsJLoatyDfKoQ7DiDx2Spump,review,60,1938,0.0,"{""name"": ""SPACEBALLS"", ""lvl"": 1, ""mc0"": 9755.828684, ""high"": 9755.828684, ""low"": 1847.26, ""status"": ""dropped"", ""result"": null, ""best"": [0.1529292032523848, 1847.26, 30.00759701728821, 2129.76, 32.01233827670415], ""vol24"": 57680.55, ""liq"": 3992.66, ""age"": 4.71, ""buyers"": 570, ""sellers"": 483, ""chg5"": 352.16, ""top10"": 26.19, ""dev"": 0.0, ""holders"": 500, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-31T17:26:26+00:00,BrQYgraSjqgNhkjqoofQEQENDYXcMvw6Q5aU2EShiwr8,dropped,2,1660,
