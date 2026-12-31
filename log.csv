@@ -3727,3 +3727,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T07:49:19+00:00,Bpc41UCs3yhb2Qtj2Qtsf8DwqBiaQyd8gdpmh8Chpump,call,0,3224,,QUITCOIN
 2026-12-31T07:50:14+00:00,4dEJ65wMTKNaBhhzveqDpgyRcWYNj7ygs5c1Rs4hpump,shadow,130,9082,,"{""lvl"": 1, ""buys_per_buyer"": 1.51, ""holders_call"": 230, ""holders_10_30"": {""10"": 279, ""30"": 334}, ""change_at"": {""10"": [null, 22], ""30"": [null, 40], ""120"": [null, 130]}, ""deep_status"": ""watch"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T07:50:14+00:00,3vDNpPS69bJ6GMMLzzU5xRMBHNFf8xc7VqZsbEpZpump,shadow,120,3059,,"{""lvl"": 1, ""buys_per_buyer"": 1.58, ""holders_call"": 94, ""holders_10_30"": {""10"": 67, ""30"": 59}, ""change_at"": {""10"": [-20.2, 12], ""30"": [-20.2, 30], ""120"": [-20.2, 120]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-31T07:52:12+00:00,28f3hcfHngoJN1KCKkYrpnKn3fyZ6q1vuMQXcyC2pump,in,26,26560,
+2026-12-31T07:52:12+00:00,Bpc41UCs3yhb2Qtj2Qtsf8DwqBiaQyd8gdpmh8Chpump,dropped,4,1773,
