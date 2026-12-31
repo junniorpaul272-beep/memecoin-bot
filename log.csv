@@ -4030,3 +4030,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T20:15:15+00:00,4U7LbQ5PjhhcoV36nk4hnGHevwTaCWivYbtqMoCdpump,call,0,8138,,CARRY
 2026-12-31T20:18:29+00:00,8sGzRyWFEdbmcZsTqU15KEdxanufPWB5VUsERwo2VSYf,review,62,1667,0.3,"{""name"": ""SFW"", ""lvl"": 1, ""mc0"": 2139.528249, ""high"": 2146.82, ""low"": 1667.19, ""status"": ""no_entry"", ""result"": null, ""best"": [0.0034081115794606376, 2139.528249, 0, 2146.82, 1.603745158513387], ""vol24"": 16782.69, ""liq"": 1664.09, ""age"": 5.25, ""buyers"": 151, ""sellers"": 144, ""chg5"": -15.55, ""top10"": 12.86, ""dev"": 0.0, ""holders"": 101, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-31T20:19:33+00:00,BohTUkEogMNhUT9w8B9gHpsLTKGcxuCXjxi9i76Npump,call,0,5372,,GOS
+2026-12-31T20:22:08+00:00,BohTUkEogMNhUT9w8B9gHpsLTKGcxuCXjxi9i76Npump,dropped,4,1926,
