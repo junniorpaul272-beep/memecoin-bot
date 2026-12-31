@@ -4021,3 +4021,6 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T19:53:31+00:00,EPMM6XaoRc4gMarZWFZwURuaYdeB3KBUfebBToBPpump,call,0,7138,,AISN
 2026-12-31T19:53:31+00:00,DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg,call,0,4233,,Optimi
 2026-12-31T19:54:09+00:00,EPMM6XaoRc4gMarZWFZwURuaYdeB3KBUfebBToBPpump,dropped,2,1716,
+2026-12-31T20:04:12+00:00,EETPinXHnmdxuL7tGufPpAp1KKcVurZNoME4mUvvpump,review,60,1656,0.0,"{""name"": ""alien"", ""lvl"": 1, ""mc0"": 3408.956181, ""high"": 3408.956181, ""low"": 1655.62, ""status"": ""dropped"", ""result"": null, ""best"": [0, 3408.956181, 0, 3408.956181, 0], ""vol24"": 7004.99, ""liq"": 2417.31, ""age"": 3.15, ""buyers"": 86, ""sellers"": 67, ""chg5"": 20.78, ""top10"": 6.99, ""dev"": 0.0, ""holders"": 53, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
+2026-12-31T20:04:12+00:00,7KdDWubtUj9iqKCpn4Sp8vcyD1Dw6yfgzx7SFnL8pump,shadow,122,1704,,"{""lvl"": 1, ""buys_per_buyer"": 1.21, ""holders_call"": 60, ""holders_10_30"": {""10"": 51, ""30"": 47}, ""change_at"": {""10"": [-22.5, 12], ""30"": [-23.5, 32], ""120"": [-23.5, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
+2026-12-31T20:05:16+00:00,5oABAhzDGB7EoZE1XtiKQ3wpUhGJM9bCgyp67JCrpump,call,0,2368,,NEURA
