@@ -3836,3 +3836,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T12:41:16+00:00,55iY5wDd419b7pJKReDuXk1cN8JVfnW5mXCyvj1Wpump,call,0,2264,,BNCH
 2026-12-31T12:42:11+00:00,4Ks7fcHh38RH55DYCfqekv9CsRyATZ5y3VdeqiFxib3y,shadow,122,22006,,"{""lvl"": 1, ""buys_per_buyer"": 1.6, ""holders_call"": 290, ""holders_10_30"": {""10"": 646, ""30"": 877}, ""change_at"": {""10"": [82.6, 10], ""30"": [121.3, 32], ""120"": [121.3, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T12:43:15+00:00,tm6tMeB9aa8qMYmmVgZ3UFZTan1u8pFgaHJHx1Qpump,call,0,8055,,Tekless
+2026-12-31T12:46:12+00:00,tm6tMeB9aa8qMYmmVgZ3UFZTan1u8pFgaHJHx1Qpump,dropped,4,4392,
