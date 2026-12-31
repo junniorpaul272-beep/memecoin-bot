@@ -3899,3 +3899,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T15:19:32+00:00,4Q1LPTATNxZRiVdfHE91gFXNtsvcq69nHbkkz2a9pump,call,0,7464,,WALT
 2026-12-31T15:22:08+00:00,4Q1LPTATNxZRiVdfHE91gFXNtsvcq69nHbkkz2a9pump,dropped,4,1826,
 2026-12-31T15:23:32+00:00,6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump,call,0,224727,,Katniss
+2026-12-31T15:32:07+00:00,7S5caubGXYmz3gEQ2eSJaNJ4RQizN1HgWCTpTz4VkyxA,review,62,1753,1.1,"{""name"": ""glow"", ""lvl"": 1, ""mc0"": 2048.814786, ""high"": 2071.65, ""low"": 1753.41, ""status"": ""no_entry"", ""result"": null, ""best"": [0.03539531094595749, 2000.83, 1.9679315288861592, 2071.65, 6.169417568047842], ""vol24"": 3045.94, ""liq"": 1608.82, ""age"": 3.67, ""buyers"": 53, ""sellers"": 47, ""chg5"": -19.93, ""top10"": 7.02, ""dev"": 0.0, ""holders"": 33, ""copy"": ""name used before"", ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
