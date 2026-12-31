@@ -3596,3 +3596,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T02:57:34+00:00,HrD9dmAjb3fL46o5vr6UDZCg99VZQwdLcbmkUPqmpump,call,0,3235,,RTL
 2026-12-31T03:04:23+00:00,4kX6iXCph3yv6mgvbFoTpC3dKLc7m58jSbG3WtPhpump,review,62,1773,0.0,"{""name"": ""VYNTRO"", ""lvl"": 1, ""mc0"": 2242.114093, ""high"": 2242.114093, ""low"": 1773.24, ""status"": ""no_entry"", ""result"": null, ""best"": [0.08629193262660628, 1778.15, 11.947667551040649, 1931.59, 25.98118502298991], ""vol24"": 9392.25, ""liq"": 2645.49, ""age"": 5.14, ""buyers"": 22, ""sellers"": 13, ""chg5"": -18.17, ""top10"": 3.37, ""dev"": 0.0, ""holders"": 56, ""copy"": null, ""devhist"": null, ""lp"": ""curve"", ""risk"": ""\u2620\ufe0f Extreme"", ""x"": false}"
 2026-12-31T03:05:27+00:00,Fk4HXPMSJ51Fxf6iQukPjrC68GCQuYbcVbdiVF5zpump,call,0,5756,,Stilt
+2026-12-31T03:08:11+00:00,Fk4HXPMSJ51Fxf6iQukPjrC68GCQuYbcVbdiVF5zpump,dropped,4,2029,
