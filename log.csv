@@ -3897,3 +3897,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T15:16:13+00:00,HQ2szYsUU4HqY236rnUqX9Ak1TMum6EXGcgBiLT1pump,shadow,122,1818,,"{""lvl"": 1, ""buys_per_buyer"": 1.66, ""holders_call"": 383, ""holders_10_30"": {""10"": 349, ""30"": 315}, ""change_at"": {""10"": [-80.7, 12], ""30"": [-81.7, 30], ""120"": [-81.8, 122]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T15:18:27+00:00,3shj9hTpRN3Z15fxTgNkqV9MSkFUwnSzQWArjo7dpump,dropped,16,3062,
 2026-12-31T15:19:32+00:00,4Q1LPTATNxZRiVdfHE91gFXNtsvcq69nHbkkz2a9pump,call,0,7464,,WALT
+2026-12-31T15:22:08+00:00,4Q1LPTATNxZRiVdfHE91gFXNtsvcq69nHbkkz2a9pump,dropped,4,1826,
+2026-12-31T15:23:32+00:00,6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump,call,0,224727,,Katniss
