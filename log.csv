@@ -3833,3 +3833,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T12:28:11+00:00,6tNR4uMc5YnFmME5c4ia9rvMVGicyw4wzjH5nF2wpump,closed,24,3124,-58.3
 2026-12-31T12:36:11+00:00,35a7pW3nCriqGhGMFT8hePjTJyRY3tcTvbHoFmsHpump,shadow,128,2598,,"{""lvl"": 1, ""buys_per_buyer"": 1.44, ""holders_call"": 233, ""holders_10_30"": {""10"": 268, ""30"": 311}, ""change_at"": {""10"": [-35.1, 12], ""30"": [-18.1, 34], ""120"": [-72.9, 128]}, ""deep_status"": ""closed"", ""deep_result"": -0.04475690866359858, ""deep_dip"": 0.61, ""open_at_end"": false}"
 2026-12-31T12:37:15+00:00,4UMgdSDo7KJ8sQaGcwybyory9xvmY7HAGpWUUTiXpump,call,0,3026,,Stringer
+2026-12-31T12:41:16+00:00,55iY5wDd419b7pJKReDuXk1cN8JVfnW5mXCyvj1Wpump,call,0,2264,,BNCH
