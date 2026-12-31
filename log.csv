@@ -3822,3 +3822,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T11:42:12+00:00,7ZKnSHb5j7VtEszzwyvzrk1XZUojEKQ8rjHeypwpump,shadow,122,1793,,"{""lvl"": 1, ""buys_per_buyer"": 1.85, ""holders_call"": 244, ""holders_10_30"": {""10"": 270, ""30"": 237}, ""change_at"": {""10"": [119.1, 10], ""30"": [-53.4, 30], ""120"": [-57.1, 122]}, ""deep_status"": ""no_entry"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T11:55:15+00:00,4Tv3gFBk5BUz63WAeqZ8LYe8ZrwZzzm5fewyzPiqpump,call,0,6763,,EARLY
 2026-12-31T11:57:18+00:00,EhgFTZ5uMLunDZoU5ViveR8Z73zQUasvmchiVJxZCq8z,call,0,3457,,GROKTARD
+2026-12-31T12:02:12+00:00,4Tv3gFBk5BUz63WAeqZ8LYe8ZrwZzzm5fewyzPiqpump,dropped,8,3477,
