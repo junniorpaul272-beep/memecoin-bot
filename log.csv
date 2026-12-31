@@ -3580,3 +3580,4 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2026-12-31T02:24:11+00:00,Gv9MK8BTPs54LTqUiBpeUMVzDjF9zLZKE3ViU2sUpump,shadow,120,1926,,"{""lvl"": 1, ""buys_per_buyer"": 1.39, ""holders_call"": 102, ""holders_10_30"": {""10"": 80, ""30"": 59}, ""change_at"": {""10"": [-64.6, 10], ""30"": [-64.6, 30], ""120"": [-64.6, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T02:24:11+00:00,H1JZihVvtPoPxjFQ1RmEE1B7Jy76hsGJChXVzo6Tpump,shadow,120,1865,,"{""lvl"": 1, ""buys_per_buyer"": 1.35, ""holders_call"": 95, ""holders_10_30"": {""10"": 74, ""30"": 64}, ""change_at"": {""10"": [-70.0, 10], ""30"": [-70.3, 30], ""120"": [-69.8, 120]}, ""deep_status"": ""dropped"", ""deep_result"": null, ""deep_dip"": null, ""open_at_end"": false}"
 2026-12-31T02:25:15+00:00,apzSzryin99HViLPz5Ygz1oedj7WDoGLVuKTTZ5pump,call,0,5749,,orion
+2026-12-31T02:30:16+00:00,apzSzryin99HViLPz5Ygz1oedj7WDoGLVuKTTZ5pump,dropped,6,2305,
