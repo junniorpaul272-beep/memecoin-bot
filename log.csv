@@ -4217,3 +4217,5 @@ time_utc,mint,event,minutes_after,mc,change_pct
 2027-01-02T18:52:07+00:00,EQiCZsRaAo6uziYSsxBmYpPUqHvBwrh7skm5qHTapump,reject,122,,,"{""why"": ""fell apart while waiting"", ""change_at"": {""30"": 123.4, ""120"": -37.2}}"
 2027-01-02T18:52:07+00:00,A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump,reject,122,,,"{""why"": ""failed safety"", ""change_at"": {""30"": -14.9, ""120"": -10.2}}"
 2027-01-02T19:06:07+00:00,Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump,reject,122,,,"{""why"": ""failed safety"", ""change_at"": {""30"": -2.3, ""120"": -9.8}}"
+2027-01-02T19:18:09+00:00,CQ2h9iAd83rBt5LamoC4HKSgZtgVZzzKZZYK8AuZ42y5,reject,122,,,"{""why"": ""failed safety"", ""change_at"": {""30"": 184.5, ""120"": 530.5}}"
+2027-01-02T19:18:09+00:00,3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump,reject,120,,,"{""why"": ""failed safety"", ""change_at"": {""30"": -26.9, ""120"": -45.7}}"
